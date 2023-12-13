@@ -1,7 +1,8 @@
 
 # Set Items
 
-[image](https://github.com/SdxHex/D2Splunking/assets/39488762/8e2f5103-2a7c-4b6d-a929-586afe24dfa0)
+![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/548dfb74-49ac-4931-9eea-e2d5ec613aa0)
+
 
 
 ## Civerb's Vestments
