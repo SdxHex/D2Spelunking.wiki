@@ -1,6 +1,3 @@
-
-# Set Items
-
 ![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/548dfb74-49ac-4931-9eea-e2d5ec613aa0)
 
 
