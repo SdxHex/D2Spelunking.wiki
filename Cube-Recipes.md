@@ -23,11 +23,6 @@ Each rune type used in tempering increases the minimum guaranteed stats. Using a
 #### Chance vs. Guarantee
 It's crucial to understand that a lower-tier rune like El could potentially result in the highest possible stats based on chance. In contrast, a higher-tier rune like Zod increases the likelihood of achieving these stats but doesn't change the potential maximum stats.
 
-### For All Players
-
-- **New Players**: This system offers an exciting opportunity to significantly enhance items, even with lower-tier runes.
-- **Experienced Players**: Strategic decisions in item enhancement allow for maximizing potential stats, considering rune availability and desired outcomes.
-
 *In summary, tempering items in Diablo 2 is a game of probabilities, where higher-tier runes increase your chances of achieving the best stats. However, remember, even the humblest of runes can occasionally lead to the most remarkable outcomes!*
 
 ## Quest Combinations
