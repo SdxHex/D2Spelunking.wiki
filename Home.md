@@ -3,11 +3,11 @@ Welcome to the D2Spelunking wiki!
 
 # Table of Contents
 
-1. [Introduction](#introduction)
-2. [Installation Guide](#installation-guide)
+1. [Installation Guide](#introduction)
+2. [Horadric Cube Recipes](#horadric-cube-recipes)
 3. [Gameplay Mechanics](#gameplay-mechanics)
-4. [Horadric Cube Recipes](#horadric-cube-recipes)
-5. [Character Builds](#character-builds)
-6. [Frequently Asked Questions](#frequently-asked-questions)
-7. [Contributing to the Mod](#contributing-to-the-mod)
-8. [Contact Information](#contact-information)
+4. [Character Builds](#character-builds)
+5. [Frequently Asked Questions](#frequently-asked-questions)
+6. [Contributing to the Mod](#contributing-to-the-mod)
+7. [Contact Information](#contact-information)
+
