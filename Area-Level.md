@@ -7,7 +7,7 @@
 
 #### Wilderness
 - **Blood Moor**
-  - Normal: 99
+  - Normal: 4
   - Nightmare: 67
   - Hell: 85
 - **Cold Plains**
