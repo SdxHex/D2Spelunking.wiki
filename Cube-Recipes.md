@@ -49,11 +49,11 @@ It's crucial to understand that a lower-tier rune like El could potentially resu
 
 ## Ring and Amulet Recipes
 
-- **Prismatic Amulet**: Six Perfect Gems and one Magic Amulet yield a Prismatic Amulet.
-- **Garnet Ring**: A Magic Ring, a Perfect Ruby, and an Exploding Potion make a Garnet Ring.
-- **Cobalt Ring**: A Magic Ring, a Perfect Sapphire, and a Thawing Potion make a Cobalt Ring.
-- **Coral Ring**: A Magic Ring, a Perfect Topaz, and a Rejuvenation Potion make a Coral Ring.
-- **Jade Ring**: A Magic Ring, a Standard Emerald, and an Antidote Potion make a Jade Ring.
+- **Prismatic Amulet**: Six Perfect Gems and one Magic Amulet yield a Prismatic Amulet. (16-20% All Resistances)
+- **Garnet Ring**: A Magic Ring, a Perfect Ruby, and an Exploding Potion make a Garnet Ring. (21-30% Fire Resist)
+- **Cobalt Ring**: A Magic Ring, a Perfect Sapphire, and a Thawing Potion make a Cobalt Ring. (21-30% Cold Resist)
+- **Coral Ring**: A Magic Ring, a Perfect Topaz, and a Rejuvenation Potion make a Coral Ring. (21-30% Lightning Resist)
+- **Jade Ring**: A Magic Ring, a Standard Emerald, and an Antidote Potion make a Jade Ring. (21-30% Poison Resist)
 
 ## Weapon and Armor Recipes
 
