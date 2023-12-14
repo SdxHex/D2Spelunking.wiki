@@ -1,5 +1,6 @@
 
-![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/d0da2f52-00aa-4077-ba82-960bad6fd667)
+![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/33eccf4d-93d7-484c-8c30-0a6a8e50b573)
+
 
 
 ### Act 1: The Sightless Eye
