@@ -4,6 +4,7 @@ Welcome to the D2Spelunking wiki!
 # Table of Contents
 
 1. [Installation Guide](#introduction)
+[Horadric Cube Recipes](#[Cube Recipes])
 2. [Horadric Cube Recipes](#[Cube Recipes])
 3. [Gameplay Mechanics](#gameplay-mechanics)
 4. [Character Builds](#character-builds)
