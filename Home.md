@@ -4,9 +4,8 @@ Welcome to the D2Spelunking wiki!
 # Table of Contents
 
 1. [Installation Guide](#introduction)
-[Horadric Cube Recipes](#[Cube Recipes])
-2. [Horadric Cube Recipes](#[Cube Recipes])
-3. [Gameplay Mechanics](#gameplay-mechanics)
+2. [Cube Recipes](https://github.com/SdxHex/D2Spelunking/wiki/Cube-Recipes)
+3. [Set Items](https://github.com/SdxHex/D2Spelunking/wiki/Set-Items)
 4. [Character Builds](#character-builds)
 5. [Frequently Asked Questions](#frequently-asked-questions)
 6. [Contributing to the Mod](#contributing-to-the-mod)
