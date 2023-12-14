@@ -1,3 +1,7 @@
+
+![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/d0da2f52-00aa-4077-ba82-960bad6fd667)
+
+
 ### Act 1: The Sightless Eye
 
 #### Wilderness
@@ -25,7 +29,10 @@
   - Normal: 14
   - Nightmare: 69
   - Hell: 85
-
+- **Catacombs**
+  - Normal: 23
+  - Nightmare: 85
+  - Hell: 87
 #### Caves
 - **Den of Evil, Cave Level 1, Underground Passage Level 1, Hole Level 1, Pit Level 1**
   - Normal: 16
