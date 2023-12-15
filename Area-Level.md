@@ -43,6 +43,10 @@
   - Normal: 16
   - Nightmare: 78, 85, 81, 85
   - Hell: 85
+- **Moo Moo farms**
+  - Normal: 42
+  - Nightmare: 110
+  - Hell: 145
 
 ### Act 2: The Secret of the Vizjerei
 
