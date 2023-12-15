@@ -53,6 +53,7 @@ Skillers are essential for several reasons:
 
 - Skillers can be found as random drops from monsters, chests, and other loot sources. 
 - **Magic Find (MF)** Increases your chances of finding a rare skiller/grand charm. Players often target high-density areas and bosses to maximize their chances of finding these valuable items.
+-- Any Skiller found in Nightmare and Hell can have up to 45 to Life, Rare Grand Charms can have up to 6 bonuses, ranging from resistance, Faster Run Walk, Life, Mana, or +Skills or all the above combined. 
 
 #### Can I improve the stats of my Skillers?
 
