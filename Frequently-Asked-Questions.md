@@ -15,3 +15,24 @@ The level gap is a distinctive feature in Diablo 2 Spelunking, where monsters co
 ## How does the playstyle differ in Diablo 2 Spelunking compared to the original game?
 
 Diablo 2 Spelunking presents a playstyle that diverges significantly from the original game. The increased difficulty and level gap necessitate strategic planning and character building. Emphasis on Magic Find, rune tempering, and acquiring set and rare items means players must be more deliberate in their gear and skill choices. The mod encourages thorough exploration, as rushing can leave players underprepared.
+
+### Difficulty Progression in Diablo 2 Spelunking
+
+#### How does the difficulty scale throughout the game?
+
+- **Starting Difficulty**: The game begins at a challenge level equivalent to Level 4, setting the stage for a tough journey ahead.
+
+- **Progression Through Normal**: As you advance, the difficulty rapidly escalates. By the end of Normal, you'll encounter challenges that are on par with Hell mode in the original Diablo 2.
+
+- **Nightmare Difficulty**: The Chaos Sanctuary in Nightmare isn't just a harder version of Normal — it's akin to an elite Hell mode, featuring greater immunities and denser mobs.
+
+- **Hell Difficulty**: Hell Chaos is the ultimate test, with monster levels reaching 125. This is an uber version of Hell designed for the most skilled and strategic players. In Act 5 Hell, enemies are 10 levels higher than the player's level cap, which is set at 125, putting them at a daunting level 135.
+
+#### What strategies should I consider to tackle the increased difficulty?
+
+- **Stay Alert**: Be prepared for the unexpected; every battle could be lethal.
+- **Plan Your Build**: Choose gear and skills that address the wide range of threats you'll face.
+- **Understand Your Foes**: Knowledge of enemy immunities and vulnerabilities is crucial.
+- **Optimize Your Character**: Make careful choices with skill points and stats to fully harness your character's potential.
+
+Diablo 2 Spelunking is designed for those who seek a substantial challenge and wish to push their Diablo 2 experience to its limits.
