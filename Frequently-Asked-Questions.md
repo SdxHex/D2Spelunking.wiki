@@ -40,3 +40,24 @@ Diablo 2 Spelunking presents a playstyle that diverges significantly from the or
 - **Optimize Your Character**: Make careful choices with skill points and stats to fully harness your character's potential.
 
 Diablo 2 Spelunking is designed for those who seek a substantial challenge and wish to push their Diablo 2 experience to its limits.
+
+"Skillers" is the nickname given to Grand Charms that provide a +1 bonus to skill levels for a specific character class in Diablo 2. These powerful charms are highly sought after because they can significantly boost a character's effectiveness by enhancing their skill set.
+
+#### Why are Skillers important?
+
+Skillers are essential for several reasons:
+- **Skill Enhancement**: They add +1 to a specific skill tree, which can be a substantial increase, particularly when multiple Skillers are used.
+- **Build Optimization**: Skillers allow players to optimize their builds, focusing on enhancing their most important skills.
+- **Space Efficiency**: Since they occupy only one inventory slot, Skillers are a space-efficient way to increase your power.
+
+#### How can I obtain Skillers?
+
+Skillers can be found as random drops from monsters, chests, and other loot sources. The Magic Find (MF) statistic increases your chances of finding them. Players often target high-density areas and bosses to maximize their chances of finding these valuable items.
+
+#### Can I improve the stats of my Skillers?
+
+Yes, through the process known as rerolling, players can use 3 perfect gems to reroll the stats of their Grand Charms, potentially adding life, mana, or other beneficial attributes. This process adds another layer of power to your character. Skillers can be found on both Rare and Magic charms starting at Act 4 Normal
+
+Remember, while Schillers are a powerful addition to any character's arsenal, it's the clever combination of gear, skills, and strategy that leads to triumph over the forces of evil in Diablo 2 Spelunking.
+![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/217a0034-616b-4a65-86e3-cb1d76c25efe)
+
