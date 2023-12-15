@@ -87,6 +87,24 @@ By incorporating the Countess into your farming routine, you can gather runes es
 
 Remember, the journey through Diablo 2 Spelunking is filled with opportunities at every turn. Each act and difficulty presents its own unique rewards, so explore thoroughly and farm strategically!
 
+### Taking a Breather with Terror Zones
+
+- **What are Terror Zones?** Terror Zones are special areas in Diablo 2 Spelunking where the monster levels are dynamically adjusted. While they are typically higher level zones in the Vanilla game, in our mod, they serve a unique purpose.
+
+#### How can Terror Zones help me?
+
+- **Level Gap Reset**: In Diablo 2 Spelunking, Terror Zones reset the level gap, offering you a reprieve from the relentless difficulty progression. This allows for more manageable farming and a better experience gain, helping you to keep advancing your character.
+
+#### Why should I farm in Terror Zones?
+
+- **Easier Farming**: If you find yourself struggling with the level gap in your current zone, Terror Zones provide an alternative location where you can farm more easily.
+- **Experience Gain**: They are an excellent choice for leveling up, especially when the standard areas have become too challenging or inefficient.
+
+### Pro Tip for Terror Zones
+
+- **Strategic Use**: Utilize Terror Zones when you need to farm for specific items or when you're close to leveling up but need that extra push. They are a strategic tool in your arsenal, allowing you to dictate the pace of your progress and prepare for the challenges ahead.
+
+
 "Skillers" is the nickname given to Grand Charms that provide a +1 bonus to skill levels for a specific character class in Diablo 2. These powerful charms are highly sought after because they can significantly boost a character's effectiveness by enhancing their skill set.
 
 #### Why are Skillers important?
