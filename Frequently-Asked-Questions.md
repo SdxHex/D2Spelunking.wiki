@@ -50,7 +50,7 @@ In Diablo 2 Spelunking, valuable items and sets can be found at all stages of th
 - **Act 4 Normal**: With a monster level of 54, this act is ripe for dropping sought-after items like War Traveler boots, Magefist gloves, and high-quality rares suitable for tempering. You may also find runes up to Um, which can provide a significant boost when tempering rares.
 
 #### Crafting and Magic Find
-- **Crafting in Act 4**: This act gives you greater access to gems and jewels, allowing you to start crafting. Utilizing the magic find set cube recipe can significantly increase your chances of finding rare items. [Insert link to Magic Find Set Cube Recipe Wiki here].
+- **Crafting in Act 4**: This act gives you greater access to gems and jewels, allowing you to start crafting. Utilizing the magic find set cube recipe can significantly increase your chances of finding rare items. [[Cube Recipes](https://github.com/SdxHex/D2Spelunking/wiki/Cube-Recipes)].
 
 #### Progression to Nightmare
 
