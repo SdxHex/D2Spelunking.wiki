@@ -75,8 +75,6 @@ In Diablo 2 Spelunking, valuable items and sets can be found at all stages of th
 
 By incorporating the Countess into your farming routine, you can gather runes essential for crafting and possibly score set items that enhance your character's abilities.
 
-## Frequently Asked Questions (FAQ)
-
 ### How Do I Get My Hellfire Torch?
 
 #### Finding the Hellfire Torch in Diablo 2 Spelunking
