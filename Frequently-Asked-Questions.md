@@ -40,28 +40,8 @@ Diablo 2 Spelunking presents a playstyle that diverges significantly from the or
 - **Optimize Your Character**: Make careful choices with skill points and stats to fully harness your character's potential.
 
 Diablo 2 Spelunking is designed for those who seek a substantial challenge and wish to push their Diablo 2 experience to its limits.
-## Where are the best farming spots in Diablo 2 Spelunking?
 
-In Diablo 2 Spelunking, valuable items and sets can be found at all stages of the game. There's no need to rush to Hell difficulty to find good items. Here are some noteworthy spots and tips:
 
-#### Farming in Normal Difficulty
-- **Act 4 Normal**: With a monster level of 54, this act is ripe for dropping sought-after items like War Traveler boots, Magefist gloves, and high-quality rares suitable for tempering. You may also find runes up to Um, which can provide a significant boost when tempering rares.
-
-#### Crafting and Magic Find
-- **Crafting in Act 4**: This act gives you greater access to gems and jewels, allowing you to start crafting. Utilizing the magic find set cube recipe can significantly increase your chances of finding rare items. [Insert link to Magic Find Set Cube Recipe Wiki here].
-
-#### Progression to Nightmare
-- **Nightmare Andariel**: She can now drop any item in the game, making her an excellent target for farming. Remember, Andariel and other bosses in Nightmare are more likely to drop higher-quality items.
-
-### What should I be aware of when farming in Nightmare and Hell?
-
-- **Experience Penalty**: In Nightmare and Hell difficulties, be cautious as dying will result in an experience penalty. This adds to the challenge and stakes of farming in these higher difficulties.
-
-### Tips for Efficient Farming
-
-- **Take Your Time**: There's no need to rush to Hell for good items. Taking the time to farm in Normal and Nightmare can yield excellent results and prepare you for the challenges ahead.
-- **Strategize**: Consider your character build and which items will benefit you most. Target bosses and areas that can drop these items.
-- **Crafting and Tempering**: Make use of the crafting and tempering systems to enhance your gear, which can be as impactful as finding new items.
 ## Where are the best farming spots in Diablo 2 Spelunking?
 
 In Diablo 2 Spelunking, valuable items and sets can be found at all stages of the game. There's no need to rush to Hell difficulty to find good items. Here are some noteworthy spots and tips:
