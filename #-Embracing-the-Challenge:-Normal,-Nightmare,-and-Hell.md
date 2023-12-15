@@ -1,4 +1,4 @@
-# Embracing the Challenge: Normal, Nightmare, and Hell
+
 
 Dear Adventurers of Sanctuary,
 
