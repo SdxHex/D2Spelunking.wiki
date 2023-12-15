@@ -51,7 +51,8 @@ Skillers are essential for several reasons:
 
 #### How can I obtain Skillers?
 
-Skillers can be found as random drops from monsters, chests, and other loot sources. The Magic Find (MF) statistic increases your chances of finding a rare skiller/grand charm. Players often target high-density areas and bosses to maximize their chances of finding these valuable items.
+- Skillers can be found as random drops from monsters, chests, and other loot sources. 
+- **Magic Find (MF)** Increases your chances of finding a rare skiller/grand charm. Players often target high-density areas and bosses to maximize their chances of finding these valuable items.
 
 #### Can I improve the stats of my Skillers?
 
