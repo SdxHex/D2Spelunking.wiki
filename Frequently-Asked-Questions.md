@@ -1,3 +1,7 @@
+
+![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/758babcf-68e1-48b6-9ae6-5d3096bfae84)
+
+
 # Frequently Asked Questions (FAQ)
 
 ## What is Magic Find and why is it important in Diablo 2 Spelunking?
