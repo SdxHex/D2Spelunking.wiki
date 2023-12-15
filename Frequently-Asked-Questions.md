@@ -75,6 +75,24 @@ In Diablo 2 Spelunking, valuable items and sets can be found at all stages of th
 
 By incorporating the Countess into your farming routine, you can gather runes essential for crafting and possibly score set items that enhance your character's abilities.
 
+## Frequently Asked Questions (FAQ)
+
+### How Do I Get My Hellfire Torch?
+
+#### Finding the Hellfire Torch in Diablo 2 Spelunking
+
+- **Location**: The Hellfire Torch is a coveted unique charm that can significantly boost your character's power. It drops from monsters in areas with a level of 110 and higher.
+
+- **Earliest Drop Opportunity**: One of the earliest opportunities to find the Hellfire Torch is in the Nightmare difficulty of the Cow Level. Since the area level meets the minimum requirement, this makes it a potential farming spot for adventurers seeking the Torch early on.
+
+#### Tips for Farming the Hellfire Torch
+
+- **Focus on Area Level**: Ensure you're farming in areas where the monster level is at least 110 to have a chance at the Torch dropping.
+- **Be Prepared**: These higher-level areas will be challenging, so ensure your character is well-equipped and your strategy is solid.
+- **Persistence Pays Off**: The drop rate for the Hellfire Torch may be low, so persistence and multiple farming runs may be necessary.
+
+Remember, obtaining the Hellfire Torch is a feat of strength and determination. Prepare well, brave the challenges, and your efforts might just be rewarded with this powerful charm.
+
 ### What should I be aware of when farming in Nightmare and Hell?
 
 - **Experience Penalty**: In Nightmare and Hell difficulties, be cautious as dying will result in an experience penalty. This adds to the challenge and stakes of farming in these higher difficulties.
