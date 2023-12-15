@@ -85,7 +85,7 @@ By incorporating the Countess into your farming routine, you can gather runes es
 
 #### Tips for Farming the Hellfire Torch
 
-- **Focus on Area Level**: Ensure you're farming in areas where the monster level is at least 110 to have a chance at the Torch dropping.
+- **Focus on Area Level**: To increase your chances of the Torch dropping, farm in areas where the monster level is at least 110. For detailed information on area levels, refer to our [Area Level Wiki](https://github.com/SdxHex/D2Spelunking/wiki/Area-Level).
 - **Be Prepared**: These higher-level areas will be challenging, so ensure your character is well-equipped and your strategy is solid.
 - **Persistence Pays Off**: The drop rate for the Hellfire Torch may be low, so persistence and multiple farming runs may be necessary.
 
