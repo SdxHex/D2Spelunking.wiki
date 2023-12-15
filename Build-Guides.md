@@ -17,6 +17,8 @@ Embarking on your epic journey through the realms of Diablo 2 Spelunking? Here's
 
 4. **Cry Cry Cry**: Take it to Charsi. She appreciates the finer things in life, like your fifth pair of 'magical' leather gloves.
 
+4. **Repeat**: Start your grand adventure by defeating Andariel. Remember, she's more scared of you than you are of her... probably.
+
 ### But Seriously...
 
 While humor helps lighten the mood, remember these core principles as you forge your path:
