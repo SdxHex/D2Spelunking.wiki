@@ -1,7 +1,8 @@
 # Understanding the Tempering System in Diablo 2 Spelunking
+Tempering is a unique enhancement system in Diablo 2 Spelunking, offering a blend of chance and strategy in item improvement. Here's a breakdown of how it works:
 ![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/904b7399-c06b-4253-8812-0c1c0cbf4cb7)
 
-Tempering is a unique enhancement system in Diablo 2 Spelunking, offering a blend of chance and strategy in item improvement. Here's a breakdown of how it works:
+
 
 ## Basic Overview of Tempering
 
