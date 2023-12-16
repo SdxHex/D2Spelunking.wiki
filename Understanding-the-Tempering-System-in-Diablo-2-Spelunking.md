@@ -1,38 +1,47 @@
 # Understanding the Tempering System in Diablo 2 Spelunking
-Tempering is a unique enhancement system in Diablo 2 Spelunking, offering a blend of chance and strategy in item improvement. Here's a breakdown of how it works:
 
-![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/904b7399-c06b-4253-8812-0c1c0cbf4cb7)
+Tempering in *Diablo 2 Spelunking* is an innovative system that allows players to enhance their items using runes. It combines elements of chance and strategy, making item improvement both exciting and tactical.
 
+![Tempering System Overview](https://github.com/SdxHex/D2Spelunking/assets/39488762/904b7399-c06b-4253-8812-0c1c0cbf4cb7)
 
+## Tempering Overview
 
-## Basic Overview of Tempering
+### The Basics
+To temper an item (like Battle Boots), you combine it with a rune in the cube. Runes are numbered from 1 to 33 (El to Zod), reflecting different enhancement levels.
 
-- **The Concept**: Combine an item (e.g., Battle Boots) with a rune in the cube to enhance it. Each rune corresponds to a number from 1 to 33, with 33 being the highest tier (Zod) and 1 the lowest (El).
+### Stat Tiers
+The system offers stat tiers from 1 to 18. The tier your item lands on is determined by a unique three-dice roll mechanism.
 
-- **Stat Tiers**: There are potential stat tiers ranging from 1 to 18. The tier of stats your item receives is determined by a three-part dice roll system.
+## The Dice Roll Mechanism
 
-### The Dice Roll System
+### First Dice (Fixed Range)
+This dice always rolls a number between 1 and 6, establishing a base for enhancement.
 
-- **First Probability (Prob 1)**: Always rolls a number between 1 and 6, providing a base enhancement.
-  
-- **Second Probability (Prob 2)**: Rolls a number between 0 and 6. The chance of rolling higher numbers on this dice increases linearly with the tier of the rune used.
-  
-- **Third Probability (Prob 3)**: Similar to Prob 2, but with a slightly lower chance of rolling higher numbers.
+### Second Dice (Rune-Dependent)
+Rolls a number from 0 to 6. The probability of rolling higher numbers increases with the tier of the rune, but it's not linear – even lower-tier runes can yield high rolls.
 
-- **Summation**: The numbers from these three probabilities are added together. This total determines the tier of stats that the item can potentially receive.
+### Third Dice (Similar but Varied)
+This dice also rolls between 0 and 6. It's akin to the second dice but has slightly varied probabilities, adding an extra layer of unpredictability.
 
-### Stat Assignment Process
+### Sum Total
+The numbers from these rolls are summed up to decide the potential stat tier for your item.
 
-- After the dice rolls, the system checks for available stats within the calculated tier for that specific item.
-  
-- The stats are then assigned, with a higher probability of landing within a certain range based on the total from the dice rolls.
+## Assigning Stats
 
-## For the Enthusiasts: Understanding the Mechanics
+### Tier Matching
+Once the total is determined, the system matches it to available stat tiers for that item.
 
-- **Rune Tier Impact**: Higher-tier runes (closer to 33) have a greater chance of rolling higher numbers on Prob 2 and Prob 3, thereby increasing the likelihood of achieving higher stat tiers.
-  
-- **Stat Distribution**: The distribution of stats is not uniform. Higher totals from the dice rolls skew the probabilities toward the upper end of the available stats for that item.
+### Stat Allocation
+The actual stats are then assigned, and while higher roll totals tend to give better stats, there's always a chance for exceptional enhancements, regardless of the rune's tier.
+
+## Mechanics for Enthusiasts
+
+### Rune Tier Influence
+Higher-tier runes like Zod increase the chances of rolling high numbers on the second and third dice. However, the difference isn't overwhelming – lower-tier runes like El still have a significant chance to yield excellent stats.
+
+### Stat Distribution Nuance
+Stat distribution favors higher roll totals, but it's not strictly linear. This means that every tempering session holds a surprise, and players can expect a variety of outcomes.
 
 ## Conclusion
 
-Whether you're a casual player enhancing your gear for the first time or a veteran crunching numbers for optimal outcomes, the tempering system in Diablo 2 Spelunking offers a rich, strategic experience. It's a system where chance meets strategy, allowing for a diverse range of item enhancements.
+The tempering system in *Diablo 2 Spelunking* offers a nuanced balance between randomness and strategy, catering to different playstyles. Whether you’re experimenting casually or calculating for the best possible outcome, the system provides a unique and engaging experience with every attempt.
