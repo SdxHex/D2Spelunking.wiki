@@ -1,6 +1,5 @@
 # Understanding the Tempering System in Diablo 2 Spelunking
 ![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/904b7399-c06b-4253-8812-0c1c0cbf4cb7)
-![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/a7c71a1b-f3c9-4065-a225-47353abc1cd2)
 
 # Understanding the Tempering System in Diablo 2 Spelunking
 
