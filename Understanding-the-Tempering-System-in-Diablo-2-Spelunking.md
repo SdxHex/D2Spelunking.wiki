@@ -1,5 +1,5 @@
 # Understanding the Tempering System in Diablo 2 Spelunking
-![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/8f6e2e6c-49e1-4683-8eef-0a1f0435717d)
+![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/904b7399-c06b-4253-8812-0c1c0cbf4cb7)
 
 Tempering is a crucial system in Diablo 2 Spelunking that allows you to enhance your items using runes. Here's a breakdown of how it works:
 
