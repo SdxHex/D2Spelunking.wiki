@@ -5409,7 +5409,7 @@
 #### 3 Partial Set Bonus
 - +1 to All Skills
 #### 4 Partial Set Bonus
-- Adds 1 - 300-1 - 300 Lightning Damage
+- Adds 1 - 300 Lightning Damage
 #### Full Set Bonus
 - +25% to Experience Gained
 - 20.0 % Better Chance of Getting Magic Items (Based on Character Level)
@@ -5440,7 +5440,7 @@
   - +10 - 15% to Cold Skill Damage
   - -15 - 20% to Enemy Cold Resistance
 - Additional Properties:
-  - Adds 25 - 75-25 - 75 Damage
+  - Adds 25 - 75 Damage
 
 </details>
 <details><summary>Grim Shield</summary>
@@ -6842,4 +6842,3 @@
 </details>
 
 </details>
-
