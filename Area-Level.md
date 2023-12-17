@@ -2,16 +2,49 @@
 ![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/33eccf4d-93d7-484c-8c30-0a6a8e50b573)
 <center>**Act 1: The Sightless Eye**</center>
 
-| Location            | Normal | Nightmare | Hell |
-|---------------------|-------:|----------:|-----:|
-| Blood Moor          |      4 |        67 |   85 |
-| Cold Plains         |      5 |        68 |   85 |
-| Stony Field         |      6 |        68 |   85 |
-| Dark Wood           |      8 |        68 |   85 |
-| Black Marsh         |     12 |        69 |   85 |
-| Tamoe Highland      |     14 |        69 |   85 |
-| Catacombs           |     23 |        85 |   87 |
-| ____________________|________|___________|_____|
+| Location                    | Normal | Nightmare | Hell |
+|-----------------------------|-------:|----------:|-----:|
+| Rogue Encampment            |       |           |      |
+| Blood Moor                  |      4 |        67 |   84 |
+| Cold Plains                 |      5 |        68 |   85 |
+| Stony Field                 |      6 |        68 |   85 |
+| Dark Wood                   |      8 |        68 |   85 |
+| Black Marsh                 |     12 |        69 |   86 |
+| Tamoe Highland              |     14 |        69 |   86 |
+| Den of Evil                 |     16 |        79 |   96 |
+| Cave Level 1                |     16 |        77 |   94 |
+| Underground Passage Level 1 |     16 |        69 |   86 |
+| Hole Level 1                |     16 |        80 |   97 |
+| Pit Level 1                 |     16 |        85 |  102 |
+| Cave Level 2                |     16 |        78 |   95 |
+| Underground Passage Level 2 |     16 |        85 |  102 |
+| Hole Level 2                |     16 |        81 |   98 |
+| Pit Level 2                 |     16 |        85 |  102 |
+| Burial Grounds              |     16 |        80 |   97 |
+| Crypt                       |     16 |        83 |  100 |
+| Mausoleum                   |     16 |        85 |  102 |
+| Forgotten Tower             |     16 |         0 |      |
+| Tower Cellar Level 1       |     16 |        75 |   75 |
+| Tower Cellar Level 2       |     16 |        76 |   76 |
+| Tower Cellar Level 3       |     16 |        77 |   77 |
+| Tower Cellar Level 4       |     16 |        78 |   78 |
+| Tower Cellar Level 5       |     16 |        79 |   79 |
+| Monastery Gate              |     18 |        70 |   70 |
+| Outer Cloister              |     18 |        70 |   70 |
+| Barracks                    |     19 |        70 |   70 |
+| Jail Level 1                |     20 |        71 |   71 |
+| Jail Level 2                |     20 |        71 |   71 |
+| Jail Level 3                |     20 |        71 |   71 |
+| Inner Cloister              |     21 |        72 |   72 |
+| Cathedral                   |     21 |        72 |   72 |
+| Catacombs Level 1           |     21 |        72 |   72 |
+| Catacombs Level 2           |     21 |        73 |   73 |
+| Catacombs Level 3           |     21 |        73 |   73 |
+| Catacombs Level 4           |     21 |        73 |   73 |
+| Tristram                    |     43 |        76 |   76 |
+| Moo Moo Farm                |     54 |        81 |   81 |
+| ____________________        | ______ | _________ | ____ |
+
 
 
 <center>**Act 2: The Secret of the Vizjerei**</center>
