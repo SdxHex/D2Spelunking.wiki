@@ -1,6 +1,7 @@
 <h1>Set Items</h1>
 
-<details><summary><b>Civerb's Vestments Set Bonuses</b></summary>
+<details><summary><b>Civerb's Vestments</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Civerb's Vestments Set Bonuses
 
 **Full Set Bonus**
@@ -56,7 +57,10 @@
 </ul>
 </details>
 
-<details><summary><b>Hsarus' Defense Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Hsarus' Defense</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Hsarus' Defense Set Bonuses
 
 **2 Partial Set Bonus**
@@ -111,7 +115,10 @@
 </ul>
 </details>
 
-<details><summary><b>Cleglaw's Brace Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Cleglaw's Brace</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Cleglaw's Brace Set Bonuses
 
 **2 Partial Set Bonus**
@@ -167,7 +174,10 @@
 </ul>
 </details>
 
-<details><summary><b>Iratha's Finery Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Iratha's Finery</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Iratha's Finery Set Bonuses
 
 **2 Partial Set Bonus**
@@ -243,7 +253,10 @@
 </ul>
 </details>
 
-<details><summary><b>Isenhart's Armory Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Isenhart's Armory</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Isenhart's Armory Set Bonuses
 
 **2 Partial Set Bonus**
@@ -317,7 +330,10 @@
 </ul>
 </details>
 
-<details><summary><b>Vidala's Rig Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Vidala's Rig</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Vidala's Rig Set Bonuses
 
 **2 Partial Set Bonus**
@@ -392,7 +408,10 @@
 </ul>
 </details>
 
-<details><summary><b>Milabrega's Regalia Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Milabrega's Regalia</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Milabrega's Regalia Set Bonuses
 
 **2 Partial Set Bonus**
@@ -465,7 +484,10 @@
 </ul>
 </details>
 
-<details><summary><b>Cathan's Traps Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Cathan's Traps</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Cathan's Traps Set Bonuses
 
 **2 Partial Set Bonus**
@@ -557,7 +579,10 @@
 </ul>
 </details>
 
-<details><summary><b>Tancred's Battlegear Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Tancred's Battlegear</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Tancred's Battlegear Set Bonuses
 
 **2 Partial Set Bonus**
@@ -647,7 +672,10 @@
 </ul>
 </details>
 
-<details><summary><b>Sigon's Complete Steel Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Sigon's Complete Steel</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Sigon's Complete Steel Set Bonuses
 
 **2 Partial Set Bonus**
@@ -746,7 +774,10 @@
 </ul>
 </details>
 
-<details><summary><b>Infernal Tools Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Infernal Tools</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Infernal Tools Set Bonuses
 
 **2 Partial Set Bonus**
@@ -808,7 +839,10 @@
 </ul>
 </details>
 
-<details><summary><b>Berserker's Garb Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Berserker's Garb</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Berserker's Garb Set Bonuses
 
 **2 Partial Set Bonus**
@@ -864,7 +898,10 @@
 </ul>
 </details>
 
-<details><summary><b>Death's Disguise Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Death's Disguise</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Death's Disguise Set Bonuses
 
 **2 Partial Set Bonus**
@@ -919,7 +956,10 @@
 </ul>
 </details>
 
-<details><summary><b>Angelical Raiment Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Angelical Raiment</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Angelical Raiment Set Bonuses
 
 **2 Partial Set Bonus**
@@ -996,7 +1036,10 @@
 </ul>
 </details>
 
-<details><summary><b>Arctic Gear Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Arctic Gear</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Arctic Gear Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1071,7 +1114,10 @@
 </ul>
 </details>
 
-<details><summary><b>Arcanna's Tricks Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Arcanna's Tricks</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Arcanna's Tricks Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1149,7 +1195,10 @@
 </ul>
 </details>
 
-<details><summary><b>nan Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>nan</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### nan Set Bonuses
 
 </details>
@@ -1159,7 +1208,10 @@
 <p><b>LvlReq:</b> nan</p>
 </details>
 
-<details><summary><b>Natalya's Odium Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Natalya's Odium</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Natalya's Odium Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1237,7 +1289,10 @@
 </ul>
 </details>
 
-<details><summary><b>Aldur's Watchtower Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Aldur's Watchtower</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Aldur's Watchtower Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1342,7 +1397,10 @@
 </ul>
 </details>
 
-<details><summary><b>Immortal King Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Immortal King</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Immortal King Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1485,7 +1543,10 @@
 </ul>
 </details>
 
-<details><summary><b>Tal Rasha's Wrappings Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Tal Rasha's Wrappings</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Tal Rasha's Wrappings Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1596,7 +1657,10 @@
 </ul>
 </details>
 
-<details><summary><b>Griswold's Legacy Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Griswold's Legacy</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Griswold's Legacy Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1677,7 +1741,10 @@
 </ul>
 </details>
 
-<details><summary><b>Trang-Oul's Avatar Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Trang-Oul's Avatar</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Trang-Oul's Avatar Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1784,7 +1851,10 @@
 </ul>
 </details>
 
-<details><summary><b>M'avina's Battle Hymn Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>M'avina's Battle Hymn</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### M'avina's Battle Hymn Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1895,7 +1965,10 @@
 </ul>
 </details>
 
-<details><summary><b>The Disciple Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>The Disciple</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### The Disciple Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1992,7 +2065,10 @@
 </ul>
 </details>
 
-<details><summary><b>Heaven's Brethren Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Heaven's Brethren</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Heaven's Brethren Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2065,7 +2141,10 @@
 </ul>
 </details>
 
-<details><summary><b>Orphan's Call Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Orphan's Call</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Orphan's Call Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2138,7 +2217,10 @@
 </ul>
 </details>
 
-<details><summary><b>Hwanin's Majesty Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Hwanin's Majesty</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Hwanin's Majesty Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2205,7 +2287,10 @@
 </ul>
 </details>
 
-<details><summary><b>Sazabi's Grand Tribute Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Sazabi's Grand Tribute</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Sazabi's Grand Tribute Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2261,7 +2346,10 @@
 </ul>
 </details>
 
-<details><summary><b>Bul-Kathos' Children Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Bul-Kathos' Children</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Bul-Kathos' Children Set Bonuses
 
 **Full Set Bonus**
@@ -2301,7 +2389,10 @@
 </ul>
 </details>
 
-<details><summary><b>Cow King's Leathers Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Cow King's Leathers</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Cow King's Leathers Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2390,7 +2481,10 @@
 </ul>
 </details>
 
-<details><summary><b>Naj's Ancient Set Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Naj's Ancient Set</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Naj's Ancient Set Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2451,7 +2545,10 @@
 </ul>
 </details>
 
-<details><summary><b>McAuley's Folly Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>McAuley's Folly</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### McAuley's Folly Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2516,7 +2613,10 @@
 </ul>
 </details>
 
-<details><summary><b>Heavens Tempest Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Heavens Tempest</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Heavens Tempest Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2628,7 +2728,10 @@
 </ul>
 </details>
 
-<details><summary><b>Atanea's Flame March Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Atanea's Flame March</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Atanea's Flame March Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2737,7 +2840,10 @@
 </ul>
 </details>
 
-<details><summary><b>Divine Judgment Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Divine Judgment</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Divine Judgment Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2822,7 +2928,10 @@
 </ul>
 </details>
 
-<details><summary><b>Dusk Whisper Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Dusk Whisper</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Dusk Whisper Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2898,7 +3007,10 @@
 </ul>
 </details>
 
-<details><summary><b>Elemental Harmony Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Elemental Harmony</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Elemental Harmony Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2968,7 +3080,10 @@
 </ul>
 </details>
 
-<details><summary><b>Cryptwalker Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Cryptwalker</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Cryptwalker Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3042,7 +3157,10 @@
 </ul>
 </details>
 
-<details><summary><b>Elemental Dominion Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Elemental Dominion</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Elemental Dominion Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3122,7 +3240,10 @@
 </ul>
 </details>
 
-<details><summary><b>Elven Grace Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Elven Grace</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Elven Grace Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3196,7 +3317,10 @@
 </ul>
 </details>
 
-<details><summary><b>Greyhawk's Legacy Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Greyhawk's Legacy</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Greyhawk's Legacy Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3269,7 +3393,10 @@
 </ul>
 </details>
 
-<details><summary><b>Silent Predators Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Silent Predators</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Silent Predators Set Bonuses
 
 **4 Partial Set Bonus**
@@ -3350,7 +3477,10 @@
 </ul>
 </details>
 
-<details><summary><b>Winter's Embrace Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Winter's Embrace</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Winter's Embrace Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3425,7 +3555,10 @@
 </ul>
 </details>
 
-<details><summary><b>Cycle of Seasons Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Cycle of Seasons</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Cycle of Seasons Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3504,7 +3637,10 @@
 </ul>
 </details>
 
-<details><summary><b>Relics of the Forgotten Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Relics of the Forgotten</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Relics of the Forgotten Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3619,7 +3755,10 @@
 </ul>
 </details>
 
-<details><summary><b>Insight of the Zealous Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Insight of the Zealous</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Insight of the Zealous Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3717,7 +3856,10 @@
 </ul>
 </details>
 
-<details><summary><b>Hades' Dominion Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Hades' Dominion</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Hades' Dominion Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3808,7 +3950,10 @@
 </ul>
 </details>
 
-<details><summary><b>Darque's Mystique Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Darque's Mystique</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Darque's Mystique Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3888,7 +4033,10 @@
 </ul>
 </details>
 
-<details><summary><b>Havoc's Call Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Havoc's Call</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Havoc's Call Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3970,7 +4118,10 @@
 </ul>
 </details>
 
-<details><summary><b>Hadriel's Enchantment Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Hadriel's Enchantment</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Hadriel's Enchantment Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4082,7 +4233,10 @@
 </ul>
 </details>
 
-<details><summary><b>Celestial Refuge Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Celestial Refuge</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Celestial Refuge Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4162,7 +4316,10 @@
 </ul>
 </details>
 
-<details><summary><b>Celestial Descent Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Celestial Descent</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Celestial Descent Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4232,7 +4389,10 @@
 </ul>
 </details>
 
-<details><summary><b>Volf's Phantom Brigade Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Volf's Phantom Brigade</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Volf's Phantom Brigade Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4313,7 +4473,10 @@
 </ul>
 </details>
 
-<details><summary><b>Salander's Wrath Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Salander's Wrath</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Salander's Wrath Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4374,7 +4537,10 @@
 </ul>
 </details>
 
-<details><summary><b>Jerhyn's Dragonheart Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Jerhyn's Dragonheart</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Jerhyn's Dragonheart Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4433,7 +4599,10 @@
 </ul>
 </details>
 
-<details><summary><b>Onyx's Cosmic Fury Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Onyx's Cosmic Fury</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Onyx's Cosmic Fury Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4538,7 +4707,10 @@
 </ul>
 </details>
 
-<details><summary><b>The Arcane Spin Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>The Arcane Spin</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### The Arcane Spin Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4648,7 +4820,10 @@
 </ul>
 </details>
 
-<details><summary><b>Darkmage's Shadowform Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Darkmage's Shadowform</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Darkmage's Shadowform Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4755,7 +4930,10 @@
 </ul>
 </details>
 
-<details><summary><b>Chaos Infusion Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Chaos Infusion</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Chaos Infusion Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4863,7 +5041,10 @@
 </ul>
 </details>
 
-<details><summary><b>Aiel's Valor Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Aiel's Valor</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Aiel's Valor Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4966,7 +5147,10 @@
 </ul>
 </details>
 
-<details><summary><b>Path of Nefarius Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Path of Nefarius</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Path of Nefarius Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5044,7 +5228,10 @@
 </ul>
 </details>
 
-<details><summary><b>The Dark Weave Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>The Dark Weave</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### The Dark Weave Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5102,7 +5289,10 @@
 </ul>
 </details>
 
-<details><summary><b>Monarch's Dominion Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Monarch's Dominion</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Monarch's Dominion Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5216,7 +5406,10 @@
 </ul>
 </details>
 
-<details><summary><b>Char's Twilight Path Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Char's Twilight Path</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Char's Twilight Path Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5254,7 +5447,10 @@
 </ul>
 </details>
 
-<details><summary><b>Zhoulomcrist's Curse Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Zhoulomcrist's Curse</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Zhoulomcrist's Curse Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5336,7 +5532,10 @@
 </ul>
 </details>
 
-<details><summary><b>Blood Warlord's Arsenal Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Blood Warlord's Arsenal</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Blood Warlord's Arsenal Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5465,7 +5664,10 @@
 </ul>
 </details>
 
-<details><summary><b>Necrotic Mastery Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Necrotic Mastery</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Necrotic Mastery Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5562,7 +5764,10 @@
 </ul>
 </details>
 
-<details><summary><b>Marhawkman's Guise Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Marhawkman's Guise</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Marhawkman's Guise Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5638,7 +5843,10 @@
 </ul>
 </details>
 
-<details><summary><b>Ethereal Guardians Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Ethereal Guardians</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Ethereal Guardians Set Bonuses
 
 **3 Partial Set Bonus**
@@ -5710,7 +5918,10 @@
 </ul>
 </details>
 
-<details><summary><b>Serpent's Wisdom Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Serpent's Wisdom</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Serpent's Wisdom Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5766,7 +5977,10 @@
 </ul>
 </details>
 
-<details><summary><b>Mallet of Legends Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Mallet of Legends</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Mallet of Legends Set Bonuses
 
 **Full Set Bonus**
@@ -5821,7 +6035,10 @@
 </ul>
 </details>
 
-<details><summary><b>Dimensional Journey Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Dimensional Journey</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Dimensional Journey Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5936,7 +6153,10 @@
 </ul>
 </details>
 
-<details><summary><b>Dragon's Essence Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Dragon's Essence</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Dragon's Essence Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6028,7 +6248,10 @@
 </ul>
 </details>
 
-<details><summary><b>Grim Conquest Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Grim Conquest</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Grim Conquest Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6122,7 +6345,10 @@
 </ul>
 </details>
 
-<details><summary><b>Siege of the Wyrm Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Siege of the Wyrm</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Siege of the Wyrm Set Bonuses
 
 **3 Partial Set Bonus**
@@ -6180,7 +6406,10 @@
 </ul>
 </details>
 
-<details><summary><b>Bonecraft Mystique Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Bonecraft Mystique</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Bonecraft Mystique Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6249,7 +6478,10 @@
 </ul>
 </details>
 
-<details><summary><b>Winged Warrior Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Winged Warrior</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Winged Warrior Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6327,7 +6559,10 @@
 </ul>
 </details>
 
-<details><summary><b>Inferno's Reach Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Inferno's Reach</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Inferno's Reach Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6419,7 +6654,10 @@
 </ul>
 </details>
 
-<details><summary><b>Chaos of the Stygian Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Chaos of the Stygian</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Chaos of the Stygian Set Bonuses
 
 **Full Set Bonus**
@@ -6471,7 +6709,10 @@
 </ul>
 </details>
 
-<details><summary><b>Ogre's Might Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Ogre's Might</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Ogre's Might Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6544,7 +6785,10 @@
 </ul>
 </details>
 
-<details><summary><b>Mage's War Gear Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Mage's War Gear</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Mage's War Gear Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6628,7 +6872,10 @@
 </ul>
 </details>
 
-<details><summary><b>Night's Cleaver Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Night's Cleaver</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Night's Cleaver Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6740,7 +6987,10 @@
 </ul>
 </details>
 
-<details><summary><b>Wyrm's Fury Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Wyrm's Fury</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Wyrm's Fury Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6836,7 +7086,10 @@
 </ul>
 </details>
 
-<details><summary><b>Crystal Vanguard Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Crystal Vanguard</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Crystal Vanguard Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6928,7 +7181,10 @@
 </ul>
 </details>
 
-<details><summary><b>Spineguard Bastion Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Spineguard Bastion</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Spineguard Bastion Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7010,7 +7266,10 @@
 </ul>
 </details>
 
-<details><summary><b>Ancient's Guard Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Ancient's Guard</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Ancient's Guard Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7085,7 +7344,10 @@
 </ul>
 </details>
 
-<details><summary><b>Infernal Might Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Infernal Might</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Infernal Might Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7178,7 +7440,10 @@
 </ul>
 </details>
 
-<details><summary><b>Netherbane Ward Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Netherbane Ward</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Netherbane Ward Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7280,7 +7545,10 @@
 </ul>
 </details>
 
-<details><summary><b>Leviathan's Clasp Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Leviathan's Clasp</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Leviathan's Clasp Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7352,7 +7620,10 @@
 </ul>
 </details>
 
-<details><summary><b>Lacquered Legacy Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Lacquered Legacy</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Lacquered Legacy Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7470,7 +7741,10 @@
 </ul>
 </details>
 
-<details><summary><b>Shadow's Enigma Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Shadow's Enigma</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Shadow's Enigma Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7542,7 +7816,10 @@
 </ul>
 </details>
 
-<details><summary><b>Elemental Circle Set Bonuses</b></summary>
+</details>
+
+<details><summary><b>Elemental Circle</b></summary>
+<details><summary><b>Set Bonuses</b></summary>
 ### Elemental Circle Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7608,3 +7885,4 @@
 </ul>
 </details>
 
+</details>
