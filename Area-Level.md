@@ -2,6 +2,9 @@
 ![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/33eccf4d-93d7-484c-8c30-0a6a8e50b573)
 <center>**Act 1: The Sightless Eye**</center>
 
+<details>
+<summary>Act 1 - Town: Rogue Encampment</summary>
+
 | Location                    | Normal | Nightmare | Hell |
 |-----------------------------|-------:|----------:|-----:|
 | Rogue Encampment            |       |           |      |
@@ -44,6 +47,8 @@
 | Tristram                    |     43 |        76 |   76 |
 | Moo Moo Farm                |     54 |        81 |   81 |
 | ____________________        | ______ | _________ | ____ |
+
+</details>
 
 
 
