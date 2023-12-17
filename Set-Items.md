@@ -21,7 +21,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Large Shield</summary>
 
@@ -108,7 +108,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Chain Boots</summary>
 
@@ -194,7 +194,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Long Sword</summary>
 
@@ -288,7 +288,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Amulet</summary>
 
@@ -398,7 +398,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Broad Sword</summary>
 
@@ -508,7 +508,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Long Battle Bow</summary>
 
@@ -620,7 +620,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Kite Shield</summary>
 
@@ -728,7 +728,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Battle Staff</summary>
 
@@ -858,7 +858,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Military Pick</summary>
 
@@ -989,7 +989,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Gauntlets</summary>
 
@@ -1132,7 +1132,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Cap</summary>
 
@@ -1219,7 +1219,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Helm</summary>
 
@@ -1304,7 +1304,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Leather Gloves</summary>
 
@@ -1395,7 +1395,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Sabre</summary>
 
@@ -1506,7 +1506,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Short War Bow</summary>
 
@@ -1620,7 +1620,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Amulet</summary>
 
@@ -1715,7 +1715,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>nan</summary>
 
@@ -1766,7 +1766,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Grim Helm</summary>
 
@@ -1878,7 +1878,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Hunter's Guise</summary>
 
@@ -2029,7 +2029,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Avenger Guard</summary>
 
@@ -2210,7 +2210,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Mesh Belt</summary>
 
@@ -2357,7 +2357,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Corona</summary>
 
@@ -2474,7 +2474,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Bone Visage</summary>
 
@@ -2624,7 +2624,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Diadem</summary>
 
@@ -2781,7 +2781,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Amulet</summary>
 
@@ -2911,7 +2911,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Reinforced Mace</summary>
 
@@ -3021,7 +3021,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Winged Helm</summary>
 
@@ -3121,7 +3121,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Grand Crown</summary>
 
@@ -3217,7 +3217,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Cryptic Sword</summary>
 
@@ -3297,7 +3297,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Colossus Blade</summary>
 
@@ -3364,7 +3364,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>War Hat</summary>
 
@@ -3490,7 +3490,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Elder Staff</summary>
 
@@ -3578,7 +3578,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Cap</summary>
 
@@ -3683,7 +3683,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Heavy Gloves</summary>
 
@@ -3840,7 +3840,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Circlet</summary>
 
@@ -3989,7 +3989,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Quilted Armor</summary>
 
@@ -4108,7 +4108,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Hatchet hands</summary>
 
@@ -4220,7 +4220,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Ring</summary>
 
@@ -4325,7 +4325,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Zombie Head</summary>
 
@@ -4436,7 +4436,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Sacred Globe</summary>
 
@@ -4551,7 +4551,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Stag Bow</summary>
 
@@ -4661,7 +4661,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Plate Mail</summary>
 
@@ -4766,7 +4766,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Bone Shield</summary>
 
@@ -4888,7 +4888,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Circlet</summary>
 
@@ -4999,7 +4999,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Ancient Armor</summary>
 
@@ -5126,7 +5126,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Breast Plate</summary>
 
@@ -5284,7 +5284,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Battle Gauntlets</summary>
 
@@ -5417,7 +5417,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Demonhide Armor</summary>
 
@@ -5547,7 +5547,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Savage Helmet</summary>
 
@@ -5664,7 +5664,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Tigulated Mail</summary>
 
@@ -5791,7 +5791,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Sharkskin Boots</summary>
 
@@ -5939,7 +5939,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Cloudy Sphere</summary>
 
@@ -6054,7 +6054,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Ring</summary>
 
@@ -6157,7 +6157,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Grim Shield</summary>
 
@@ -6269,7 +6269,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Partizan</summary>
 
@@ -6359,7 +6359,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Tigulated Mail</summary>
 
@@ -6458,7 +6458,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Myrmidon Greaves</summary>
 
@@ -6604,7 +6604,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Tiara</summary>
 
@@ -6757,7 +6757,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Boneweave</summary>
 
@@ -6907,7 +6907,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Amulet</summary>
 
@@ -7057,7 +7057,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Matriarchal Javelins</summary>
 
@@ -7197,7 +7197,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Thresher</summary>
 
@@ -7305,7 +7305,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Lacquered Plate</summary>
 
@@ -7395,7 +7395,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Battle Belt</summary>
 
@@ -7561,7 +7561,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Dusk Shroud</summary>
 
@@ -7618,7 +7618,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>War Hat</summary>
 
@@ -7746,7 +7746,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Gauntlets</summary>
 
@@ -7918,7 +7918,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Demonhide Sash</summary>
 
@@ -8051,7 +8051,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Vampirebone Gloves</summary>
 
@@ -8155,7 +8155,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Ghost Armor</summary>
 
@@ -8260,7 +8260,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Serpentskin</summary>
 
@@ -8337,7 +8337,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Demonhide Armor</summary>
 
@@ -8439,7 +8439,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Trellised Armor</summary>
 
@@ -8597,7 +8597,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Tigulated Mail</summary>
 
@@ -8725,7 +8725,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Mesh Armor</summary>
 
@@ -8850,7 +8850,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Russet Armor</summary>
 
@@ -8941,7 +8941,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Templar Coat</summary>
 
@@ -9043,7 +9043,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Sharktooth Armor</summary>
 
@@ -9160,7 +9160,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Embossed Armor</summary>
 
@@ -9280,7 +9280,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Chaos Armor</summary>
 
@@ -9374,7 +9374,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Ornate Plate</summary>
 
@@ -9484,7 +9484,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Mage Plate</summary>
 
@@ -9611,7 +9611,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Dusk Shroud</summary>
 
@@ -9764,7 +9764,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Wyrmhide</summary>
 
@@ -9894,7 +9894,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Diamond Mail</summary>
 
@@ -10023,7 +10023,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Boneweave</summary>
 
@@ -10144,7 +10144,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Great Haberk</summary>
 
@@ -10251,7 +10251,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Balrog Skin</summary>
 
@@ -10387,7 +10387,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Hellforge Plate</summary>
 
@@ -10525,7 +10525,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Kraken Shell</summary>
 
@@ -10639,7 +10639,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Lacquered Plate</summary>
 
@@ -10790,7 +10790,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Shadow Plate</summary>
 
@@ -10893,7 +10893,7 @@
 </li>
 </ul>
 <ul>
-<li>### Set Items
+<li>Set Items
 <ul>
 <li><details><summary>Ring</summary>
 
