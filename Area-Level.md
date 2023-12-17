@@ -12,7 +12,7 @@
 | Tamoe Highland      |     14 |        69 |   85 |
 | Catacombs           |     23 |        85 |   87 |
 | ____________________|________|___________|_____|
-|                     |        |           |     |
+
 
 <center>**Act 2: The Secret of the Vizjerei**</center>
 
@@ -25,7 +25,7 @@
 | Valley of Snakes    |     30 |        77 |   90 |
 | Canyon of the Magi  |     31 |        79 |   90 |
 | ____________________|________|___________|_____|
-|                     |        |           |     |
+
 
 <center>**Act 3: The Infernal Gate**</center>
 
@@ -44,7 +44,7 @@
 | Ruined Temple        |     42 |        85 |   94 |
 | Durance of Hate      |     51 |        83 |   94 |
 | ____________________|________|___________|_____|
-|                     |        |           |     |
+
 <center>**Act 4: The Harrowing**</center>
 
 | Location            | Normal | Nightmare | Hell  |
@@ -55,7 +55,7 @@
 | River of Flame      |     54 |        85 |   125 |
 | The Chaos Sanctuary |     54 |        85 |   125 |
 | ____________________|________|___________|______|
-|                     |        |           |      |
+
 
 <center>**Act 5: Lord of Destruction**</center>
 
@@ -87,4 +87,3 @@
 | Furnace of Pain     |     50 |        83 |   135 |
 | Tristram            |     50 |        83 |   135 |
 | ____________________|________|___________|______|
-|                     |        |           |      |
