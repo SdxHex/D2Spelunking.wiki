@@ -6,9 +6,9 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 15 +# to Strength</li>
 <li>- 200 +#% Damage to Undead</li>
@@ -90,14 +90,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
 <li>- 5 Attacker Takes Damage of #</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 5 +# to Maximum Damage</li>
 <li>- 1 Cannot Be Frozen</li>
@@ -175,14 +175,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
 <li>- 50 +# Defense</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 +# Defense</li>
 <li>- 6 #% Mana stolen per hit</li>
@@ -261,7 +261,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -274,7 +274,7 @@
 <li>- 24 Piercing Attack</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 20 All Resistances +#</li>
 <li>- 10 +#% to Maximum Fire Resist</li>
@@ -373,7 +373,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -385,7 +385,7 @@
 <li>- 10 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 5 #% Life stolen per hit</li>
 <li>- 10 All Resistances +#</li>
@@ -483,7 +483,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -496,7 +496,7 @@
 <li>- 15 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- nan - nan +# to Maximum Cold Damage (Based on Character Level)</li>
 <li>- 1 Freezes Target +#</li>
@@ -594,7 +594,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -608,7 +608,7 @@
 <li>- 1 Cannot Be Frozen</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 8 #% Life stolen per hit</li>
 <li>- 2 +# to Paladin Skill Levels</li>
@@ -702,7 +702,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -715,7 +715,7 @@
 <li>- 25 Lightning Resist +#%</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 60 +# to Attack Rating</li>
 <li>- 3 Magic Damage Reduced by #</li>
@@ -834,7 +834,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -846,7 +846,7 @@
 <li>- 5 #% Life stolen per hit</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 75 #% Extra Gold from Monsters</li>
 <li>- 10 All Resistances +#</li>
@@ -964,7 +964,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -976,7 +976,7 @@
 <li>- 100 +# Defense</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 12 Fire Resist +#%</li>
 <li>- 12 Attacker Takes Damage of #</li>
@@ -1106,7 +1106,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -1118,7 +1118,7 @@
 <li>- 10 +# to Mana</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 20 #% Bonus to Attack Rating</li>
 <li>- 1 +# to Necromancer Skill Levels</li>
@@ -1200,14 +1200,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
 <li>- 50 +# to Life</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 75 Poison Length Reduced by #%</li>
 <li>- 16 +# to Minimum Poison Damage</li>
@@ -1286,14 +1286,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
 <li>- 8 #% Life stolen per hit</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 40 #% Bonus to Attack Rating</li>
 <li>- 10 +# to Minimum Damage</li>
@@ -1371,7 +1371,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -1383,7 +1383,7 @@
 <li>- 50 +# to Mana</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 25 All Resistances +#</li>
 <li>- 1 Half Freeze Duration</li>
@@ -1484,7 +1484,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -1496,7 +1496,7 @@
 <li>- 50 +# to Life</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- nan - nan +# to Maximum Cold Damage (Based on Character Level)</li>
 <li>- 1 Cannot Be Frozen</li>
@@ -1595,7 +1595,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -1608,7 +1608,7 @@
 <li>- 12 Regenerate Mana #%</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 20 +#% Faster Cast Rate</li>
 <li>- 5 #% Mana stolen per hit</li>
@@ -1709,7 +1709,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 </ul>
 </li>
@@ -1735,7 +1735,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -1752,7 +1752,7 @@
 <li>- 20 Poison Resist +#%</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 All Resistances +#</li>
 <li>- 3 +# to Assassin Skill Levels</li>
@@ -1847,7 +1847,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -1864,7 +1864,7 @@
 <li>- 10 #% Life stolen per hit</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 All Resistances +#</li>
 <li>- 3 +# to Druid Skill Levels</li>
@@ -1990,7 +1990,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -2015,7 +2015,7 @@
 <li>- 3 +# to Vitality (Based on Character Level)</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 All Resistances +#</li>
 <li>- 3 +#  to Barbarian Skill Levels</li>
@@ -2180,7 +2180,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -2197,7 +2197,7 @@
 <li>- 25 +#% Faster Hit Recovery</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 All Resistances +#</li>
 <li>- 3 +# to Sorceress Skill Levels</li>
@@ -2332,7 +2332,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -2344,7 +2344,7 @@
 <li>- 30 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 All Resistances +#</li>
 <li>- 3 +# to Paladin Skill Levels</li>
@@ -2447,7 +2447,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -2460,7 +2460,7 @@
 <li>- 15 Regenerate Mana #%</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 All Resistances +#</li>
 <li>- 3 +# to Necromancer Skill Levels</li>
@@ -2593,7 +2593,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -2611,7 +2611,7 @@
 <li>- 45 -#% to Enemy Cold Resistance</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 All Resistances +#</li>
 <li>- 3 +# to Amazon Skill Levels</li>
@@ -2746,7 +2746,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -2768,7 +2768,7 @@
 <li>- 10 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 All Resistances +#</li>
 <li>- 3 +# to All Skills</li>
@@ -2885,7 +2885,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -2898,7 +2898,7 @@
 <li>- nan - nan +# to Maximum Fire Damage (Based on Character Level)</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 All Resistances +#</li>
 <li>- 2 +# to All Skills</li>
@@ -2990,7 +2990,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -3007,7 +3007,7 @@
 <li>- 100 +# Defense</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 +# to Life</li>
 <li>- 10 +# to Dexterity</li>
@@ -3097,7 +3097,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -3109,7 +3109,7 @@
 <li>- 200 +# Defense</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 20 #% Life stolen per hit</li>
@@ -3196,7 +3196,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -3204,7 +3204,7 @@
 <li>- 75 Poison Length Reduced by #%</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 30 All Resistances +#</li>
 <li>- 15 #% Life stolen per hit</li>
@@ -3279,9 +3279,9 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 200 Adds #-# Fire Damage</li>
 <li>- 2 +# to All Skills</li>
@@ -3341,7 +3341,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -3349,7 +3349,7 @@
 <li>- 100 +# Defense</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 100 +# Maximum Stamina</li>
 <li>- 20 +# to Strength</li>
@@ -3466,7 +3466,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -3474,7 +3474,7 @@
 <li>- nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 <li>- 20 Replenish Life +#</li>
@@ -3554,7 +3554,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -3566,7 +3566,7 @@
 <li>- 75 +# to Attack Rating</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
@@ -3651,7 +3651,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -3669,7 +3669,7 @@
 <li>- 45 -#% to Enemy Lightning Resistance</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 <li>- 20 Replenish Life +#</li>
@@ -3808,7 +3808,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -3825,7 +3825,7 @@
 <li>- 45 -#% to Enemy Fire Resistance</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 All Resistances +#</li>
 <li>- 3 +# to Amazon Skill Levels</li>
@@ -3959,7 +3959,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -3977,7 +3977,7 @@
 <li>- 5 +#% to Maximum Lightning Resist</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 15 Monster Magic Immunity is Sundered</li>
 <li>- 2 +# to Paladin Skill Levels</li>
@@ -4084,7 +4084,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -4096,7 +4096,7 @@
 <li>- 10 +# to Strength</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to Assassin Skill Levels</li>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
@@ -4196,7 +4196,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -4208,7 +4208,7 @@
 <li>- 10 +# to Energy</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to Druid Skill Levels</li>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
@@ -4301,7 +4301,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -4313,7 +4313,7 @@
 <li>- 10 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to Necromancer Skill Levels</li>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
@@ -4411,7 +4411,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -4423,7 +4423,7 @@
 <li>- 20 +#% Faster Cast Rate</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to Sorceress Skill Levels</li>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
@@ -4527,7 +4527,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -4539,7 +4539,7 @@
 <li>- 30 +# to Life</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to Amazon Skill Levels</li>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
@@ -4637,7 +4637,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -4649,7 +4649,7 @@
 <li>- 4 +# to Mana after each Kill</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to Paladin Skill Levels</li>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
@@ -4746,14 +4746,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 4 Partial Set Bonus
 <ul>
 <li>- 20 +#% Faster Block Rate</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 <li>- 30 All Resistances +#</li>
@@ -4864,7 +4864,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -4876,7 +4876,7 @@
 <li>- 15 All Resistances +#</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 <li>- 5 #% Mana stolen per hit</li>
@@ -4975,7 +4975,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -4987,7 +4987,7 @@
 <li>- 25 All Resistances +#</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 <li>- 30 All Resistances +#</li>
@@ -5090,7 +5090,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -5112,7 +5112,7 @@
 <li>- 15 +# to Vitality</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 40 All Resistances +#</li>
@@ -5253,7 +5253,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -5270,7 +5270,7 @@
 <li>- 20 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to Paladin Skill Levels</li>
 <li>- 60 All Resistances +#</li>
@@ -5392,7 +5392,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -5404,7 +5404,7 @@
 <li>- 3 +# to [Skill] ([Class] only)</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to Necromancer Skill Levels</li>
 <li>- 20 +# Fire Absorb</li>
@@ -5522,7 +5522,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -5534,7 +5534,7 @@
 <li>- 200 +#% Damage to Demons</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +#  to Barbarian Skill Levels</li>
 <li>- 40 All Resistances +#</li>
@@ -5638,7 +5638,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -5651,7 +5651,7 @@
 <li>- 3 +# to [Skill] ([Class] only)</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to Druid Skill Levels</li>
 <li>- 50 All Resistances +#</li>
@@ -5756,7 +5756,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -5778,7 +5778,7 @@
 <li>- 10 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to Amazon Skill Levels</li>
 <li>- 50 All Resistances +#</li>
@@ -5914,7 +5914,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -5926,7 +5926,7 @@
 <li>- 50 Regenerate Mana #%</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to Sorceress Skill Levels</li>
 <li>- 50 All Resistances +#</li>
@@ -6029,7 +6029,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -6041,7 +6041,7 @@
 <li>- -5 +#% to Experience Gained</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 25 All Resistances +#</li>
@@ -6132,7 +6132,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -6144,7 +6144,7 @@
 <li>- -2 Replenish Life +#</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 35 All Resistances +#</li>
@@ -6249,14 +6249,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
 <li>- 20 +#% Increased Attack Speed</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 <li>- 25 - 50 Adds #-# Damage</li>
@@ -6340,14 +6340,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
 <li>- 15 All Resistances +#</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 <li>- 25 All Resistances +#</li>
@@ -6429,7 +6429,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -6446,7 +6446,7 @@
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 3 +# to All Skills</li>
 <li>- 50 All Resistances +#</li>
@@ -6576,7 +6576,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -6593,7 +6593,7 @@
 <li>- 50 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 4 +# to All Skills</li>
 <li>- 50 All Resistances +#</li>
@@ -6728,7 +6728,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -6745,7 +6745,7 @@
 <li>- 20 +# to all Attributes</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 4 +# to All Skills</li>
 <li>- 50 All Resistances +#</li>
@@ -6877,7 +6877,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -6894,7 +6894,7 @@
 <li>- 25 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 4 +# to All Skills</li>
 <li>- 50 All Resistances +#</li>
@@ -7027,7 +7027,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -7044,7 +7044,7 @@
 <li>- 2 +#% to Experience Gained</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 3 +# to All Skills</li>
 <li>- 50 All Resistances +#</li>
@@ -7172,7 +7172,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -7184,7 +7184,7 @@
 <li>- -10 +#% to Experience Gained</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 5 +# to All Skills</li>
 <li>- 100 All Resistances +#</li>
@@ -7285,14 +7285,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
 <li>- 20 +# to all Attributes</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 25 All Resistances +#</li>
@@ -7373,7 +7373,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -7385,7 +7385,7 @@
 <li>- 50 +# to Mana</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 25 All Resistances +#</li>
 <li>- 1 +# to All Skills</li>
@@ -7528,7 +7528,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -7550,7 +7550,7 @@
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 200 #% Better Chance of Getting Magic Items</li>
 <li>- 1 +# to All Skills</li>
@@ -7594,7 +7594,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -7606,7 +7606,7 @@
 <li>- 50 Regenerate Mana #%</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 3 +# to All Skills</li>
 <li>- 30 Damage Reduced by #%</li>
@@ -7712,7 +7712,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -7734,7 +7734,7 @@
 <li>- 50 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
@@ -7888,7 +7888,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -7905,7 +7905,7 @@
 <li>- 1 +# to Necromancer Skill Levels</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 30 All Resistances +#</li>
 <li>- 5 - 10 #% Chance to cast level # [Skill] when struck</li>
@@ -8026,7 +8026,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -8038,7 +8038,7 @@
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 100 - 2 #% Chance to cast level # [Skill] when struck</li>
 <li>- 8 - 12 #% Chance to cast level # [Skill] on striking</li>
@@ -8135,14 +8135,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 3 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 100 +#% Enhanced Damage</li>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
@@ -8239,14 +8239,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
 <li>- 20 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 200 #% Extra Gold from Monsters</li>
 <li>- 100 #% Better Chance of Getting Magic Items</li>
@@ -8323,9 +8323,9 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 1 Slain Monsters Rest in Peace</li>
@@ -8405,7 +8405,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -8427,7 +8427,7 @@
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- nan - nan #% Extra Gold from Monsters (Based on Character Level)</li>
 <li>- 40 All Resistances +#</li>
@@ -8566,7 +8566,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -8583,7 +8583,7 @@
 <li>- 50 +#% Enhanced Damage</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 <li>- nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)</li>
@@ -8697,7 +8697,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -8714,7 +8714,7 @@
 <li>- 1 - 300 Adds #-# Lightning Damage</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 25 +#% to Experience Gained</li>
 <li>- nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)</li>
@@ -8831,14 +8831,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 3 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 300 #% Better Chance of Getting Magic Items</li>
 <li>- 25 - 50 Adds #-# Damage</li>
@@ -8918,7 +8918,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -8930,7 +8930,7 @@
 <li>- 15 +# to Vitality</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 3 +# to All Skills</li>
 <li>- 25 #% Bonus to Attack Rating</li>
@@ -9020,7 +9020,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -9032,7 +9032,7 @@
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 150 #% Better Chance of Getting Magic Items</li>
 <li>- 100 +# to Life</li>
@@ -9133,7 +9133,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -9150,7 +9150,7 @@
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 50 All Resistances +#</li>
 <li>- 50 Damage Reduced by #%</li>
@@ -9266,9 +9266,9 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 350 +# to Attack Rating</li>
@@ -9344,7 +9344,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -9361,7 +9361,7 @@
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 5 +# to All Skills</li>
 <li>- 25 +# to all Attributes</li>
@@ -9454,7 +9454,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -9471,7 +9471,7 @@
 <li>- 25 Damage Reduced by #%</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 4 +# to All Skills</li>
 <li>- 75 #% Better Chance of Getting Magic Items</li>
@@ -9577,7 +9577,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -9599,7 +9599,7 @@
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 3 +# to All Skills</li>
 <li>- 100 #% Extra Gold from Monsters</li>
@@ -9734,7 +9734,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -9751,7 +9751,7 @@
 <li>- 10 - 40 All Resistances +#</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
@@ -9870,7 +9870,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -9882,7 +9882,7 @@
 <li>- 25 +#% Faster Hit Recovery</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 40 All Resistances +#</li>
@@ -10000,7 +10000,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -10012,7 +10012,7 @@
 <li>- 20 #% Chance of Crushing Blow</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- nan - nan +# to Life (Based on Character Level)</li>
@@ -10118,7 +10118,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -10130,7 +10130,7 @@
 <li>- 50 +# to Life</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 75 #% Better Chance of Getting Magic Items</li>
 <li>- 30 All Resistances +#</li>
@@ -10226,7 +10226,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -10238,7 +10238,7 @@
 <li>- 10 +#% Increased Attack Speed</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 25 +# Fire Absorb</li>
@@ -10357,7 +10357,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -10374,7 +10374,7 @@
 <li>- 30 +#% Faster Block Rate</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 15 #% Increased Chance of Blocking</li>
@@ -10501,7 +10501,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -10513,7 +10513,7 @@
 <li>- 25 #% Deadly Strike</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 <li>- 66 #% Chance of Crushing Blow</li>
@@ -10606,7 +10606,7 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
@@ -10628,7 +10628,7 @@
 <li>- 2 +# to All Skills</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 40 All Resistances +#</li>
 <li>- 20 Replenish Life +#</li>
@@ -10769,14 +10769,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- 75 Piercing Attack</li>
 <li>- 13 - 31 #% Chance to cast level # [Skill] when struck</li>
@@ -10873,14 +10873,14 @@
 <details><summary>Set Details</summary>
 
 <ul>
-<li>### Set Bonuses
+<li>Set Bonuses
 <ul>
 <li>#### 2 Partial Set Bonus
 <ul>
 <li>- -15 Replenish Life +#</li>
 </ul>
 </li>
-<li>#### Full Set Bonus
+<li>Full Set Bonus
 <ul>
 <li>- -45 Replenish Life +#</li>
 <li>- -90 +#% to Experience Gained</li>
