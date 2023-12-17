@@ -34,41 +34,42 @@ An interesting aspect of the tempering mechanics is the marginal difference in r
 The following table showcases results from simulated runs, comparing the chances of rolling an 18 and rolling 12 or higher with each rune:
 
 
-| Rune  | Roll 18 (out of 15000) | Roll 12 or higher (out of 15000) |
-|-------|------------------------|----------------------------------|
-| El    | 1                      | 29                               |
-| Eld   | 0                      | 38                               |
-| Tir   | 0                      | 33                               |
-| Nef   | 2                      | 49                               |
-| Eth   | 1                      | 63                               |
-| Ith   | 1                      | 43                               |
-| Tal   | 2                      | 90                               |
-| Ral   | 3                      | 80                               |
-| Ort   | 2                      | 86                               |
-| Thul  | 3                      | 100                              |
-| Amn   | 0                      | 115                              |
-| Sol   | 3                      | 134                              |
-| Shael | 2                      | 150                              |
-| Dol   | 2                      | 154                              |
-| Hel   | 1                      | 175                              |
-| Io    | 3                      | 171                              |
-| Lum   | 6                      | 189                              |
-| Ko    | 2                      | 229                              |
-| Fal   | 4                      | 249                              |
-| Lem   | 4                      | 262                              |
-| Pul   | 2                      | 266                              |
-| Um    | 7                      | 276                              |
-| Mal   | 7                      | 307                              |
-| Ist   | 7                      | 321                              |
-| Gul   | 3                      | 326                              |
-| Vex   | 4                      | 398                              |
-| Ohm   | 6                      | 374                              |
-| Lo    | 9                      | 408                              |
-| Sur   | 9                      | 453                              |
-| Ber   | 8                      | 441                              |
-| Jah   | 15                     | 494                              |
-| Cham  | 7                      | 486                              |
-| Zod   | 5                      | 532                              |
+| Rune  | Roll 18 (out of 15000) | Roll 12 or higher (out of 15000) | Roll 8 or higher (out of 15000) |
+|-------|------------------------|----------------------------------|---------------------------------|
+| El    | 1                      | 29                               | 1277                            |
+| Eld   | 0                      | 38                               | 1444                            |
+| Tir   | 0                      | 33                               | 1376                            |
+| Nef   | 2                      | 49                               | 1559                            |
+| Eth   | 1                      | 63                               | 1671                            |
+| Ith   | 1                      | 43                               | 1708                            |
+| Tal   | 2                      | 90                               | 1846                            |
+| Ral   | 3                      | 80                               | 1827                            |
+| Ort   | 2                      | 86                               | 1978                            |
+| Thul  | 3                      | 100                              | 2096                            |
+| Amn   | 0                      | 115                              | 2149                            |
+| Sol   | 3                      | 134                              | 2246                            |
+| Shael | 2                      | 150                              | 2389                            |
+| Dol   | 2                      | 154                              | 2429                            |
+| Hel   | 1                      | 175                              | 2463                            |
+| Io    | 3                      | 171                              | 2483                            |
+| Lum   | 6                      | 189                              | 2660                            |
+| Ko    | 2                      | 229                              | 2914                            |
+| Fal   | 4                      | 249                              | 2851                            |
+| Lem   | 4                      | 262                              | 2970                            |
+| Pul   | 2                      | 266                              | 3152                            |
+| Um    | 7                      | 276                              | 3182                            |
+| Mal   | 7                      | 307                              | 3311                            |
+| Ist   | 7                      | 321                              | 3257                            |
+| Gul   | 3                      | 326                              | 3428                            |
+| Vex   | 4                      | 398                              | 3558                            |
+| Ohm   | 6                      | 374                              | 3500                            |
+| Lo    | 9                      | 408                              | 3700                            |
+| Sur   | 9                      | 453                              | 3811                            |
+| Ber   | 8                      | 441                              | 3966                            |
+| Jah   | 15                     | 494                              | 3923                            |
+| Cham  | 7                      | 486                              | 4088                            |
+| Zod   | 5                      | 532                              | 4195                            |
+
 
 
 *These results demonstrate that lower-tier runes like El can still be effective, making every tempering attempt a strategic decision.*
