@@ -1,61 +1,58 @@
-# Understanding the Tempering System in Diablo 2 Spelunking
+# Tempering System in Diablo 2 Spelunking
 
-Tempering in *Diablo 2 Spelunking* is an innovative system that allows players to enhance their items using runes. It combines elements of chance and strategy, making item improvement both exciting and tactical.
+## Overview
+The Tempering System is an innovative feature in *Diablo 2 Spelunking* that allows players to enhance their items using runes. It introduces an element of strategy and chance, adding depth and excitement to the item improvement process.
 
 ![Tempering System Overview](https://github.com/SdxHex/D2Spelunking/assets/39488762/904b7399-c06b-4253-8812-0c1c0cbf4cb7)
 
-## Tempering Overview
+## How Tempering Works
 
-### The Basics
-To temper an item (like Battle Boots), you combine it with a rune in the cube. Runes are numbered from 1 to 33 (El to Zod), reflecting different enhancement levels.
+### Basics of Tempering
+- **Item Selection**: Choose an item like Battle Boots.
+- **Rune Application**: Combine the item with a rune in the cube. Runes are numbered from 1 (El) to 33 (Zod).
 
 ### Stat Tiers
-The system offers stat tiers from 1 to 18. The tier your item lands on is determined by a unique three-dice roll mechanism.
+- **Tiers**: The system offers 18 different stat tiers.
+- **Tier Determination**: A unique three-dice roll mechanism determines the tier.
 
 ## The Dice Roll Mechanism
 
-### First Dice (Fixed Range)
-This dice always rolls a number between 1 and 6, establishing a base for enhancement.
+### First Dice: Fixed Range
+Rolls a number between 1 and 6, providing a base for the enhancement.
 
-### Second Dice (Rune-Dependent)
-Rolls a number from 0 to 6. The probability of rolling higher numbers increases with the tier of the rune, but it's not linear – even lower-tier runes can yield high rolls.
+### Second Dice: Rune-Dependent
+Rolls a number from 0 to 6, with higher rolls being more probable with higher-tier runes.
 
-### Third Dice (Similar but Varied)
-This dice also rolls between 0 and 6. It's akin to the second dice but has slightly varied probabilities, adding an extra layer of unpredictability.
+### Third Dice: Varied Probability
+Similar to the second dice but with slightly varied probabilities.
 
-### Sum Total
-The numbers from these rolls are summed up to decide the potential stat tier for your item.
+### Total Roll
+The sum of these rolls determines the potential stat tier for your item.
 
 ## Assigning Stats
 
 ### Tier Matching
-Once the total is determined, the system matches it to available stat tiers for that item.
+Matches the roll total to the corresponding stat tier.
 
 ### Stat Allocation
-The actual stats are then assigned, and while higher roll totals tend to give better stats, there's always a chance for exceptional enhancements, regardless of the rune's tier.
+Allocates stats based on the tier, with higher totals generally yielding better stats.
 
 ## Mechanics for Enthusiasts
 
 ### Rune Tier Influence
-Higher-tier runes like Zod increase the chances of rolling high numbers on the second and third dice. However, the difference isn't overwhelming – lower-tier runes like El still have a significant chance to yield excellent stats.
+Higher-tier runes like Zod slightly increase the chances of rolling high numbers but don't guarantee top-tier stats.
 
-### Stat Distribution Nuance
-Stat distribution favors higher roll totals, but it's not strictly linear. This means that every tempering session holds a surprise, and players can expect a variety of outcomes.
+### Stat Distribution
+While higher rolls favor better stats, the system maintains a non-linear distribution, keeping outcomes varied.
 
 ## Conclusion
-
-The tempering system in *Diablo 2 Spelunking* offers a nuanced balance between randomness and strategy, catering to different playstyles. Whether you’re experimenting casually or calculating for the best possible outcome, the system provides a unique and engaging experience with every attempt.
-
-
+The Tempering System offers a balanced blend of randomness and strategy, appealing to a wide range of playstyles and strategies.
 
 ![Probability Comparison](https://github.com/SdxHex/D2Spelunking/assets/39488762/c9d1db67-da9c-4660-b81c-2a2e3062c6e8)
 
-This image illustrates the probability of rolling a 12 or higher using both low-tier and high-tier runes (ranging from Ber to Zod). It also factors in the relative rarity of finding these runes. 
+### Probability Insights
+*The table demonstrates that even lower-tier runes like El can yield excellent stats, underscoring the system's balance and accessibility.*
 
-An interesting aspect of the tempering mechanics is the marginal difference in rolling an 18 between rune tiers. Using a Zod rune yields only about a 0.03% higher chance of rolling an 18 compared to an El rune. This subtly underscores the balanced nature of the system, where even lower-tier runes can be quite effective, making every tempering attempt a strategic decision.
-
-### Simulation Results
-The following table shows the results from simulated runs, comparing the chances of rolling an 18 and rolling 12 or higher with each rune:
 
 | Rune  | Roll 18 (out of 15000) | Roll 12 or higher (out of 15000) |
 |-------|------------------------|----------------------------------|
