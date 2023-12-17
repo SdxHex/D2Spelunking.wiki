@@ -166,4 +166,67 @@
 </details>
 
 
-<center>**Act 5: Lord of Destruction**</center>
+
+<details>
+<summary><center>**Act 5: Lord of Destruction**</center></summary>
+
+| Location                   | Normal | Nightmare | Hell  |
+|----------------------------|-------:|----------:|-------:|
+| Act 5 - Siege 1            |       |           |        |
+| Bloody Foothills           |      55 |        80 |   80   |
+| Act 5 - Barricade 1        |       |           |        |
+| Frigid Highlands           |      55 |        81 |   81   |
+| Act 5 - Barricade 2        |       |           |        |
+| Arreat Plateau             |      55 |        81 |  110   |
+| Act 5 - Ice Cave 1         |       |           |        |
+| Crystalline Passage        |      55 |        82 |  111   |
+| Act 5 - Ice Cave 1A        |       |           |        |
+| Frozen River               |      51 |        83 |  125   |
+| Act 5 - Ice Cave 2         |       |           |        |
+| Glacial Trail              |      51 |        83 |  125   |
+| Act 5 - Ice Cave 2A        |       |           |        |
+| Drifter Cavern             |      51 |        85 |  127   |
+| Act 5 - Barricade Snow     |       |           |        |
+| Frozen Tundra              |      51 |        81 |  123   |
+| Act 5 - Ice Cave 3         |       |           |        |
+| The Ancients' Way          |      51 |        82 |  124   |
+| Act 5 - Ice Cave 3A        |       |           |        |
+| Icy Cellar                 |      51 |        85 |  127   |
+| Act 5 - Mountain Top       |       |           |        |
+| Arreat Summit              |      51 |        87 |  129   |
+| Act 5 - Temple Entrance    |       |           |        |
+| Nihlathak's Temple         |      65 |        83 |  125   |
+| Act 5 - Temple 1           |       |           |        |
+| Halls of Anguish           |      65 |        83 |  125   |
+| Act 5 - Temple 2           |       |           |        |
+| Halls of Pain              |      65 |        84 |  126   |
+| Act 5 - Temple Boss        |       |           |        |
+| Halls of Vaught            |      65 |        84 |  126   |
+| Act 5 - Hell 1             |       |           |        |
+| Abaddon                    |      65 |        85 |  127   |
+| Act 5 - Hell 2             |       |           |        |
+| Pit of Acheron             |      65 |        85 |  127   |
+| Act 5 - Hell 3             |       |           |        |
+| Infernal Pit               |      65 |        85 |  127   |
+| Act 5 - Baal Temple 1      |       |           |        |
+| The Worldstone Keep Level 1|      65 |        85 |  135   |
+| Act 5 - Baal Temple 2      |       |           |        |
+| The Worldstone Keep Level 2|      65 |        85 |  135   |
+| Act 5 - Baal Temple 3      |       |           |        |
+| The Worldstone Keep Level 3|      65 |        85 |  135   |
+| Act 5 - Throne Room        |       |           |        |
+| Throne of Destruction      |      65 |        85 |  135   |
+| Act 5 - World Stone        |       |           |        |
+| The Worldstone Chamber     |      65 |        85 |  135   |
+| Act 5 - Pandemonium 1      |       |           |        |
+| Matron's Den               |      50 |        83 |  133   |
+| Act 5 - Pandemonium 2      |       |           |        |
+| Forgotten Sands            |      50 |        83 |  133   |
+| Act 5 - Pandemonium 3      |       |           |        |
+| Furnace of Pain            |      50 |        83 |  133   |
+| Act 5 - Pandemonium Finale |       |           |        |
+| Tristram                   |      50 |        83 |  133   |
+| ____________________       | ______ | _________ | ______ |
+
+</details>
+
