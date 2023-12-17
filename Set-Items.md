@@ -158,6 +158,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Iratha's Finery</strong></summary>
 <strong>Set Bonuses</strong>
@@ -362,6 +364,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Milabrega's Regalia</strong></summary>
 <strong>Set Bonuses</strong>
@@ -591,6 +595,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Sigon's Complete Steel</strong></summary>
 <strong>Set Bonuses</strong>
@@ -788,6 +794,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Death's Disguise</strong></summary>
 <strong>Set Bonuses</strong>
@@ -977,6 +985,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Arcanna's Tricks</strong></summary>
 <strong>Set Bonuses</strong>
@@ -1137,6 +1147,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Aldur's Watchtower</strong></summary>
 <strong>Set Bonuses</strong>
@@ -1468,6 +1480,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Griswold's Legacy</strong></summary>
 <strong>Set Bonuses</strong>
@@ -1743,6 +1757,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>The Disciple</strong></summary>
 <strong>Set Bonuses</strong>
@@ -1973,6 +1989,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Hwanin's Majesty</strong></summary>
 <strong>Set Bonuses</strong>
@@ -2133,6 +2151,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Cow King's Leathers</strong></summary>
 <strong>Set Bonuses</strong>
@@ -2337,6 +2357,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Heavens Tempest</strong></summary>
 <strong>Set Bonuses</strong>
@@ -2614,6 +2636,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Dusk Whisper</strong></summary>
 <strong>Set Bonuses</strong>
@@ -2814,6 +2838,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Elemental Dominion</strong></summary>
 <strong>Set Bonuses</strong>
@@ -3020,6 +3046,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Silent Predators</strong></summary>
 <strong>Set Bonuses</strong>
@@ -3232,6 +3260,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Relics of the Forgotten</strong></summary>
 <strong>Set Bonuses</strong>
@@ -3505,6 +3535,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Darque's Mystique</strong></summary>
 <strong>Set Bonuses</strong>
@@ -3754,6 +3786,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Celestial Refuge</strong></summary>
 <strong>Set Bonuses</strong>
@@ -3968,6 +4002,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Salander's Wrath</strong></summary>
 <strong>Set Bonuses</strong>
@@ -4175,6 +4211,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>The Arcane Spin</strong></summary>
 <strong>Set Bonuses</strong>
@@ -4470,6 +4508,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Aiel's Valor</strong></summary>
 <strong>Set Bonuses</strong>
@@ -4689,6 +4729,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Monarch's Dominion</strong></summary>
 <strong>Set Bonuses</strong>
@@ -4908,6 +4950,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Blood Warlord's Arsenal</strong></summary>
 <strong>Set Bonuses</strong>
@@ -5185,6 +5229,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Ethereal Guardians</strong></summary>
 <strong>Set Bonuses</strong>
@@ -5358,6 +5404,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Dimensional Journey</strong></summary>
 <strong>Set Bonuses</strong>
@@ -5633,6 +5681,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Siege of the Wyrm</strong></summary>
 <strong>Set Bonuses</strong>
@@ -5825,6 +5875,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Inferno's Reach</strong></summary>
 <strong>Set Bonuses</strong>
@@ -6026,6 +6078,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Mage's War Gear</strong></summary>
 <strong>Set Bonuses</strong>
@@ -6293,6 +6347,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Crystal Vanguard</strong></summary>
 <strong>Set Bonuses</strong>
@@ -6524,6 +6580,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Infernal Might</strong></summary>
 <strong>Set Bonuses</strong>
@@ -6770,6 +6828,8 @@
 </ul>
 </details>
 </td>
+</tr>
+<tr>
 <td>
 <details><summary><strong>Lacquered Legacy</strong></summary>
 <strong>Set Bonuses</strong>
