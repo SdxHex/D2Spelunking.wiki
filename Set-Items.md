@@ -1,4362 +1,7610 @@
-![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/548dfb74-49ac-4931-9eea-e2d5ec613aa0)
-
-
-
-## Civerb's Vestments
-
-#### **Large Shield**
-- *Ilvl*: 13.0
-- *LvlReq*: 9.0
-- *Properties*:
-  - *15 +# Defense*
-  - *15 #% Increased Chance of Blocking*
-- *Additional Properties*:
-  - *21 - 22 +# to Mana*
-  - *25 - 26 Poison Resist +#%*
-
-#### **Amulet**
-- *Ilvl*: 13.0
-- *LvlReq*: 9.0
-- *Properties*:
-  - *40 Regenerate Mana #%*
-  - *4 Replenish Life +#*
-- *Additional Properties*:
-  - *25 Cold Resist +#%*
-  - *25 +# Defense*
-
-#### **Grand Scepter**
-- *Ilvl*: 13.0
-- *LvlReq*: 9.0
-- *Properties*:
-  - *75 +# to Attack Rating*
-  - *17 - 23 +# to Maximum Damage*
-- *Additional Properties*:
-  - *nan - nan +# to Maximum Damage (Based on Character Level)*
-
-## Hsarus' Defense
-
-#### **Chain Boots**
-- *Ilvl*: 4.0
-- *LvlReq*: 3.0
-- *Properties*:
-  - *25 Fire Resist +#%*
-  - *20 +#% Faster Run/Walk*
-- *Additional Properties*:
-  - *nan - nan +# to Attack Rating (Based on Character Level)*
-
-#### **Buckler**
-- *Ilvl*: 4.0
-- *LvlReq*: 3.0
-- *Properties*:
-  - *2 Damage Reduced by #*
-  - *10 +# to Strength*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Belt**
-- *Ilvl*: 4.0
-- *LvlReq*: 3.0
-- *Properties*:
-  - *20 Cold Resist +#%*
-  - *20 +# to Life*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-
-## Cleglaw's Brace
-
-#### **Long Sword**
-- *Ilvl*: 6.0
-- *LvlReq*: 4.0
-- *Properties*:
-  - *30 #% Bonus to Attack Rating*
-  - *50 #% Deadly Strike*
-- *Additional Properties*:
-  - *nan - nan +# to Maximum Damage (Based on Character Level)*
-
-#### **Small Shield**
-- *Ilvl*: 6.0
-- *LvlReq*: 4.0
-- *Properties*:
-  - *17 +# Defense*
-  - *75 Poison Length Reduced by #%*
-- *Additional Properties*:
-  - *15 All Resistances +#*
-
-#### **Chain Gloves**
-- *Ilvl*: 6.0
-- *LvlReq*: 4.0
-- *Properties*:
-  - *1 Knockback*
-  - *25 Slows Target by #%*
-- *Additional Properties*:
-  - *nan - nan +# to Attack Rating (Based on Character Level)*
-
-## Iratha's Finery
-
-#### **Amulet**
-- *Ilvl*: 21.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *30 Poison Resist +#%*
-  - *75 Poison Length Reduced by #%*
-- *Additional Properties*:
-  - *15 All Resistances +#*
-
-#### **Light Gauntlets**
-- *Ilvl*: 21.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *30 Cold Resist +#%*
-  - *1 Half Freeze Duration*
-- *Additional Properties*:
-  - *20 +#% Increased Attack Speed*
-
-#### **Crown**
-- *Ilvl*: 21.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *30 Fire Resist +#%*
-  - *30 Lightning Resist +#%*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Heavy Belt**
-- *Ilvl*: 21.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *25 +# Defense*
-  - *5 +# to Minimum Damage*
-- *Additional Properties*:
-  - *10 +# to Dexterity*
-
-## Isenhart's Armory
-
-#### **Broad Sword**
-- *Ilvl*: 11.0
-- *LvlReq*: 8.0
-- *Properties*:
-  - *10 +# to Minimum Damage*
-  - *20 +#% Increased Attack Speed*
-- *Additional Properties*:
-  - *nan - nan +# to Attack Rating (Based on Character Level)*
-
-#### **Gothic Shield**
-- *Ilvl*: 11.0
-- *LvlReq*: 8.0
-- *Properties*:
-  - *40 +# Defense*
-  - *4 Attacker Takes Lightning Damage of #*
-- *Additional Properties*:
-  - *8 All Resistances +#*
-
-#### **Breast Plate**
-- *Ilvl*: 11.0
-- *LvlReq*: 8.0
-- *Properties*:
-  - *40 +# Defense*
-  - *2 Magic Damage Reduced by #*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Full Helm**
-- *Ilvl*: 11.0
-- *LvlReq*: 8.0
-- *Properties*:
-  - *6 +# to Dexterity*
-  - *2 Damage Reduced by #*
-- *Additional Properties*:
-  - *8 All Resistances +#*
-
-## Vidala's Rig
-
-#### **Long Battle Bow**
-- *Ilvl*: 19.0
-- *LvlReq*: 14.0
-- *Properties*:
-  - *1 +# to Minimum Lightning Damage*
-  - *20 +# to Maximum Lightning Damage*
-- *Additional Properties*:
-  - *nan - nan +# to Attack Rating (Based on Character Level)*
-
-#### **Light Plated Boots**
-- *Ilvl*: 19.0
-- *LvlReq*: 14.0
-- *Properties*:
-  - *150 +# Maximum Stamina*
-  - *30 +#% Faster Run/Walk*
-- *Additional Properties*:
-  - *8 All Resistances +#*
-
-#### **Leather Armor**
-- *Ilvl*: 19.0
-- *LvlReq*: 14.0
-- *Properties*:
-  - *50 +# Defense*
-  - *11 +# to Dexterity*
-- *Additional Properties*:
-  - *24 Fire Resist +#%*
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Amulet**
-- *Ilvl*: 19.0
-- *LvlReq*: 14.0
-- *Properties*:
-  - *15 +# to Life*
-  - *20 Cold Resist +#%*
-- *Additional Properties*:
-  - *50 #% Better Chance of Getting Magic Items*
-
-## Milabrega's Regalia
-
-#### **Kite Shield**
-- *Ilvl*: 23.0
-- *LvlReq*: 17.0
-- *Properties*:
-  - *20 #% Better Chance of Getting Magic Items*
-  - *25 +# Defense*
-- *Additional Properties*:
-  - *50 +# to Life*
-  - *50 +#% Enhanced Defense*
-
-#### **War Scepter**
-- *Ilvl*: 23.0
-- *LvlReq*: 17.0
-- *Properties*:
-  - *1 +# to Paladin Skill Levels*
-  - *50 +#% Enhanced Damage*
-  - *2 +# to Light Radius*
-
-#### **Crown**
-- *Ilvl*: 23.0
-- *LvlReq*: 17.0
-- *Properties*:
-  - *15 +# to Life*
-  - *15 +# to Mana*
-- *Additional Properties*:
-  - *40 Cold Resist +#%*
-
-#### **Ancient Armor**
-- *Ilvl*: 23.0
-- *LvlReq*: 17.0
-- *Properties*:
-  - *3 Attacker Takes Damage of #*
-  - *2 Damage Reduced by #*
-- *Additional Properties*:
-  - *100 +#% Enhanced Defense*
-
-## Cathan's Traps
-
-#### **Battle Staff**
-- *Ilvl*: 15.0
-- *LvlReq*: 11.0
-- *Properties*:
-  - *1 +# to Fire Skills*
-  - *10 +# to Maximum Fire Damage*
-- *Additional Properties*:
-  - *50 +# to Mana*
-  - *10 All Resistances +#*
-
-#### **Chain Mail**
-- *Ilvl*: 15.0
-- *LvlReq*: 11.0
-- *Properties*:
-  - *15 +# Defense*
-  - *-50 Requirements -#%*
-- *Additional Properties*:
-  - *5 Attacker Takes Damage of #*
-  - *30 Fire Resist +#%*
-
-#### **Mask**
-- *Ilvl*: 15.0
-- *LvlReq*: 11.0
-- *Properties*:
-  - *20 +# to Mana*
-  - *25 Cold Resist +#%*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Amulet**
-- *Ilvl*: 15.0
-- *LvlReq*: 11.0
-- *Properties*:
-  - *10 +#% Faster Hit Recovery*
-  - *5 Attacker Takes Lightning Damage of #*
-- *Additional Properties*:
-  - *50 +# to Attack Rating*
-  - *25 #% Better Chance of Getting Magic Items*
-
-#### **Ring**
-- *Ilvl*: 15.0
-- *LvlReq*: 11.0
-- *Properties*:
-  - *6 #% Life stolen per hit*
-  - *2 Damage Reduced by #*
-- *Additional Properties*:
-  - *10 +# to Strength*
-
-## Tancred's Battlegear
-
-#### **Military Pick**
-- *Ilvl*: 27.0
-- *LvlReq*: 20.0
-- *Properties*:
-  - *75 +# to Attack Rating*
-  - *80 +#% Enhanced Damage*
-- *Additional Properties*:
-  - *20 +# to Mana*
-  - *20 +#% Increased Attack Speed*
-
-#### **Full Plate Mail**
-- *Ilvl*: 27.0
-- *LvlReq*: 20.0
-- *Properties*:
-  - *40 +# to Life*
-  - *15 +# to Strength*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Boots**
-- *Ilvl*: 27.0
-- *LvlReq*: 20.0
-- *Properties*:
-  - *25 Heal Stamina Plus #%*
-  - *10 +# to Dexterity*
-- *Additional Properties*:
-  - *30 +#% Faster Run/Walk*
-  - *10 +# to Strength*
-
-#### **Amulet**
-- *Ilvl*: 27.0
-- *LvlReq*: 20.0
-- *Properties*:
-  - *2 Damage Reduced by #*
-  - *1 Magic Damage Reduced by #*
-- *Additional Properties*:
-  - *78 #% Better Chance of Getting Magic Items*
-  - *60 +# to Attack Rating*
-
-#### **Bone Helm**
-- *Ilvl*: 27.0
-- *LvlReq*: 20.0
-- *Properties*:
-  - *10 +#% Enhanced Damage*
-  - *40 +# to Attack Rating*
-- *Additional Properties*:
-  - *10 All Resistances +#*
-
-## Sigon's Complete Steel
-
-#### **Gauntlets**
-- *Ilvl*: 9.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *10 +# to Strength*
-  - *20 +# to Attack Rating*
-- *Additional Properties*:
-  - *30 +#% Increased Attack Speed*
-
-#### **Great Helm**
-- *Ilvl*: 9.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *30 +# to Mana*
-  - *25 +# Defense*
-- *Additional Properties*:
-  - *nan - nan +# to Attack Rating (Based on Character Level)*
-
-#### **Gothic Plate**
-- *Ilvl*: 9.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *25 +#% Enhanced Defense*
-  - *30 Lightning Resist +#%*
-- *Additional Properties*:
-  - *20 Attacker Takes Damage of #*
-
-#### **Greaves**
-- *Ilvl*: 9.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *20 +#% Faster Run/Walk*
-  - *40 Cold Resist +#%*
-- *Additional Properties*:
-  - *50 +# to Attack Rating*
-  - *50 #% Better Chance of Getting Magic Items*
-
-#### **Plated Belt**
-- *Ilvl*: 9.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *20 Fire Resist +#%*
-  - *20 +# to Life*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Tower Shield**
-- *Ilvl*: 9.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *20 #% Increased Chance of Blocking*
-
-## Infernal Tools
-
-#### **Cap**
-- *Ilvl*: 7.0
-- *LvlReq*: 5.0
-- *Properties*:
-  - *10 All Resistances +#*
-  - *20 #% Damage Taken Goes To Mana*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Grim Wand**
-- *Ilvl*: 7.0
-- *LvlReq*: 5.0
-- *Properties*:
-  - *8 +# to Minimum Damage*
-  - *1 +# to Necromancer Skill Levels*
-- *Additional Properties*:
-  - *nan - nan +# to Attack Rating (Based on Character Level)*
-
-#### **Heavy Belt**
-- *Ilvl*: 7.0
-- *LvlReq*: 5.0
-- *Properties*:
-  - *25 +# Defense*
-  - *20 +# to Life*
-- *Additional Properties*:
-  - *25 Poison Resist +#%*
-  - *1 Half Freeze Duration*
-
-## Berserker's Garb
-
-#### **Helm**
-- *Ilvl*: 5.0
-- *LvlReq*: 3.0
-- *Properties*:
-  - *15 +# Defense*
-  - *25 Fire Resist +#%*
-- *Additional Properties*:
-  - *nan - nan +# to Attack Rating (Based on Character Level)*
-
-#### **Splint Mail**
-- *Ilvl*: 5.0
-- *LvlReq*: 3.0
-- *Properties*:
-  - *2 Magic Damage Reduced by #*
-  - *1 +#  to Barbarian Skill Levels*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Double Axe**
-- *Ilvl*: 5.0
-- *LvlReq*: 3.0
-- *Properties*:
-  - *30 #% Bonus to Attack Rating*
-  - *5 #% Mana stolen per hit*
-- *Additional Properties*:
-  - *50 +#% Enhanced Damage*
-
-## Death's Disguise
-
-#### **Leather Gloves**
-- *Ilvl*: 8.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *50 Poison Resist +#%*
-  - *75 Poison Length Reduced by #%*
-- *Additional Properties*:
-  - *30 +#% Increased Attack Speed*
-
-#### **Sash**
-- *Ilvl*: 8.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *20 +# Defense*
-  - *1 Cannot Be Frozen*
-- *Additional Properties*:
-  - *15 All Resistances +#*
-
-#### **War Sword**
-- *Ilvl*: 8.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *25 +#% Enhanced Damage*
-  - *4 #% Life stolen per hit*
-- *Additional Properties*:
-  - *25 - 75 Adds #-# Cold Damage*
-
-## Angelical Raiment
-
-#### **Sabre**
-- *Ilvl*: 17.0
-- *LvlReq*: 12.0
-- *Properties*:
-  - *75 +# to Attack Rating*
-  - *250 +#% Damage to Undead*
-- *Additional Properties*:
-  - *75 +#% Enhanced Damage*
-  - *30 +#% Increased Attack Speed*
-
-#### **Ring Mail**
-- *Ilvl*: 17.0
-- *LvlReq*: 12.0
-- *Properties*:
-  - *3 Damage Reduced by #*
-  - *40 +#% Enhanced Defense*
-- *Additional Properties*:
-  - *150 +# Defense*
-  - *50 Fire Resist +#%*
-
-#### **Ring**
-- *Ilvl*: 17.0
-- *LvlReq*: 12.0
-- *Properties*:
-  - *6 Replenish Life +#*
-  - *20 +# to Life*
-- *Additional Properties*:
-  - *nan - nan +# to Attack Rating (Based on Character Level)*
-  - *50 #% Better Chance of Getting Magic Items*
-
-#### **Amulet**
-- *Ilvl*: 17.0
-- *LvlReq*: 12.0
-- *Properties*:
-  - *3 +# to Light Radius*
-  - *20 #% Damage Taken Goes To Mana*
-- *Additional Properties*:
-  - *75 +# to Life*
-  - *1 +# to All Skills*
-
-## Arctic Gear
-
-#### **Short War Bow**
-- *Ilvl*: 3.0
-- *LvlReq*: 2.0
-- *Properties*:
-  - *20 #% Bonus to Attack Rating*
-  - *50 +#% Enhanced Damage*
-- *Additional Properties*:
-  - *nan - nan +# to Attack Rating (Based on Character Level)*
-  - *20 - 30 Adds #-# Cold Damage*
-
-#### **Quilted Armor**
-- *Ilvl*: 3.0
-- *LvlReq*: 2.0
-- *Properties*:
-  - *275 - 325 +#% Enhanced Defense*
-  - *10 All Resistances +#*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *15 Cold Resist +#%*
-
-#### **Light Belt**
-- *Ilvl*: 3.0
-- *LvlReq*: 2.0
-- *Properties*:
-  - *40 Cold Resist +#%*
-  - *30 +# Defense*
-- *Additional Properties*:
-  - *40 #% Better Chance of Getting Magic Items*
-  - *10 Cold Resist +#%*
-
-#### **Light Gauntlets**
-- *Ilvl*: 3.0
-- *LvlReq*: 2.0
-- *Properties*:
-  - *20 +# to Life*
-  - *10 +#% Increased Attack Speed*
-- *Additional Properties*:
-  - *50 +# to Attack Rating*
-  - *10 +# to Dexterity*
-
-## Arcanna's Tricks
-
-#### **Amulet**
-- *Ilvl*: 20.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *15 +# to Mana*
-  - *20 Regenerate Mana #%*
-- *Additional Properties*:
-  - *50 #% Better Chance of Getting Magic Items*
-  - *20 Fire Resist +#%*
-
-#### **War Staff**
-- *Ilvl*: 20.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *1 +# to Sorceress Skill Levels*
-  - *25 #% Deadly Strike*
-- *Additional Properties*:
-  - *50 +# to Mana*
-  - *5 Regenerate Mana #%*
-
-#### **Skull Cap**
-- *Ilvl*: 20.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *4 Replenish Life +#*
-  - *2 Attacker Takes Damage of #*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *15 Lightning Resist +#%*
-
-#### **Light Plate**
-- *Ilvl*: 20.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *2 +# to Light Radius*
-  - *3 Damage Reduced by #*
-- *Additional Properties*:
-  - *100 +# Defense*
-  - *10 +# to Energy*
-
-## nan
-
-#### **nan**
-- *Ilvl*: nan
-- *LvlReq*: nan
-
-## Natalya's Odium
-
-#### **Grim Helm**
-- *Ilvl*: 22.0
-- *LvlReq*: 59.0
-- *Properties*:
-  - *135 - 175 +# Defense*
-  - *20 - 30 +# to Dexterity*
-  - *10 - 20 +# to Strength*
-  - *10 - 20 All Resistances +#*
-  - *3 Magic Damage Reduced by #*
-
-#### **Scissors Suwayyah**
-- *Ilvl*: 22.0
-- *LvlReq*: 79.0
-- *Properties*:
-  - *40 +#% Increased Attack Speed*
-  - *200 +#% Enhanced Damage*
-  - *1 Ignore Target's Defense*
-  - *50 Adds #-# Cold Damage*
-  - *12 - 17 Adds #-# Fire Damage*
-  - *200 +#% Damage to Undead*
-  - *200 +#% Damage to Demons*
-
-#### **Loricated Mail**
-- *Ilvl*: 22.0
-- *LvlReq*: 73.0
-- *Properties*:
-  - *150 - 225 +# Defense*
-  - *nan - nan +# to Life (Based on Character Level)*
-  - *2 +# to [Class Skill Tab] Skills*
-  - *75 Poison Length Reduced by #%*
-  - *25 Poison Resist +#%*
-  - *1 - 3 Socketed (#)*
-
-#### **Mesh Boots**
-- *Ilvl*: 22.0
-- *LvlReq*: 25.0
-- *Properties*:
-  - *75 - 125 +# Defense*
-  - *40 +#% Faster Run/Walk*
-  - *nan - nan Heal Stamina Plus #% (Based on Character Level)*
-  - *50 Durability: # of #*
-  - *15 - 25 Cold Resist +#%*
-  - *15 - 25 Lightning Resist +#%*
-
-## Aldur's Watchtower
-
-#### **Hunter's Guise**
-- *Ilvl*: 29.0
-- *LvlReq*: 36.0
-- *Properties*:
-  - *90 +# Defense*
-  - *17 Regenerate Mana #%*
-  - *5 +# to Light Radius*
-  - *25 +#% Faster Hit Recovery*
-  - *40 - 50 Cold Resist +#%*
-  - *2 Socketed (#)*
-- *Additional Properties*:
-  - *15 +# to Energy*
-  - *15 +# to Energy*
-  - *15 +# to Energy*
-
-#### **Shadow Plate**
-- *Ilvl*: 29.0
-- *LvlReq*: 76.0
-- *Properties*:
-  - *300 +# Defense*
-  - *1 +# to [Class Skill Tab] Skills*
-  - *20 +# to Strength*
-  - *15 +# to Dexterity*
-  - *40 - 50 Lightning Resist +#%*
-  - *-50 Requirements -#%*
-  - *1 +# to [Class Skill Tab] Skills*
-- *Additional Properties*:
-  - *15 +# to Vitality*
-  - *15 +# to Vitality*
-  - *15 +# to Vitality*
-
-#### **Jagged Star**
-- *Ilvl*: 29.0
-- *LvlReq*: 42.0
-- *Properties*:
-  - *40 - 62 Adds #-# Damage*
-  - *50 - 75 Adds #-# Lightning Damage*
-  - *10 #% Life stolen per hit*
-  - *30 +#% Increased Attack Speed*
-  - *200 +#% Damage to Demons*
-  - *5 #% Mana stolen per hit*
-  - *2 - 5 Socketed (#)*
-- *Additional Properties*:
-  - *15 +# to Strength*
-  - *15 +# to Strength*
-  - *15 +# to Strength*
-
-#### **Battle Boots**
-- *Ilvl*: 29.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *1 Indestructible*
-  - *32 Heal Stamina Plus #%*
-  - *50 +# to Life*
-  - *10 #% Damage Taken Goes To Mana*
-  - *40 +#% Faster Run/Walk*
-  - *180 +# Maximum Stamina*
-  - *40 - 50 Fire Resist +#%*
-- *Additional Properties*:
-  - *15 +# to Dexterity*
-  - *15 +# to Dexterity*
-  - *15 +# to Dexterity*
-
-## Immortal King
-
-#### **Avenger Guard**
-- *Ilvl*: 37.0
-- *LvlReq*: 47.0
-- *Properties*:
-  - *125 +# Defense*
-  - *37 #% Extra Gold from Monsters*
-  - *2 +# to [Class Skill Tab] Skills*
-  - *4 +# to Light Radius*
-  - *25 - 40 #% Better Chance of Getting Magic Items*
-  - *2 Socketed (#)*
-
-#### **Sacred Armor**
-- *Ilvl*: 37.0
-- *LvlReq*: 76.0
-- *Properties*:
-  - *400 +# Defense*
-  - *5 #% Chance to cast level # [Skill] when struck*
-  - *2 +# to [Class Skill Tab] Skills*
-  - *50 Poison Resist +#%*
-- *Additional Properties*:
-  - *25 +#% Faster Hit Recovery*
-  - *40 Cold Resist +#%*
-  - *40 Fire Resist +#%*
-  - *40 Lightning Resist +#%*
-  - *50 +#% Enhanced Defense*
-
-#### **War Belt**
-- *Ilvl*: 37.0
-- *LvlReq*: 29.0
-- *Properties*:
-  - *36 +# Defense*
-  - *28 Fire Resist +#%*
-  - *25 +# to Strength*
-- *Additional Properties*:
-  - *105 +# Defense*
-  - *25 +#% Faster Hit Recovery*
-  - *100 +#% Enhanced Defense*
-  - *20 Damage Reduced by #%*
-  - *2 +# to [Class Skill Tab] Skills*
-
-#### **War Gauntlets**
-- *Ilvl*: 37.0
-- *LvlReq*: 30.0
-- *Properties*:
-  - *65 +# Defense*
-  - *20 +# to Strength*
-  - *20 +# to Dexterity*
-  - *3 #% Chance to cast level # [Skill] on striking*
-- *Additional Properties*:
-  - *25 +#% Increased Attack Speed*
-  - *120 +# Defense*
-  - *10 #% Life stolen per hit*
-  - *10 #% Mana stolen per hit*
-  - *2 Freezes Target +#*
-
-#### **War Boots**
-- *Ilvl*: 37.0
-- *LvlReq*: 31.0
-- *Properties*:
-  - *75 +# Defense*
-  - *40 +#% Faster Run/Walk*
-  - *110 +# to Attack Rating*
-  - *44 +# to Life*
-- *Additional Properties*:
-  - *25 #% Better Chance of Getting Magic Items*
-  - *2 +# to [Class Skill Tab] Skills*
-  - *160 +# Defense*
-  - *1 Half Freeze Duration*
-
-#### **Ogre Maul**
-- *Ilvl*: 37.0
-- *LvlReq*: 76.0
-- *Properties*:
-  - *1 Indestructible*
-  - *40 +#% Increased Attack Speed*
-  - *200 +#% Damage to Demons*
-  - *200 +#% Damage to Undead*
-  - *35 - 40 #% Chance of Crushing Blow*
-  - *200 +#% Enhanced Damage*
-  - *2 Socketed (#)*
-- *Additional Properties*:
-  - *211 - 397 Adds #-# Fire Damage*
-  - *7 - 477 Adds #-# Lightning Damage*
-  - *127 - 364 Adds #-# Cold Damage*
-  - *349 Adds #-# Poison Damage Over # Seconds*
-  - *250 - 361 Adds #-# Magic Damage*
-
-## Tal Rasha's Wrappings
-
-#### **Mesh Belt**
-- *Ilvl*: 26.0
-- *LvlReq*: 53.0
-- *Properties*:
-  - *-20 Requirements -#%*
-  - *30 +# to Mana*
-  - *20 +# to Dexterity*
-  - *37 #% Damage Taken Goes To Mana*
-  - *10 - 15 #% Better Chance of Getting Magic Items*
-- *Additional Properties*:
-  - *60 +# Defense*
-  - *10 +#% Faster Cast Rate*
-
-#### **Amulet**
-- *Ilvl*: 26.0
-- *LvlReq*: 67.0
-- *Properties*:
-  - *33 Lightning Resist +#%*
-  - *2 +# to Sorceress Skill Levels*
-  - *50 +# to Life*
-  - *3 - 32 Adds #-# Lightning Damage*
-  - *42 +# to Mana*
-- *Additional Properties*:
-  - *10 +#% Faster Cast Rate*
-
-#### **Swirling Crystal**
-- *Ilvl*: 26.0
-- *LvlReq*: 65.0
-- *Properties*:
-  - *57 +# to Life*
-  - *77 +# to Mana*
-  - *10 +# to Energy*
-  - *20 +#% Faster Cast Rate*
-  - *1 - 2 +# to [Skill] ([Class] only)*
-  - *1 - 2 +# to [Skill] ([Class] only)*
-  - *1 - 2 +# to [Skill] ([Class] only)*
-- *Additional Properties*:
-  - *1 +# to Sorceress Skill Levels*
-  - *15 -#% to Enemy Fire Resistance*
-  - *15 -#% to Enemy Lightning Resistance*
-  - *15 +#% to Cold Skill Damage*
-
-#### **Lacquered Plate**
-- *Ilvl*: 26.0
-- *LvlReq*: 71.0
-- *Properties*:
-  - *-60 Requirements -#%*
-  - *15 Magic Damage Reduced by #*
-  - *88 #% Better Chance of Getting Magic Items*
-  - *40 Cold Resist +#%*
-  - *40 Fire Resist +#%*
-  - *40 Lightning Resist +#%*
-  - *400 +# Defense*
-- *Additional Properties*:
-  - *10 +#% Faster Cast Rate*
-
-#### **Death Mask**
-- *Ilvl*: 26.0
-- *LvlReq*: 66.0
-- *Properties*:
-  - *30 +# to Mana*
-  - *60 +# to Life*
-  - *45 +# Defense*
-  - *15 All Resistances +#*
-  - *10 #% Life stolen per hit*
-  - *10 #% Mana stolen per hit*
-
-## Griswold's Legacy
-
-#### **Corona**
-- *Ilvl*: 44.0
-- *LvlReq*: 69.0
-- *Properties*:
-  - *50 - 75 +#% Enhanced Defense*
-  - *2 Absorbs Cold Damage (Based on Character Level)*
-  - *2 Socketed (#)*
-  - *-40 Requirements -#%*
-  - *20 - 30 #% Better Chance of Getting Magic Items*
-  - *5 All Resistances +#*
-- *Additional Properties*:
-  - *2 +# to [Class Skill Tab] Skills*
-
-#### **Ornate Plate**
-- *Ilvl*: 44.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *500 +# Defense*
-  - *2 +# to [Class Skill Tab] Skills*
-  - *3 Socketed (#)*
-  - *20 +# to Strength*
-  - *-40 Requirements -#%*
-
-#### **Caduceus**
-- *Ilvl*: 44.0
-- *LvlReq*: 53.0
-- *Properties*:
-  - *200 - 240 +#% Enhanced Damage*
-  - *40 +#% Increased Attack Speed*
-  - *200 +#% Damage to Undead*
-  - *-20 Requirements -#%*
-  - *3 - 4 Socketed (#)*
-- *Additional Properties*:
-  - *2 +# to [Class Skill Tab] Skills*
-  - *10 - 20 Adds #-# Damage*
-  - *10 - 20 Adds #-# Damage*
-
-#### **Vortex Shield**
-- *Ilvl*: 44.0
-- *LvlReq*: 68.0
-- *Properties*:
-  - *108 +# Defense*
-  - *nan - nan Socketed (#)*
-  - *65 +#% Faster Block Rate*
-  - *20 #% Increased Chance of Blocking*
-  - *45 All Resistances +#*
-
-## Trang-Oul's Avatar
-
-#### **Bone Visage**
-- *Ilvl*: 32.0
-- *LvlReq*: 65.0
-- *Properties*:
-  - *80 - 100 +# Defense*
-  - *25 +#% Faster Hit Recovery*
-  - *20 Attacker Takes Damage of #*
-  - *150 +# to Mana*
-  - *5 Replenish Life +#*
-
-#### **Chaos Armor**
-- *Ilvl*: 32.0
-- *LvlReq*: 49.0
-- *Properties*:
-  - *-40 Requirements -#%*
-  - *100 +# Defense vs. Missile*
-  - *40 Poison Resist +#%*
-  - *2 +# to [Class Skill Tab] Skills*
-  - *40 +#% Faster Run/Walk*
-  - *150 +#% Enhanced Defense*
-- *Additional Properties*:
-  - *50 Lightning Resist +#%*
-  - *25 Damage Reduced by #%*
-
-#### **Cantor Trophy**
-- *Ilvl*: 32.0
-- *LvlReq*: 54.0
-- *Properties*:
-  - *125 +# Defense*
-  - *25 +# to Strength*
-  - *15 +# to Dexterity*
-  - *38 - 45 Fire Resist +#%*
-  - *30 #% Increased Chance of Blocking*
-  - *40 Poison Resist +#%*
-  - *2 +# to [Class Skill Tab] Skills*
-- *Additional Properties*:
-  - *25 -#% to Enemy Poison Resistance*
-  - *15 Replenish Life +#*
-
-#### **Heavy Bracers**
-- *Ilvl*: 32.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *30 +# Defense*
-  - *20 +#% Faster Cast Rate*
-  - *30 Cold Resist +#%*
-  - *2 +# to [Class Skill Tab] Skills*
-- *Additional Properties*:
-  - *25 +#% to Poison Skill Damage*
-
-#### **Troll Belt**
-- *Ilvl*: 32.0
-- *LvlReq*: 47.0
-- *Properties*:
-  - *75 - 100 +# Defense*
-  - *30 +# Maximum Stamina*
-  - *5 Replenish Life +#*
-  - *66 +# to Life*
-  - *1 Cannot Be Frozen*
-  - *-40 Requirements -#%*
-  - *25 - 50 +# to Mana*
-- *Additional Properties*:
-  - *40 Cold Resist +#%*
-
-## M'avina's Battle Hymn
-
-#### **Diadem**
-- *Ilvl*: 21.0
-- *LvlReq*: 59.0
-- *Properties*:
-  - *150 +# Defense*
-  - *10 Replenish Life +#*
-  - *30 +#% Increased Attack Speed*
-  - *25 +# to Mana*
-- *Additional Properties*:
-  - *1 +# to All Skills*
-  - *50 #% Bonus to Attack Rating*
-  - *25 All Resistances +#*
-
-#### **Kraken Shell**
-- *Ilvl*: 21.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *10 - 3 #% Chance to cast level # [Skill] when struck*
-  - *-30 Requirements -#%*
-  - *5 - 12 Magic Damage Reduced by #*
-  - *2 +# to [Class Skill Tab] Skills*
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *350 +# Defense*
-- *Additional Properties*:
-  - *30 +#% Faster Hit Recovery*
-
-#### **Battle Gauntlets**
-- *Ilvl*: 21.0
-- *LvlReq*: 32.0
-- *Properties*:
-  - *45 - 50 +# Defense*
-  - *6 - 18 Adds #-# Cold Damage*
-  - *1 Half Freeze Duration*
-  - *56 #% Extra Gold from Monsters*
-  - *10 +# to Strength*
-  - *15 +# to Dexterity*
-- *Additional Properties*:
-  - *131 - 252 Adds #-# Cold Damage*
-  - *20 +#% to Cold Skill Damage*
-
-#### **Sharkskin Belt**
-- *Ilvl*: 21.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *50 +# Defense*
-  - *20 +#% Faster Run/Walk*
-  - *5 #% Mana stolen per hit*
-  - *5 +# to Light Radius*
-- *Additional Properties*:
-  - *25 All Resistances +#*
-
-#### **Grand Matron Bow**
-- *Ilvl*: 21.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *188 +#% Enhanced Damage*
-  - *40 +#% Increased Attack Speed*
-  - *1 Fires Magic Arrows*
-  - *50 +# to Attack Rating*
-- *Additional Properties*:
-  - *114 - 377 Adds #-# Magic Damage*
-  - *10 - 15 #% Chance to cast level # [Skill] on striking*
-  - *2 +# to [Class Skill Tab] Skills*
-
-## The Disciple
-
-#### **Amulet**
-- *Ilvl*: 39.0
-- *LvlReq*: 30.0
-- *Properties*:
-  - *35 - 50 Poison Resist +#%*
-  - *1 +# to All Skills*
-  - *18 Cold Resist +#%*
-  - *8 - 10 Attacker Takes Damage of #*
-
-#### **Bramble Mitts**
-- *Ilvl*: 39.0
-- *LvlReq*: 63.0
-- *Properties*:
-  - *25 +# Defense*
-  - *20 +#% Increased Attack Speed*
-  - *50 Fire Resist +#%*
-  - *350 +#% Damage to Demons*
-
-#### **Demonhide Boots**
-- *Ilvl*: 39.0
-- *LvlReq*: 29.0
-- *Properties*:
-  - *25 +# Defense*
-  - *30 +#% Faster Run/Walk*
-  - *1 Half Freeze Duration*
-  - *15 - 25 +# Maximum Stamina*
-
-#### **Dusk Shroud**
-- *Ilvl*: 39.0
-- *LvlReq*: 43.0
-- *Properties*:
-  - *305 - 415 +# Defense*
-  - *24 Fire Resist +#%*
-  - *25 - 3 #% Chance to cast level # [Skill] when struck*
-  - *125 - 175 Adds #-# Poison Damage Over # Seconds*
-
-#### **Mithril Coil**
-- *Ilvl*: 39.0
-- *LvlReq*: 65.0
-- *Properties*:
-  - *50 +# Defense*
-  - *10 +# to Strength*
-  - *10 +# to Dexterity*
-  - *15 All Resistances +#*
-
-#### **Flail**
-- *Ilvl*: 29.0
-- *LvlReq*: 19.0
-- *Properties*:
-  - *1 +# to Druid Skill Levels*
-  - *10 - 20 +#% Enhanced Damage*
-  - *5 - 10 +# to Minimum Fire Damage*
-  - *5 - 10 +# to Maximum Fire Damage*
-  - *50 +# to Mana*
-
-## Heaven's Brethren
-
-#### **Reinforced Mace**
-- *Ilvl*: 55.0
-- *LvlReq*: 68.0
-- *Properties*:
-  - *nan - nan +# to Maximum Damage (Based on Character Level)*
-  - *40 +#% Increased Attack Speed*
-  - *10 - 3 #% Chance to cast level # [Skill] on striking*
-  - *20 - 30 Adds #-# Fire Damage*
-
-#### **Ward**
-- *Ilvl*: 55.0
-- *LvlReq*: 81.0
-- *Properties*:
-  - *50 +# Defense*
-  - *100 +# to Mana*
-  - *30 Lightning Resist +#%*
-  - *30 Attacker Takes Damage of #*
-  - *1 Indestructible*
-  - *25 #% Increased Chance of Blocking*
-  - *30 +#% Faster Block Rate*
-
-#### **Cuirass**
-- *Ilvl*: 55.0
-- *LvlReq*: 44.0
-- *Properties*:
-  - *500 +# Defense*
-  - *35 +# Defense vs. Missile*
-  - *75 +# to Life*
-  - *40 +# Defense vs. Melee*
-  - *-20 Requirements -#%*
-
-#### **Spired Helm**
-- *Ilvl*: 55.0
-- *LvlReq*: 69.0
-- *Properties*:
-  - *50 +# Defense*
-  - *-40 Requirements -#%*
-  - *10 - 3 #% Chance to cast level # [Skill] on striking*
-  - *10 +# to Strength*
-  - *15 +# to Dexterity*
-  - *24 +#% Faster Hit Recovery*
-
-## Orphan's Call
-
-#### **Winged Helm**
-- *Ilvl*: 41.0
-- *LvlReq*: 34.0
-- *Properties*:
-  - *120 +#% Enhanced Defense*
-  - *30 +#% Faster Hit Recovery*
-  - *35 #% Chance of Crushing Blow*
-  - *15 #% Deadly Strike*
-  - *15 +# to Strength*
-
-#### **Battle Belt**
-- *Ilvl*: 41.0
-- *LvlReq*: 42.0
-- *Properties*:
-  - *75 +#% Enhanced Defense*
-  - *5 #% Mana stolen per hit*
-  - *10 Cold Resist +#%*
-  - *5 #% Life stolen per hit*
-
-#### **Sharkskin Gloves**
-- *Ilvl*: 41.0
-- *LvlReq*: 37.0
-- *Properties*:
-  - *50 +#% Enhanced Defense*
-  - *15 Fire Resist +#%*
-  - *20 +#% Increased Attack Speed*
-  - *3 +# to Light Radius*
-  - *100 +# to Attack Rating*
-
-#### **Round Shield**
-- *Ilvl*: 41.0
-- *LvlReq*: 29.0
-- *Properties*:
-  - *175 +#% Enhanced Defense*
-  - *40 +#% Faster Block Rate*
-  - *55 #% Increased Chance of Blocking*
-  - *1 Half Freeze Duration*
-  - *5 +# to Light Radius*
-
-## Hwanin's Majesty
-
-#### **Grand Crown**
-- *Ilvl*: 28.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *20 Replenish Life +#*
-  - *10 Magic Damage Reduced by #*
-  - *37 Cold Resist +#%*
-  - *100 +#% Enhanced Defense*
-
-#### **Tigulated Mail**
-- *Ilvl*: 28.0
-- *LvlReq*: 30.0
-- *Properties*:
-  - *200 +# Defense*
-  - *27 Poison Resist +#%*
-  - *100 +# to Life*
-  - *10 - 3 #% Chance to cast level # [Skill] when struck*
-
-#### **Belt**
-- *Ilvl*: 28.0
-- *LvlReq*: 35.0
-- *Properties*:
-  - *3 - 33 Adds #-# Lightning Damage*
-  - *1 Prevent Monster Heal*
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *12 #% Damage Taken Goes To Mana*
-
-#### **Bill**
-- *Ilvl*: 28.0
-- *LvlReq*: 28.0
-- *Properties*:
-  - *330 +# to Attack Rating*
-  - *1 Indestructible*
-  - *10 - 3 #% Chance to cast level # [Skill] on striking*
-  - *40 +#% Increased Attack Speed*
-  - *200 +#% Enhanced Damage*
-  - *5 - 25 Adds #-# Lightning Damage*
-
-## Sazabi's Grand Tribute
-
-#### **Cryptic Sword**
-- *Ilvl*: 34.0
-- *LvlReq*: 73.0
-- *Properties*:
-  - *150 +#% Enhanced Damage*
-  - *25 - 35 Adds #-# Cold Damage*
-  - *40 +#% Increased Attack Speed*
-  - *318 +#% Damage to Demons*
-  - *1 Indestructible*
-  - *15 +# to Dexterity*
-  - *5 +# to Strength*
-
-#### **Balrog Skin**
-- *Ilvl*: 34.0
-- *LvlReq*: 67.0
-- *Properties*:
-  - *400 +# Defense*
-  - *30 +#% Faster Hit Recovery*
-  - *25 +# to Strength*
-  - *300 +# to Attack Rating against Demons*
-  - *50 - 75 +# to Life*
-
-#### **Basinet**
-- *Ilvl*: 34.0
-- *LvlReq*: 43.0
-- *Properties*:
-  - *100 +# Defense*
-  - *1 +# to All Skills*
-  - *15 - 20 Fire Resist +#%*
-  - *15 - 20 Lightning Resist +#%*
-
-## Bul-Kathos' Children
-
-#### **Colossus Blade**
-- *Ilvl*: 50.0
-- *LvlReq*: 61.0
-- *Properties*:
-  - *35 #% Chance of Crushing Blow*
-  - *20 All Resistances +#*
-  - *20 +#% Increased Attack Speed*
-  - *200 +#% Enhanced Damage*
-
-#### **Mythical Sword**
-- *Ilvl*: 50.0
-- *LvlReq*: 54.0
-- *Properties*:
-  - *50 Fire Resist +#%*
-  - *255 Adds #-# Poison Damage Over # Seconds*
-  - *20 +#% Increased Attack Speed*
-  - *20 +# to Strength*
-  - *200 +#% Enhanced Damage*
-
-## Cow King's Leathers
-
-#### **War Hat**
-- *Ilvl*: 20.0
-- *LvlReq*: 25.0
-- *Properties*:
-  - *75 +# Defense*
-  - *1 Half Freeze Duration*
-  - *35 #% Damage Taken Goes To Mana*
-  - *10 Attacker Takes Damage of #*
-
-#### **Studded Leather**
-- *Ilvl*: 20.0
-- *LvlReq*: 18.0
-- *Properties*:
-  - *18 All Resistances +#*
-  - *60 +#% Enhanced Defense*
-  - *30 +# to Life*
-  - *18 - 5 #% Chance to cast level # [Skill] when struck*
-
-#### **Heavy Boots**
-- *Ilvl*: 20.0
-- *LvlReq*: 13.0
-- *Properties*:
-  - *25 - 35 +# Defense*
-  - *30 +#% Faster Run/Walk*
-  - *25 #% Better Chance of Getting Magic Items*
-  - *20 +# to Dexterity*
-  - *25 - 35 Adds #-# Fire Damage*
-
-#### **Amulet**
-- *Ilvl*: 39.0
-- *LvlReq*: 25.0
-- *Properties*:
-  - *20 #% Bonus to Attack Rating*
-  - *50 +#% Enhanced Damage*
-
-#### **Chain Gloves**
-- *Ilvl*: 43.0
-- *LvlReq*: 71.0
-- *Properties*:
-  - *40 - 62 Adds #-# Damage*
-  - *50 - 75 Adds #-# Lightning Damage*
-  - *10 #% Life stolen per hit*
-
-#### **Sash**
-- *Ilvl*: 36.0
-- *LvlReq*: 61.0
-- *Properties*:
-  - *120 +#% Enhanced Defense*
-  - *30 +#% Faster Hit Recovery*
-  - *35 #% Chance of Crushing Blow*
-  - *15 #% Deadly Strike*
-  - *15 +# to Strength*
-
-## Naj's Ancient Set
-
-#### **Elder Staff**
-- *Ilvl*: 43.0
-- *LvlReq*: 78.0
-- *Properties*:
-  - *35 +# to Energy*
-  - *150 +#% Enhanced Damage*
-  - *69 - 11 Level # [Skill] (#/# Charges)*
-  - *30 +#% Faster Cast Rate*
-  - *6 - 45 Adds #-# Lightning Damage*
-  - *70 +# to Mana*
-  - *1 +# to All Skills*
-
-#### **Hellforge Plate**
-- *Ilvl*: 43.0
-- *LvlReq*: 71.0
-- *Properties*:
-  - *-60 Requirements -#%*
-  - *65 +# to Life*
-  - *25 All Resistances +#*
-  - *45 #% Damage Taken Goes To Mana*
-  - *1 +# to All Skills*
-  - *300 +# Defense*
-
-#### **Circlet**
-- *Ilvl*: 43.0
-- *LvlReq*: 28.0
-- *Properties*:
-  - *75 +# Defense*
-  - *25 - 35 Adds #-# Fire Damage*
-  - *5 +# to Light Radius*
-  - *15 +# to Strength*
-  - *12 - 5 #% Chance to cast level # [Skill] when struck*
-
-## McAuley's Folly
-
-#### **Cap**
-- *Ilvl*: 20.0
-- *LvlReq*: 25.0
-- *Properties*:
-  - *35 #% Better Chance of Getting Magic Items*
-  - *8 Attacker Takes Damage of #*
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Heavy Boots**
-- *Ilvl*: 20.0
-- *LvlReq*: 20.0
-- *Properties*:
-  - *40 +#% Faster Run/Walk*
-  - *100 +# to Attack Rating*
-  - *5 +# to Strength*
-  - *10 +# to Dexterity*
-
-#### **Heavy Gloves**
-- *Ilvl*: 20.0
-- *LvlReq*: 28.0
-- *Properties*:
-  - *20 - 25 +# Defense*
-  - *20 +#% Increased Attack Speed*
-  - *40 +# to Life*
-  - *30 - 36 Adds #-# Poison Damage Over # Seconds*
-
-#### **Bone Wand**
-- *Ilvl*: 20.0
-- *LvlReq*: 25.0
-- *Properties*:
-  - *75 +#% Enhanced Damage*
-  - *25 +# to Mana*
-  - *8 #% Mana stolen per hit*
-  - *20 +#% Faster Cast Rate*
-  - *25 - 75 Adds #-# Cold Damage*
-
-## Heavens Tempest
-
-#### **Heavy Gloves**
-- *Ilvl*: 9.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *10 +# to Dexterity*
-  - *20 +# to Attack Rating*
-- *Additional Properties*:
-  - *30 +#% Increased Attack Speed*
-
-#### **Great Helm**
-- *Ilvl*: 20.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *35 +# to Energy*
-  - *150 +#% Enhanced Damage*
-  - *69 - 11 Level # [Skill] (#/# Charges)*
-  - *30 +#% Faster Cast Rate*
-  - *6 - 45 Adds #-# Lightning Damage*
-  - *70 +# to Mana*
-  - *1 +# to All Skills*
-- *Additional Properties*:
-  - *nan - nan +# to Attack Rating (Based on Character Level)*
-
-#### **Archon Plate**
-- *Ilvl*: 63.0
-- *LvlReq*: 84.0
-- *Properties*:
-  - *25 +#% Enhanced Defense*
-  - *25 All Resistances +#*
-  - *1 +# to All Skills*
-- *Additional Properties*:
-  - *20 Attacker Takes Damage of #*
-
-#### **Heavy Boots**
-- *Ilvl*: 0.0
-- *LvlReq*: 6.0
-- *Properties*:
-  - *20 +#% Faster Run/Walk*
-  - *40 Cold Resist +#%*
-- *Additional Properties*:
-  - *50 +# to Attack Rating*
-  - *50 #% Better Chance of Getting Magic Items*
-
-#### **Ceremonial Javelin**
-- *Ilvl*: 35.0
-- *LvlReq*: 26.0
-- *Properties*:
-  - *20 Fire Resist +#%*
-  - *20 +# to Life*
-  - *1 +# to Amazon Skill Levels*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Pavise**
-- *Ilvl*: 50.0
-- *LvlReq*: 25.0
-- *Properties*:
-  - *1 +# to Amazon Skill Levels*
-  - *20 #% Increased Chance of Blocking*
-
-## Atanea's Flame March
-
-#### **Circlet**
-- *Ilvl*: 21.0
-- *LvlReq*: 59.0
-- *Properties*:
-  - *150 +# Defense*
-  - *10 Replenish Life +#*
-  - *30 +#% Increased Attack Speed*
-- *Additional Properties*:
-  - *1 +# to All Skills*
-  - *50 #% Bonus to Attack Rating*
-  - *25 All Resistances +#*
-
-#### **Hellforge Plate**
-- *Ilvl*: 21.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *10 - 3 #% Chance to cast level # [Skill] when struck*
-  - *-30 Requirements -#%*
-  - *5 - 12 Magic Damage Reduced by #*
-  - *2 +# to [Class Skill Tab] Skills*
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *350 +# Defense*
-- *Additional Properties*:
-  - *30 +#% Faster Hit Recovery*
-
-#### **Bramble Mitts**
-- *Ilvl*: 21.0
-- *LvlReq*: 32.0
-- *Properties*:
-  - *45 - 50 +# Defense*
-  - *6 - 18 Adds #-# Fire Damage*
-  - *1 Half Freeze Duration*
-  - *25 #% Better Chance of Getting Magic Items*
-  - *15 +# to Dexterity*
-- *Additional Properties*:
-  - *131 - 252 Adds #-# Cold Damage*
-  - *20 +#% to Cold Skill Damage*
-
-#### **War Belt**
-- *Ilvl*: 21.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *50 +# Defense*
-  - *20 +#% Faster Run/Walk*
-  - *5 #% Mana stolen per hit*
-  - *5 +# to Light Radius*
-- *Additional Properties*:
-  - *25 All Resistances +#*
-
-#### **Matriarchal Bow**
-- *Ilvl*: 21.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *205 +#% Enhanced Damage*
-  - *40 +#% Increased Attack Speed*
-  - *50 +# to Attack Rating*
-- *Additional Properties*:
-  - *114 - 377 Adds #-# Fire Damage*
-  - *10 - 15 #% Chance to cast level # [Skill] on striking*
-  - *2 +# to [Class Skill Tab] Skills*
-
-## Divine Judgment
-
-#### **Quilted Armor**
-- *Ilvl*: 1.0
-- *LvlReq*: 0.0
-- *Properties*:
-  - *1 - 2 +# to [Class Skill Tab] Skills*
-  - *10 Damage Reduced by #%*
-
-#### **Light Gauntlets**
-- *Ilvl*: 20.0
-- *LvlReq*: 0.0
-- *Properties*:
-  - *20 +#% Increased Attack Speed*
-  - *10 - 15 #% Chance of Crushing Blow*
-  - *10 +# to Dexterity*
-
-#### **Light Belt**
-- *Ilvl*: 3.0
-- *LvlReq*: 2.0
-- *Properties*:
-  - *5 +#% to Maximum Poison Resist*
-  - *10 - 15 +#% Faster Hit Recovery*
-
-#### **Light Plated Boots**
-- *Ilvl*: 19.0
-- *LvlReq*: 14.0
-- *Properties*:
-  - *25 +#% Faster Run/Walk*
-  - *5 +# to [Skill] ([Class] only)*
-
-#### **Rune Scepter**
-- *Ilvl*: 31.0
-- *LvlReq*: 19.0
-- *Properties*:
-  - *5 - 10 +# Lightning Absorb*
-  - *2 +# to Paladin Skill Levels*
-  - *1 - 3 +# to [Skill] ([Class] only)*
-
-#### **Sacred Rondache**
-- *Ilvl*: 70.0
-- *LvlReq*: 52.0
-- *Properties*:
-  - *20 +#% Faster Cast Rate*
-  - *25 +#% Faster Block Rate*
-  - *1 - 2 +# to Paladin Skill Levels*
-
-## Dusk Whisper
-
-#### **Hatchet hands**
-- *Ilvl*: 10.0
-- *LvlReq*: 12.0
-- *Properties*:
-  - *120 +#% Enhanced Damage*
-  - *5 #% Life stolen per hit*
-- *Additional Properties*:
-  - *15 +# to Minimum Damage*
-
-#### **Chain Gloves**
-- *Ilvl*: 10.0
-- *LvlReq*: 10.0
-- *Properties*:
-  - *10 +#% Increased Attack Speed*
-  - *75 +#% Enhanced Defense*
-  - *25 - 35 +# to Life*
-- *Additional Properties*:
-  - *2 +# to [Class Skill Tab] Skills*
-
-#### **Cap**
-- *Ilvl*: 10.0
-- *LvlReq*: 5.0
-- *Properties*:
-  - *1 +# to Assassin Skill Levels*
-  - *15 - 25 +# Defense*
-  - *20 - 30 +# to Mana*
-- *Additional Properties*:
-  - *6 Magic Damage Reduced by #*
-
-#### **Studded Leather Armor**
-- *Ilvl*: 10.0
-- *LvlReq*: 9.0
-- *Properties*:
-  - *35 - 50 +# Defense*
-  - *15 +# to Dexterity*
-  - *15 +# to Strength*
-- *Additional Properties*:
-  - *8 Damage Reduced by #*
-
-## Elemental Harmony
-
-#### **Ring**
-- *Ilvl*: 12.0
-- *LvlReq*: 12.0
-- *Properties*:
-  - *40 - 50 +# to Mana*
-  - *40 - 50 +# to Life*
-
-#### **Maul**
-- *Ilvl*: 12.0
-- *LvlReq*: 18.0
-- *Properties*:
-  - *140 - 200 +#% Enhanced Damage*
-  - *15 +#% Increased Attack Speed*
-- *Additional Properties*:
-  - *10 - 30 Adds #-# Cold Damage*
-
-#### **Hard Leather Armor**
-- *Ilvl*: 12.0
-- *LvlReq*: 7.0
-- *Properties*:
-  - *80 - 120 +#% Enhanced Defense*
-  - *1 - 3 +# to [Class Skill Tab] Skills*
-- *Additional Properties*:
-  - *3 Replenish Life +#*
-  - *75 Regenerate Mana #%*
-
-#### **Antlers**
-- *Ilvl*: 12.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *30 - 40 +# Defense*
-  - *1 +# to Druid Skill Levels*
-- *Additional Properties*:
-  - *4 +# to [Skill] ([Class] only)*
-
-## Cryptwalker
-
-#### **Zombie Head**
-- *Ilvl*: 11.0
-- *LvlReq*: 16.0
-- *Properties*:
-  - *25 - 30 #% Increased Chance of Blocking*
-  - *20 +#% Faster Block Rate*
-- *Additional Properties*:
-  - *100 +#% Enhanced Defense*
-
-#### **Bone Wand**
-- *Ilvl*: 11.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *1 +# to Necromancer Skill Levels*
-  - *33 +# to Mana*
-- *Additional Properties*:
-  - *8 - 20 Adds #-# Damage*
-
-#### **Quilted Armor**
-- *Ilvl*: 11.0
-- *LvlReq*: 11.0
-- *Properties*:
-  - *10 Damage Reduced by #%*
-  - *15 - 2 #% Chance to cast level # [Skill] when struck*
-- *Additional Properties*:
-  - *77 +# Defense*
-  - *40 Regenerate Mana #%*
-
-#### **Belt**
-- *Ilvl*: 11.0
-- *LvlReq*: 9.0
-- *Properties*:
-  - *20 - 25 +# to Life*
-  - *15 +#% Faster Hit Recovery*
-- *Additional Properties*:
-  - *20 +# Defense*
-
-## Elemental Dominion
-
-#### **Sacred Globe**
-- *Ilvl*: 15.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *1 +# to Sorceress Skill Levels*
-  - *2 - 4 +# to Mana after each Kill*
-- *Additional Properties*:
-  - *1 +# to [Class Skill Tab] Skills*
-  - *1 +# to [Class Skill Tab] Skills*
-  - *1 +# to [Class Skill Tab] Skills*
-
-#### **Light Plate**
-- *Ilvl*: 20.0
-- *LvlReq*: 21.0
-- *Properties*:
-  - *75 - 105 +#% Enhanced Defense*
-  - *20 All Resistances +#*
-- *Additional Properties*:
-  - *10 #% Damage Taken Goes To Mana*
-  - *nan - nan +# to Mana (Based on Character Level)*
-
-#### **Large Shield**
-- *Ilvl*: 12.0
-- *LvlReq*: 14.0
-- *Properties*:
-  - *20 - 30 +# Defense*
-  - *15 - 25 #% Increased Chance of Blocking*
-- *Additional Properties*:
-  - *15 +#% Faster Block Rate*
-  - *20 Cold Resist +#%*
-  - *20 Lightning Resist +#%*
-
-#### **Boots**
-- *Ilvl*: 9.0
-- *LvlReq*: 9.0
-- *Properties*:
-  - *20 +#% Faster Run/Walk*
-  - *20 +#% Faster Hit Recovery*
-- *Additional Properties*:
-  - *20 Fire Resist +#%*
-  - *20 Poison Resist +#%*
-
-## Elven Grace
-
-#### **Stag Bow**
-- *Ilvl*: 15.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *15 - 30 Adds #-# Damage*
-  - *35 - 55 #% Chance of Open Wounds*
-- *Additional Properties*:
-  - *25 +#% Increased Attack Speed*
-
-#### **Amulet**
-- *Ilvl*: 12.0
-- *LvlReq*: 12.0
-- *Properties*:
-  - *1 +# to All Skills*
-- *Additional Properties*:
-  - *12 All Resistances +#*
-
-#### **Scale Mail**
-- *Ilvl*: 16.0
-- *LvlReq*: 14.0
-- *Properties*:
-  - *30 - 40 +# Defense*
-  - *15 +# to Dexterity*
-- *Additional Properties*:
-  - *12 Damage Reduced by #*
-  - *8 Magic Damage Reduced by #*
-  - *5 #% Life stolen per hit*
-
-#### **Light Belt**
-- *Ilvl*: 8.0
-- *LvlReq*: 10.0
-- *Properties*:
-  - *5 - 10 Increase Maximum Life #%*
-  - *5 - 10 +# to Mana*
-- *Additional Properties*:
-  - *10 +# to Vitality*
-
-## Greyhawk's Legacy
-
-#### **Plate Mail**
-- *Ilvl*: 17.0
-- *LvlReq*: 19.0
-- *Properties*:
-  - *75 - 100 +# Defense*
-  - *15 - 20 Lightning Resist +#%*
-- *Additional Properties*:
-  - *3 Replenish Life +#*
-
-#### **Scepter**
-- *Ilvl*: 17.0
-- *LvlReq*: 14.0
-- *Properties*:
-  - *80 - 120 +#% Enhanced Damage*
-  - *10 - 20 Adds #-# Cold Damage*
-- *Additional Properties*:
-  - *15 - 3 #% Chance to cast level # [Skill] when struck*
-
-#### **Heraldic Shield**
-- *Ilvl*: 17.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *1 - 4 Socketed (#)*
-  - *15 #% Increased Chance of Blocking*
-- *Additional Properties*:
-  - *25 +#% Faster Block Rate*
-
-#### **Full Helm**
-- *Ilvl*: 17.0
-- *LvlReq*: 13.0
-- *Properties*:
-  - *20 - 30 +# Defense*
-  - *3 - 5 #% Mana stolen per hit*
-- *Additional Properties*:
-  - *20 +# to Life*
-
-## Silent Predators
-
-#### **Bone Shield**
-- *Ilvl*: 14.0
-- *LvlReq*: 18.0
-- *Properties*:
-  - *65 - 90 +#% Enhanced Defense*
-  - *5 - 10 Damage Reduced by #%*
-- *Additional Properties*:
-  - *20 #% Increased Chance of Blocking*
-
-#### **Heavy Gloves**
-- *Ilvl*: 12.0
-- *LvlReq*: 14.0
-- *Properties*:
-  - *20 +#% Increased Attack Speed*
-  - *4 - 6 #% Life stolen per hit*
-- *Additional Properties*:
-  - *25 #% Better Chance of Getting Magic Items*
-
-#### **Full Plate Mail**
-- *Ilvl*: 22.0
-- *LvlReq*: 23.0
-- *Properties*:
-  - *90 - 130 +#% Enhanced Defense*
-  - *20 +#% Faster Hit Recovery*
-- *Additional Properties*:
-  - *8 Damage Reduced by #%*
-
-#### **Heavy Belt**
-- *Ilvl*: 14.0
-- *LvlReq*: 14.0
-- *Properties*:
-  - *35 - 50 +# to Life*
-  - *10 - 15 All Resistances +#*
-- *Additional Properties*:
-  - *20 +# Defense*
-
-#### **Bone Helm**
-- *Ilvl*: 15.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *20 - 30 +#% Enhanced Damage*
-  - *20 - 30 Adds #-# Magic Damage*
-
-## Winter's Embrace
-
-#### **Circlet**
-- *Ilvl*: 22.0
-- *LvlReq*: 22.0
-- *Properties*:
-  - *15 +# to Strength*
-  - *15 +# to Vitality*
-- *Additional Properties*:
-  - *20 +# to Life*
-  - *15 +#% Faster Hit Recovery*
-
-#### **Plated Belt**
-- *Ilvl*: 22.0
-- *LvlReq*: 22.0
-- *Properties*:
-  - *100 - 125 +#% Enhanced Defense*
-  - *10 - 15 All Resistances +#*
-- *Additional Properties*:
-  - *10 Damage Reduced by #%*
-
-#### **Ring**
-- *Ilvl*: 22.0
-- *LvlReq*: 22.0
-- *Properties*:
-  - *10 - 15 All Resistances +#*
-  - *6 - 8 Magic Damage Reduced by #*
-- *Additional Properties*:
-  - *30 +# to Life*
-  - *15 #% Better Chance of Getting Magic Items*
-
-#### **Amulet**
-- *Ilvl*: 22.0
-- *LvlReq*: 22.0
-- *Properties*:
-  - *15 - 20 All Resistances +#*
-  - *20 - 30 #% Better Chance of Getting Magic Items*
-- *Additional Properties*:
-  - *1 +# to All Skills*
-
-## Cycle of Seasons
-
-#### **Ancient Armor**
-- *Ilvl*: 20.0
-- *LvlReq*: 25.0
-- *Properties*:
-  - *10 - 15 -#% to Enemy Cold Resistance*
-  - *10 - 15 +#% to Cold Skill Damage*
-- *Additional Properties*:
-  - *10 +# Cold Absorb*
-  - *10 +#% to Maximum Cold Resist*
-  - *1 Cannot Be Frozen*
-
-#### **Great Helm**
-- *Ilvl*: 20.0
-- *LvlReq*: 22.0
-- *Properties*:
-  - *10 - 15 -#% to Enemy Lightning Resistance*
-  - *10 - 15 +#% to Lightning Skill Damage*
-- *Additional Properties*:
-  - *10 +# Lightning Absorb*
-  - *10 +#% to Maximum Lightning Resist*
-
-#### **Greaves**
-- *Ilvl*: 20.0
-- *LvlReq*: 21.0
-- *Properties*:
-  - *10 - 15 -#% to Enemy Fire Resistance*
-  - *10 - 15 +#% to Fire Skill Damage*
-- *Additional Properties*:
-  - *10 +# Fire Absorb*
-  - *10 +#% to Maximum Fire Resist*
-
-#### **Light Gauntlets**
-- *Ilvl*: 20.0
-- *LvlReq*: 19.0
-- *Properties*:
-  - *10 - 15 -#% to Enemy Poison Resistance*
-  - *10 - 15 +#% to Poison Skill Damage*
-- *Additional Properties*:
-  - *10 Magic Resist +#%*
-  - *10 +#% to Maximum Poison Resist*
-  - *75 Poison Length Reduced by #%*
-
-## Relics of the Forgotten
-
-#### **Breast Plate**
-- *Ilvl*: 15.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *75 - 120 +#% Enhanced Defense*
-  - *3 Socketed (#)*
-- *Additional Properties*:
-  - *10 Magic Resist +#%*
-  - *15 Damage Reduced by #%*
-
-#### **Mask**
-- *Ilvl*: 15.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *60 - 100 +#% Enhanced Defense*
-  - *3 Socketed (#)*
-- *Additional Properties*:
-  - *30 +# to Mana*
-  - *50 Regenerate Mana #%*
-
-#### **Heavy Belt**
-- *Ilvl*: 10.0
-- *LvlReq*: 10.0
-- *Properties*:
-  - *20 - 30 +# Defense*
-  - *2 - 5 Replenish Life +#*
-- *Additional Properties*:
-  - *50 +# to Life*
-  - *5 #% Mana stolen per hit*
-
-#### **Heavy Gloves**
-- *Ilvl*: 10.0
-- *LvlReq*: 10.0
-- *Properties*:
-  - *20 - 30 +# Defense*
-  - *20 +#% Increased Attack Speed*
-- *Additional Properties*:
-  - *5 #% Life stolen per hit*
-  - *10 +# to Strength*
-
-#### **Light Plate Greaves**
-- *Ilvl*: 15.0
-- *LvlReq*: 15.0
-- *Properties*:
-  - *80 - 110 +#% Enhanced Defense*
-  - *30 +#% Faster Run/Walk*
-- *Additional Properties*:
-  - *20 +#% Faster Hit Recovery*
-  - *10 +# to Dexterity*
-
-#### **Spike Shield**
-- *Ilvl*: 10.0
-- *LvlReq*: 10.0
-- *Properties*:
-  - *100 - 135 +#% Enhanced Defense*
-  - *3 Socketed (#)*
-- *Additional Properties*:
-  - *25 +#% Faster Block Rate*
-  - *20 #% Increased Chance of Blocking*
-
-## Insight of the Zealous
-
-#### **Battle Gauntlets**
-- *Ilvl*: 30.0
-- *LvlReq*: 33.0
-- *Properties*:
-  - *10 +#% Increased Attack Speed*
-  - *4 - 6 #% Mana stolen per hit*
-  - *15 - 20 Fire Resist +#%*
-  - *80 - 100 +#% Enhanced Defense*
-- *Additional Properties*:
-  - *15 +# to Strength*
-
-#### **Protector Shield**
-- *Ilvl*: 30.0
-- *LvlReq*: 38.0
-- *Properties*:
-  - *20 - 30 #% Increased Chance of Blocking*
-  - *20 +#% Faster Block Rate*
-  - *20 +#% Faster Hit Recovery*
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Amulet**
-- *Ilvl*: 30.0
-- *LvlReq*: 40.0
-- *Properties*:
-  - *1 +# to Paladin Skill Levels*
-  - *25 - 50 +# to Life*
-  - *25 - 50 Lightning Resist +#%*
-  - *60 - 80 Poison Length Reduced by #%*
-- *Additional Properties*:
-  - *25 +# to Mana*
-
-#### **Rune Scepter**
-- *Ilvl*: 30.0
-- *LvlReq*: 29.0
-- *Properties*:
-  - *160 - 190 +#% Enhanced Damage*
-  - *20 - 40 Adds #-# Damage*
-  - *1 +# to Paladin Skill Levels*
-  - *1 Ignore Target's Defense*
-- *Additional Properties*:
-  - *nan - nan +# to Maximum Damage (Based on Character Level)*
-
-#### **Sharktooth Armor**
-- *Ilvl*: 30.0
-- *LvlReq*: 36.0
-- *Properties*:
-  - *100 - 200 +#% Enhanced Defense*
-  - *15 Damage Reduced by #%*
-  - *15 - 20 Magic Resist +#%*
-  - *50 Regenerate Mana #%*
-- *Additional Properties*:
-  - *3 Replenish Life +#*
-
-## Hades' Dominion
-
-#### **Demonhide Armor**
-- *Ilvl*: 30.0
-- *LvlReq*: 34.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *1 - 3 +# to [Class Skill Tab] Skills*
-  - *25 - 40 Lightning Resist +#%*
-- *Additional Properties*:
-  - *50 +# to Mana*
-
-#### **Sexton Trophy**
-- *Ilvl*: 30.0
-- *LvlReq*: 36.0
-- *Properties*:
-  - *20 - 30 #% Increased Chance of Blocking*
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *25 - 40 Fire Resist +#%*
-- *Additional Properties*:
-  - *20 Damage Reduced by #%*
-
-#### **Ring**
-- *Ilvl*: 30.0
-- *LvlReq*: 39.0
-- *Properties*:
-  - *50 - 75 Regenerate Mana #%*
-  - *10 +#% Faster Cast Rate*
-  - *nan - nan +# to Mana (Based on Character Level)*
-  - *8 - 15 All Resistances +#*
-
-#### **Demonhide Boots**
-- *Ilvl*: 30.0
-- *LvlReq*: 32.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *30 +#% Faster Run/Walk*
-  - *25 - 40 Cold Resist +#%*
-- *Additional Properties*:
-  - *1 Cannot Be Frozen*
-
-#### **Grand Crown**
-- *Ilvl*: 30.0
-- *LvlReq*: 41.0
-- *Properties*:
-  - *100 +#% Enhanced Defense*
-  - *20 +#% Faster Hit Recovery*
-  - *25 - 40 Poison Resist +#%*
-- *Additional Properties*:
-  - *100 #% Extra Gold from Monsters*
-  - *35 #% Better Chance of Getting Magic Items*
-
-## Darque's Mystique
-
-#### **Savage Helmet**
-- *Ilvl*: 35.0
-- *LvlReq*: 40.0
-- *Properties*:
-  - *1 +#  to Barbarian Skill Levels*
-  - *50 - 70 +# to Life*
-  - *100 +#% Enhanced Defense*
-- *Additional Properties*:
-  - *15 +# to Maximum Damage*
-  - *15 +#% Increased Attack Speed*
-
-#### **Embossed Armor**
-- *Ilvl*: 35.0
-- *LvlReq*: 43.0
-- *Properties*:
-  - *180 - 220 +#% Enhanced Defense*
-  - *20 - 30 All Resistances +#*
-  - *1 Socketed (#)*
-- *Additional Properties*:
-  - *100 +#% Damage to Demons*
-
-#### **Executionor Sword**
-- *Ilvl*: 35.0
-- *LvlReq*: 42.0
-- *Properties*:
-  - *220 - 300 +#% Enhanced Damage*
-  - *1 Indestructible*
-- *Additional Properties*:
-  - *40 +#% Increased Attack Speed*
-  - *50 - 125 Adds #-# Damage*
-  - *1 Prevent Monster Heal*
-
-#### **Ancient Shield**
-- *Ilvl*: 35.0
-- *LvlReq*: 41.0
-- *Properties*:
-  - *25 - 35 #% Increased Chance of Blocking*
-  - *25 +#% Faster Hit Recovery*
-  - *35 - 50 +#% Enhanced Damage*
-- *Additional Properties*:
-  - *20 +#% Faster Block Rate*
-
-## Havoc's Call
-
-#### **Tigulated Mail**
-- *Ilvl*: 30.0
-- *LvlReq*: 35.0
-- *Properties*:
-  - *8 - 35 Level # [Skill] (#/# Charges)*
-  - *nan - nan +#% Enhanced Defense (Based on Character Level)*
-  - *20 +#% Faster Run/Walk*
-- *Additional Properties*:
-  - *nan - nan +# to Maximum Damage (Based on Character Level)*
-
-#### **Alpha Helm**
-- *Ilvl*: 30.0
-- *LvlReq*: 33.0
-- *Properties*:
-  - *180 +#% Enhanced Defense*
-  - *2 - 3 +# to [Class Skill Tab] Skills*
-  - *2 Socketed (#)*
-  - *10 Increase Maximum Life #%*
-- *Additional Properties*:
-  - *25 #% Better Chance of Getting Magic Items*
-
-#### **War Club**
-- *Ilvl*: 30.0
-- *LvlReq*: 39.0
-- *Properties*:
-  - *160 - 200 +#% Enhanced Damage*
-  - *50 +#% Increased Attack Speed*
-  - *-40 Requirements -#%*
-  - *20 #% Bonus to Attack Rating*
-- *Additional Properties*:
-  - *35 All Resistances +#*
-
-#### **Demonhide Sash**
-- *Ilvl*: 30.0
-- *LvlReq*: 32.0
-- *Properties*:
-  - *90 - 110 +#% Enhanced Defense*
-  - *30 - 40 +# to Life*
-  - *10 - 15 All Resistances +#*
-  - *20 +#% Faster Cast Rate*
-- *Additional Properties*:
-  - *50 +# to Mana*
-
-## Hadriel's Enchantment
-
-#### **Sharkskin Boots**
-- *Ilvl*: 35.0
-- *LvlReq*: 32.0
-- *Properties*:
-  - *120 - 150 +#% Enhanced Defense*
-  - *15 +# to Dexterity*
-  - *20 - 30 Cold Resist +#%*
-  - *5 - 10 +# to Maximum Damage*
-- *Additional Properties*:
-  - *20 +#% Faster Hit Recovery*
-
-#### **Mesh Armor**
-- *Ilvl*: 35.0
-- *LvlReq*: 35.0
-- *Properties*:
-  - *100 - 120 +#% Enhanced Defense*
-  - *2 Socketed (#)*
-  - *nan - nan +# to Life (Based on Character Level)*
-  - *80 Poison Length Reduced by #%*
-- *Additional Properties*:
-  - *15 +#% Increased Attack Speed*
-  - *25 +# to Life*
-
-#### **Coronet**
-- *Ilvl*: 35.0
-- *LvlReq*: 40.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *20 +#% Faster Cast Rate*
-  - *22 #% Damage Taken Goes To Mana*
-  - *5 #% Mana stolen per hit*
-
-#### **Ring**
-- *Ilvl*: 35.0
-- *LvlReq*: 38.0
-- *Properties*:
-  - *10 +# to Strength*
-  - *6 #% Life stolen per hit*
-  - *40 - 50 +# to Mana*
-  - *2 Knockback*
-
-#### **Heavy Bracers**
-- *Ilvl*: 35.0
-- *LvlReq*: 33.0
-- *Properties*:
-  - *30 - 40 Fire Resist +#%*
-  - *30 - 40 Lightning Resist +#%*
-  - *30 - 40 Poison Resist +#%*
-  - *30 - 40 Cold Resist +#%*
-- *Additional Properties*:
-  - *20 +#% Increased Attack Speed*
-
-#### **Ceremonial Bow**
-- *Ilvl*: 35.0
-- *LvlReq*: 40.0
-- *Properties*:
-  - *170 - 210 +#% Enhanced Damage*
-  - *20 +#% Increased Attack Speed*
-  - *3 Socketed (#)*
-- *Additional Properties*:
-  - *25 - 100 Adds #-# Fire/Lightning/Cold Damage*
-
-## Celestial Refuge
-
-#### **Cloudy Sphere**
-- *Ilvl*: 32.0
-- *LvlReq*: 33.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *20 +#% Faster Cast Rate*
-  - *20 Increase Maximum Mana #%*
-
-#### **Ghost Armor**
-- *Ilvl*: 32.0
-- *LvlReq*: 33.0
-- *Properties*:
-  - *100 - 120 +#% Enhanced Defense*
-  - *10 - 20 +#% to Fire Skill Damage*
-  - *10 - 20 -#% to Enemy Fire Resistance*
-  - *10 - 20 +# Fire Absorb*
-  - *35 - 50 Fire Resist +#%*
-- *Additional Properties*:
-  - *5 Replenish Life +#*
-
-#### **War Hat**
-- *Ilvl*: 32.0
-- *LvlReq*: 33.0
-- *Properties*:
-  - *100 - 120 +#% Enhanced Defense*
-  - *10 - 20 +#% to Cold Skill Damage*
-  - *10 - 20 -#% to Enemy Cold Resistance*
-  - *10 - 20 +# Cold Absorb*
-  - *35 - 50 Cold Resist +#%*
-- *Additional Properties*:
-  - *1 Half Freeze Duration*
-
-#### **Defender**
-- *Ilvl*: 32.0
-- *LvlReq*: 33.0
-- *Properties*:
-  - *100 - 120 +#% Enhanced Defense*
-  - *10 - 20 +#% to Lightning Skill Damage*
-  - *10 - 20 -#% to Enemy Lightning Resistance*
-  - *10 - 20 +# Lightning Absorb*
-  - *35 - 50 Lightning Resist +#%*
-- *Additional Properties*:
-  - *20 #% Increased Chance of Blocking*
-
-## Celestial Descent
-
-#### **Ring**
-- *Ilvl*: 45.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *6 - 9 #% Life stolen per hit*
-  - *4 - 7 #% Mana stolen per hit*
-  - *35 - 50 +# to Life*
-  - *60 - 80 +# to Mana*
-
-#### **Ring**
-- *Ilvl*: 45.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *3 - 5 Replenish Life +#*
-  - *45 - 70 Regenerate Mana #%*
-  - *20 +#% Faster Cast Rate*
-  - *25 - 35 #% Better Chance of Getting Magic Items*
-
-#### **Amulet**
-- *Ilvl*: 45.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *40 - 50 #% Better Chance of Getting Magic Items*
-  - *10 +# to all Attributes*
-  - *15 - 25 All Resistances +#*
-
-#### **Mage Plate**
-- *Ilvl*: 45.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *160 - 200 +#% Enhanced Defense*
-  - *4 Socketed (#)*
-- *Additional Properties*:
-  - *100 #% Extra Gold from Monsters*
-  - *50 #% Better Chance of Getting Magic Items*
-  - *1 +# to All Skills*
-
-## Volf's Phantom Brigade
-
-#### **Grim Shield**
-- *Ilvl*: 30.0
-- *LvlReq*: 38.0
-- *Properties*:
-  - *125 - 155 +#% Enhanced Defense*
-  - *15 Damage Reduced by #%*
-  - *20 - 30 All Resistances +#*
-  - *-10 +# to Life*
-- *Additional Properties*:
-  - *35 #% Increased Chance of Blocking*
-
-#### **Battle Sword**
-- *Ilvl*: 30.0
-- *LvlReq*: 37.0
-- *Properties*:
-  - *160 - 220 +#% Enhanced Damage*
-  - *20 - 55 Adds #-# Damage*
-  - *15 #% Life stolen per hit*
-- *Additional Properties*:
-  - *20 +#% Increased Attack Speed*
-  - *100 +#% Damage to Demons*
-
-#### **Grim Helm**
-- *Ilvl*: 30.0
-- *LvlReq*: 39.0
-- *Properties*:
-  - *60 - 80 +# to Mana*
-  - *25 +#% Faster Cast Rate*
-  - *1 Socketed (#)*
-- *Additional Properties*:
-  - *15 +# to Strength*
-  - *1 +# to Sorceress Skill Levels*
-
-#### **Templar Plate**
-- *Ilvl*: 30.0
-- *LvlReq*: 42.0
-- *Properties*:
-  - *80 - 120 +#% Enhanced Defense*
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *25 +#% Faster Hit Recovery*
-- *Additional Properties*:
-  - *nan - nan Cannot Be Frozen*
-
-## Salander's Wrath
-
-#### **Partizan**
-- *Ilvl*: 30.0
-- *LvlReq*: 37.0
-- *Properties*:
-  - *180 - 240 +#% Enhanced Damage*
-  - *30 +#% Increased Attack Speed*
-  - *12 Knockback*
-- *Additional Properties*:
-  - *75 - 120 Adds #-# Fire Damage*
-
-#### **Linked Mail**
-- *Ilvl*: 30.0
-- *LvlReq*: 35.0
-- *Properties*:
-  - *120 - 150 +#% Enhanced Defense*
-  - *1 Socketed (#)*
-  - *25 +#% Faster Hit Recovery*
-  - *15 All Resistances +#*
-- *Additional Properties*:
-  - *35 +# to Life*
-
-#### **Casque**
-- *Ilvl*: 30.0
-- *LvlReq*: 34.0
-- *Properties*:
-  - *75 - 120 +#% Enhanced Defense*
-  - *10 #% Damage Taken Goes To Mana*
-  - *3 +# to Mana after each Kill*
-- *Additional Properties*:
-  - *35 +# to Mana*
-
-## Jerhyn's Dragonheart
-
-#### **Tigulated Mail**
-- *Ilvl*: 30.0
-- *LvlReq*: 37.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *35 +# Fire Absorb*
-- *Additional Properties*:
-  - *40 +#% to Fire Skill Damage*
-
-#### **Dragon Shield**
-- *Ilvl*: 30.0
-- *LvlReq*: 37.0
-- *Properties*:
-  - *60 All Resistances +#*
-  - *100 +#% Enhanced Defense*
-- *Additional Properties*:
-  - *20 #% Increased Chance of Blocking*
-  - *30 +#% Faster Block Rate*
-
-#### **Winged Helm**
-- *Ilvl*: 30.0
-- *LvlReq*: 40.0
-- *Properties*:
-  - *50 Poison Resist +#%*
-  - *60 - 90 Poison Length Reduced by #%*
-  - *100 - 125 +#% Enhanced Defense*
-  - *20 - 25 Damage Reduced by #*
-- *Additional Properties*:
-  - *20 Magic Damage Reduced by #*
-
-## Onyx's Cosmic Fury
-
-#### **Myrmidon Greaves**
-- *Ilvl*: 60.0
-- *LvlReq*: 77.0
-- *Properties*:
-  - *170 - 200 +#% Enhanced Defense*
-  - *25 - 35 Lightning Resist +#%*
-  - *25 +#% Faster Run/Walk*
-  - *20 +#% Faster Hit Recovery*
-- *Additional Properties*:
-  - *15 Damage Reduced by #*
-  - *15 Magic Damage Reduced by #*
-  - *30 +# to Strength*
-
-#### **Champion Sword**
-- *Ilvl*: 60.0
-- *LvlReq*: 69.0
-- *Properties*:
-  - *200 - 300 +#% Enhanced Damage*
-  - *75 - 200 Adds #-# Damage*
-  - *nan - nan Attacker Takes Damage of # (Based on Character Level)*
-  - *10 #% Damage Taken Goes To Mana*
-- *Additional Properties*:
-  - *7 #% Mana stolen per hit*
-  - *12 #% Life stolen per hit*
-  - *40 +#% Increased Attack Speed*
-
-#### **Balrog Blade**
-- *Ilvl*: 60.0
-- *LvlReq*: 75.0
-- *Properties*:
-  - *200 - 300 +#% Enhanced Damage*
-  - *nan - nan +# to Maximum Damage (Based on Character Level)*
-  - *30 +#% Increased Attack Speed*
-  - *2 Socketed (#)*
-- *Additional Properties*:
-  - *50 +# to Life*
-
-#### **Balrog Skin**
-- *Ilvl*: 60.0
-- *LvlReq*: 80.0
-- *Properties*:
-  - *160 - 200 +#% Enhanced Defense*
-  - *40 +#% Faster Hit Recovery*
-  - *10 - 15 Increase Maximum Life #%*
-  - *10 - 15 Increase Maximum Mana #%*
-- *Additional Properties*:
-  - *1 +#  to Barbarian Skill Levels*
-
-#### **Guardian Crown**
-- *Ilvl*: 60.0
-- *LvlReq*: 79.0
-- *Properties*:
-  - *2 +#  to Barbarian Skill Levels*
-  - *15 - 20 Damage Reduced by #%*
-  - *15 - 25 +# to all Attributes*
-- *Additional Properties*:
-  - *3 +#% to Experience Gained*
-  - *20 +#% Increased Attack Speed*
-  - *nan - nan +# to Attack Rating (Based on Character Level)*
-
-## The Arcane Spin
-
-#### **Tiara**
-- *Ilvl*: 60.0
-- *LvlReq*: 59.0
-- *Properties*:
-  - *1 +# to All Skills*
-- *Additional Properties*:
-  - *15 All Resistances +#*
-  - *15 All Resistances +#*
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *100 #% Extra Gold from Monsters*
-  - *25 #% Better Chance of Getting Magic Items*
-  - *nan - nan +# to Mana (Based on Character Level)*
-  - *nan - nan +# to Life (Based on Character Level)*
-
-#### **Scarab Husk**
-- *Ilvl*: 60.0
-- *LvlReq*: 68.0
-- *Properties*:
-  - *2 +# to All Skills*
-- *Additional Properties*:
-  - *15 Damage Reduced by #%*
-  - *120 +#% Enhanced Defense*
-  - *15 All Resistances +#*
-  - *15 Magic Resist +#%*
-  - *20 +#% Faster Hit Recovery*
-  - *20 +#% Faster Cast Rate*
-
-#### **Spiderweb Sash**
-- *Ilvl*: 60.0
-- *LvlReq*: 63.0
-- *Properties*:
-  - *1 +# to All Skills*
-- *Additional Properties*:
-  - *10 +# Cold Absorb*
-  - *10 +# Lightning Absorb*
-  - *10 +# Fire Absorb*
-  - *25 #% Better Chance of Getting Magic Items*
-  - *50 Poison Length Reduced by #%*
-  - *10 All Resistances +#*
-
-#### **Aegis**
-- *Ilvl*: 60.0
-- *LvlReq*: 84.0
-- *Properties*:
-  - *-80 Requirements -#%*
-- *Additional Properties*:
-  - *40 #% Increased Chance of Blocking*
-  - *40 +#% Faster Block Rate*
-  - *15 Replenish Life +#*
-  - *75 Regenerate Mana #%*
-  - *15 Damage Reduced by #%*
-  - *110 +#% Enhanced Defense*
-
-#### **Eldritch Orb**
-- *Ilvl*: 60.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *2 +# to All Skills*
-- *Additional Properties*:
-  - *10 +#% to Fire Skill Damage*
-  - *25 Fire Resist +#%*
-  - *10 +#% to Cold Skill Damage*
-  - *25 Cold Resist +#%*
-  - *10 +#% to Lightning Skill Damage*
-  - *25 Lightning Resist +#%*
-
-## Darkmage's Shadowform
-
-#### **Boneweave**
-- *Ilvl*: 60.0
-- *LvlReq*: 73.0
-- *Properties*:
-  - *150 - 180 +#% Enhanced Defense*
-  - *1 Socketed (#)*
-  - *1 Ethereal*
-  - *1 Indestructible*
-- *Additional Properties*:
-  - *15 Damage Reduced by #%*
-  - *15 All Resistances +#*
-
-#### **Vambraces**
-- *Ilvl*: 60.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *125 - 150 +#% Enhanced Defense*
-  - *30 +#% Increased Attack Speed*
-  - *1 Ethereal*
-  - *1 Indestructible*
-- *Additional Properties*:
-  - *25 +# to Dexterity*
-  - *25 +# to Strength*
-
-#### **Boneweave Boots**
-- *Ilvl*: 60.0
-- *LvlReq*: 74.0
-- *Properties*:
-  - *140 - 170 +#% Enhanced Defense*
-  - *30 +#% Faster Run/Walk*
-  - *1 Ethereal*
-  - *1 Indestructible*
-- *Additional Properties*:
-  - *6 #% Life stolen per hit*
-  - *6 #% Mana stolen per hit*
-  - *20 - 14 #% Chance to cast level # [Skill] when struck*
-
-#### **Devil Star**
-- *Ilvl*: 60.0
-- *LvlReq*: 69.0
-- *Properties*:
-  - *220 - 280 +#% Enhanced Damage*
-  - *25 +#% Increased Attack Speed*
-  - *1 Ethereal*
-  - *1 Indestructible*
-- *Additional Properties*:
-  - *1 +# to All Skills*
-  - *25 #% Chance of Crushing Blow*
-
-#### **Sky Spirit**
-- *Ilvl*: 60.0
-- *LvlReq*: 80.0
-- *Properties*:
-  - *190 - 220 +#% Enhanced Defense*
-  - *20 +#% Faster Hit Recovery*
-  - *1 Ethereal*
-  - *1 Indestructible*
-- *Additional Properties*:
-  - *2 +# to Druid Skill Levels*
-  - *135 +# to Life*
-  - *75 +# to Mana*
-
-## Chaos Infusion
-
-#### **Amulet**
-- *Ilvl*: 60.0
-- *LvlReq*: 72.0
-- *Properties*:
-  - *2 +# to All Skills*
-  - *35 +#% Faster Cast Rate*
-  - *75 Regenerate Mana #%*
-  - *10 Damage Reduced by #%*
-- *Additional Properties*:
-  - *23 All Resistances +#*
-  - *35 #% Better Chance of Getting Magic Items*
-
-#### **Hydroskull**
-- *Ilvl*: 60.0
-- *LvlReq*: 69.0
-- *Properties*:
-  - *120 - 165 +#% Enhanced Defense*
-  - *20 +#% Faster Hit Recovery*
-  - *1 +# to All Skills*
-  - *4 - 8 +# to Mana after each Kill*
-- *Additional Properties*:
-  - *50 +# to Mana*
-  - *22 #% Damage Taken Goes To Mana*
-
-#### **Bloodlord Skull**
-- *Ilvl*: 60.0
-- *LvlReq*: 83.0
-- *Properties*:
-  - *3 +# to Necromancer Skill Levels*
-  - *44 - 17 #% Chance to cast level # [Skill] when struck*
-  - *20 - 40 #% Increased Chance of Blocking*
-  - *30 +#% Faster Block Rate*
-- *Additional Properties*:
-  - *22 All Resistances +#*
-  - *55 +# to Mana*
-
-#### **Scarabshell Boots**
-- *Ilvl*: 60.0
-- *LvlReq*: 74.0
-- *Properties*:
-  - *100 +#% Enhanced Defense*
-  - *nan - nan +# to Energy (Based on Character Level)*
-  - *3 - 6 #% Mana stolen per hit*
-  - *122 Adds #-# Magic Damage*
-- *Additional Properties*:
-  - *30 +#% Faster Run/Walk*
-  - *25 #% Better Chance of Getting Magic Items*
-  - *20 +#% Increased Attack Speed*
-
-#### **Great Hauberk**
-- *Ilvl*: 60.0
-- *LvlReq*: 77.0
-- *Properties*:
-  - *40 +#% Faster Cast Rate*
-  - *1 +# to All Skills*
-  - *7 - 9 Replenish Life +#*
-  - *20 Increase Maximum Life #%*
-- *Additional Properties*:
-  - *85 +# to Life*
-  - *77 +# to Mana*
-  - *20 Magic Resist +#%*
-
-## Aiel's Valor
-
-#### **Matriarchal Javelins**
-- *Ilvl*: 60.0
-- *LvlReq*: 80.0
-- *Properties*:
-  - *220 - 250 +#% Enhanced Damage*
-  - *35 - 70 Adds #-# Damage*
-  - *1 - 3 +# to [Class Skill Tab] Skills*
-  - *33 Piercing Attack*
-- *Additional Properties*:
-  - *20 +#% Increased Attack Speed*
-  - *2 +# to Amazon Skill Levels*
-
-#### **Monarch**
-- *Ilvl*: 60.0
-- *LvlReq*: 73.0
-- *Properties*:
-  - *180 - 220 +#% Enhanced Defense*
-  - *-40 Requirements -#%*
-  - *33 #% Increased Chance of Blocking*
-  - *30 +#% Faster Block Rate*
-- *Additional Properties*:
-  - *20 Damage Reduced by #%*
-  - *25 All Resistances +#*
-
-#### **Loricated Mail**
-- *Ilvl*: 60.0
-- *LvlReq*: 75.0
-- *Properties*:
-  - *175 - 200 +#% Enhanced Defense*
-  - *-35 Requirements -#%*
-  - *35 +# to Dexterity*
-- *Additional Properties*:
-  - *75 +# to Life*
-  - *75 +# to Mana*
-
-#### **Ring**
-- *Ilvl*: 60.0
-- *LvlReq*: 71.0
-- *Properties*:
-  - *20 +#% Increased Attack Speed*
-  - *8 - 12 #% Life stolen per hit*
-  - *6 - 8 #% Mana stolen per hit*
-- *Additional Properties*:
-  - *20 #% Better Chance of Getting Magic Items*
-  - *35 +# to Life*
-
-#### **Spiderweb Sash**
-- *Ilvl*: 60.0
-- *LvlReq*: 74.0
-- *Properties*:
-  - *160 - 200 +#% Enhanced Defense*
-  - *15 +# to all Attributes*
-  - *15 -#% to Enemy Lightning Resistance*
-- *Additional Properties*:
-  - *25 +#% to Lightning Skill Damage*
-  - *15 +# Life after each Kill*
-
-## Path of Nefarius
-
-#### **Thresher**
-- *Ilvl*: 60.0
-- *LvlReq*: 80.0
-- *Properties*:
-  - *400 - 500 +#% Enhanced Damage*
-  - *20 Requirements -#%*
-  - *40 +#% Increased Attack Speed*
-- *Additional Properties*:
-  - *nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)*
-  - *nan - nan #% Extra Gold from Monsters (Based on Character Level)*
-
-#### **Hellforged Plate**
-- *Ilvl*: 60.0
-- *LvlReq*: 75.0
-- *Properties*:
-  - *125 - 175 +#% Enhanced Defense*
-  - *40 +#% Faster Hit Recovery*
-  - *100 - 160 +#% Enhanced Damage*
-  - *30 +#% Increased Attack Speed*
-
-#### **Mirrored Boots**
-- *Ilvl*: 60.0
-- *LvlReq*: 76.0
-- *Properties*:
-  - *200 - 250 +# Defense*
-  - *50 +#% Faster Run/Walk*
-  - *7 #% Life stolen per hit*
-  - *15 - 25 +# to Dexterity*
-- *Additional Properties*:
-  - *30 #% Better Chance of Getting Magic Items*
-
-#### **Demonhead**
-- *Ilvl*: 60.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *150 - 200 +# to Life*
-  - *75 - 100 +# to Mana*
-  - *1 - 2 +# to All Skills*
-  - *15 - 25 +# Life after each Kill*
-- *Additional Properties*:
-  - *7 +# to Mana after each Kill*
-
-## The Dark Weave
-
-#### **Lacquered Plate**
-- *Ilvl*: 60.0
-- *LvlReq*: 76.0
-- *Properties*:
-  - *170 - 200 +#% Enhanced Defense*
-  - *4 Socketed (#)*
-- *Additional Properties*:
-  - *50 +#% Faster Hit Recovery*
-
-#### **Phase Blade**
-- *Ilvl*: 60.0
-- *LvlReq*: 77.0
-- *Properties*:
-  - *220 - 300 +#% Enhanced Damage*
-  - *6 Socketed (#)*
-- *Additional Properties*:
-  - *nan - nan +# to Maximum Damage (Based on Character Level)*
-
-#### **Troll Nest**
-- *Ilvl*: 60.0
-- *LvlReq*: 78.0
-- *Properties*:
-  - *170 - 210 +#% Enhanced Defense*
-  - *30 - 50 #% Increased Chance of Blocking*
-  - *3 Socketed (#)*
-- *Additional Properties*:
-  - *50 +#% Faster Block Rate*
-
-## Monarch's Dominion
-
-#### **Battle Belt**
-- *Ilvl*: 35.0
-- *LvlReq*: 25.0
-- *Properties*:
-  - *30 #% Better Chance of Getting Magic Items*
-  - *2 +# to Light Radius*
-  - *25 - 35 +# Defense*
-  - *10 +#% Increased Attack Speed*
-  - *40 - 60 +#% Enhanced Defense*
-  - *50 - 80 #% Extra Gold from Monsters*
-
-#### **Battle Boots**
-- *Ilvl*: 35.0
-- *LvlReq*: 42.0
-- *Properties*:
-  - *10 +# to Vitality*
-  - *10 +# to Strength*
-  - *30 - 50 #% Better Chance of Getting Magic Items*
-  - *30 Durability: # of #*
-  - *25 +#% Faster Run/Walk*
-  - *150 - 190 +#% Enhanced Defense*
-  - *15 - 25 Adds #-# Damage*
-  - *5 - 10 Attacker Takes Damage of #*
-  - *40 #% Slower Stamina Drain*
-
-#### **Russet Armor**
-- *Ilvl*: 35.0
-- *LvlReq*: 42.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)*
-  - *160 - 200 +#% Enhanced Defense*
-  - *60 Durability: # of #*
-  - *10 Magic Damage Reduced by #*
-  - *nan - nan Repairs 1 durability in # seconds*
-- *Additional Properties*:
-  - *10 +# to Vitality*
-  - *10 +# to Energy*
-
-#### **Ring**
-- *Ilvl*: 7.0
-- *LvlReq*: 7.0
-- *Properties*:
-  - *3 Magic Damage Reduced by #*
-  - *3 - 7 Attacker Takes Damage of #*
-  - *50 - 80 +# to Attack Rating*
-  - *10 - 15 #% Better Chance of Getting Magic Items*
-- *Additional Properties*:
-  - *15 #% Better Chance of Getting Magic Items*
-  - *44 +# to Life*
-
-#### **Shako**
-- *Ilvl*: 60.0
-- *LvlReq*: 61.0
-- *Properties*:
-  - *2 +# to all Attributes*
-  - *nan - nan +# to Mana (Based on Character Level)*
-  - *nan - nan +# to Life (Based on Character Level)*
-  - *2 +# to All Skills*
-  - *50 #% Better Chance of Getting Magic Items*
-  - *10 Damage Reduced by #%*
-
-#### **Tulwar**
-- *Ilvl*: 35.0
-- *LvlReq*: 35.0
-- *Properties*:
-  - *2 Socketed (#)*
-  - *nan - nan #% Extra Gold from Monsters (Based on Character Level)*
-  - *nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)*
-  - *15 +# to Mana*
-  - *60 - 120 +#% Enhanced Damage*
-  - *5 - 15 +# to Dexterity*
-- *Additional Properties*:
-  - *50 - 120 Adds #-# Damage*
-
-## Char's Twilight Path
-
-#### **Dusk Shroud**
-- *Ilvl*: 60.0
-- *LvlReq*: 65.0
-- *Properties*:
-  - *65 - 110 +#% Enhanced Defense*
-  - *1 Socketed (#)*
-  - *15 - 25 All Resistances +#*
-  - *10 - 15 Damage Reduced by #%*
-- *Additional Properties*:
-  - *1 +# to All Skills*
-
-## Zhoulomcrist's Curse
-
-#### **War Hat**
-- *Ilvl*: 25.0
-- *LvlReq*: 31.0
-- *Properties*:
-  - *35 - 50 +# to Mana*
-  - *15 +#% Faster Cast Rate*
-  - *12 - 15 #% Damage Taken Goes To Mana*
-- *Additional Properties*:
-  - *25 - 35 Adds #-# Cold Damage*
-  - *25 +# to Mana*
-
-#### **Ettin Axe**
-- *Ilvl*: 60.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *220 - 260 +#% Enhanced Damage*
-  - *20 +#% Increased Attack Speed*
-  - *1 Knockback*
-  - *65 - 15 Level # [Skill] (#/# Charges)*
-- *Additional Properties*:
-  - *20 - 15 #% Chance to cast level # [Skill] when you Kill an Enemy*
-
-#### **Archon Plate**
-- *Ilvl*: 60.0
-- *LvlReq*: 74.0
-- *Properties*:
-  - *30 +#% Faster Hit Recovery*
-  - *1 - 5 +#% to Experience Gained*
-  - *1 +# to All Skills*
-  - *175 - 195 +#% Enhanced Defense*
-- *Additional Properties*:
-  - *20 Damage Reduced by #*
-  - *25 Magic Damage Reduced by #*
-
-#### **Ring**
-- *Ilvl*: 40.0
-- *LvlReq*: 50.0
-- *Properties*:
-  - *35 - 50 +# to Life*
-  - *10 +#% Faster Cast Rate*
-  - *80 - 120 +# Defense*
-  - *10 - 20 #% Bonus to Attack Rating*
-- *Additional Properties*:
-  - *2 Freezes Target +#*
-
-## Blood Warlord's Arsenal
-
-#### **Gauntlets**
-- *Ilvl*: 28.0
-- *LvlReq*: 29.0
-- *Properties*:
-  - *20 +#% Increased Attack Speed*
-  - *30 - 50 +#% Enhanced Damage*
-- *Additional Properties*:
-  - *15 #% Deadly Strike*
-  - *15 #% Chance of Crushing Blow*
-  - *20 #% Bonus to Attack Rating*
-  - *10 Damage Reduced by #%*
-  - *250 +# Defense*
-
-#### **Greaves**
-- *Ilvl*: 28.0
-- *LvlReq*: 31.0
-- *Properties*:
-  - *30 +#% Faster Run/Walk*
-  - *18 - 1 #% Chance to cast level # [Skill] when struck*
-- *Additional Properties*:
-  - *10 All Resistances +#*
-  - *10 - 20 Adds #-# Damage*
-  - *10 Magic Resist +#%*
-  - *nan - nan Attacker Takes Damage of # (Based on Character Level)*
-  - *313 +# Defense*
-
-#### **War Belt**
-- *Ilvl*: 45.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *70 - 100 +# to Life*
-  - *33 - 45 +# to Mana*
-  - *2 Knockback*
-  - *120 - 170 +#% Enhanced Defense*
-- *Additional Properties*:
-  - *33 Lightning Resist +#%*
-  - *15 -#% to Enemy Lightning Resistance*
-  - *25 - 200 Adds #-# Lightning Damage*
-
-#### **Winged Helm**
-- *Ilvl*: 45.0
-- *LvlReq*: 47.0
-- *Properties*:
-  - *2 Socketed (#)*
-  - *180 - 200 +#% Enhanced Defense*
-  - *50 - 75 +# to Life*
-  - *22 - 40 Damage Reduced by #*
-  - *20 - 40 Magic Damage Reduced by #*
-- *Additional Properties*:
-  - *33 Fire Resist +#%*
-  - *15 -#% to Enemy Fire Resistance*
-  - *100 - 150 Adds #-# Fire Damage*
-
-#### **Blade Barrier**
-- *Ilvl*: 60.0
-- *LvlReq*: 68.0
-- *Properties*:
-  - *20 - 40 #% Increased Chance of Blocking*
-  - *40 +#% Faster Block Rate*
-  - *15 - 20 Damage Reduced by #%*
-  - *35 - 50 All Resistances +#*
-  - *160 - 200 +#% Enhanced Defense*
-  - *15 -#% to Enemy Cold Resistance*
-  - *100 - 150 Adds #-# Cold Damage*
-
-#### **Archon Plate**
-- *Ilvl*: 60.0
-- *LvlReq*: 77.0
-- *Properties*:
-  - *180 - 220 +#% Enhanced Defense*
-  - *75 - 100 +# to Life*
-  - *35 - 50 +# to Mana*
-  - *15 - 20 +# to Dexterity*
-  - *15 - 25 +# to Strength*
-- *Additional Properties*:
-  - *1 Prevent Monster Heal*
-  - *2 +# to All Skills*
-
-## Necrotic Mastery
-
-#### **Demonhide Sash**
-- *Ilvl*: 30.0
-- *LvlReq*: 30.0
-- *Properties*:
-  - *100 - 120 +#% Enhanced Defense*
-  - *1 +# to [Class Skill Tab] Skills*
-  - *100 - 40 #% Chance to cast level # [Skill] when you Level-Up*
-- *Additional Properties*:
-  - *nan - nan +# to Mana (Based on Character Level)*
-
-#### **Heater**
-- *Ilvl*: 60.0
-- *LvlReq*: 63.0
-- *Properties*:
-  - *80 - 140 +#% Enhanced Defense*
-  - *30 +#% Faster Block Rate*
-  - *100 - 33 #% Chance to cast level # [Skill] when you Level-Up*
-  - *1 Socketed (#)*
-- *Additional Properties*:
-  - *25 #% Increased Chance of Blocking*
-
-#### **Petrified Wand**
-- *Ilvl*: 30.0
-- *LvlReq*: 29.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *25 +#% Faster Cast Rate*
-  - *1 - 5 Replenish Life +#*
-  - *1 - 7 Level # [Skill] Aura When Equipped*
-
-#### **Mage Plate**
-- *Ilvl*: 40.0
-- *LvlReq*: 50.0
-- *Properties*:
-  - *300 - 400 +# Defense*
-  - *10 - 15 Damage Reduced by #%*
-  - *30 +#% Faster Hit Recovery*
-- *Additional Properties*:
-  - *15 Fire Resist +#%*
-  - *20 Cold Resist +#%*
-  - *10 Lightning Resist +#%*
-  - *25 Poison Resist +#%*
-
-#### **Amulet**
-- *Ilvl*: 33.0
-- *LvlReq*: 35.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *10 +#% Increased Attack Speed*
-  - *50 - 75 #% Better Chance of Getting Magic Items*
-- *Additional Properties*:
-  - *100 #% Extra Gold from Monsters*
-
-## Marhawkman's Guise
-
-#### **Vampirebone Gloves**
-- *Ilvl*: 60.0
-- *LvlReq*: 69.0
-- *Properties*:
-  - *90 - 130 +#% Enhanced Defense*
-  - *15 +#% Increased Attack Speed*
-  - *15 +#% Faster Cast Rate*
-  - *60 - 80 Poison Resist +#%*
-  - *60 - 90 Poison Length Reduced by #%*
-  - *40 - 70 +# to Mana*
-
-#### **Boneweave Boots**
-- *Ilvl*: 60.0
-- *LvlReq*: 72.0
-- *Properties*:
-  - *80 - 120 +#% Enhanced Defense*
-  - *25 +#% Faster Run/Walk*
-  - *20 - 30 +# to Dexterity*
-  - *10 - 20 All Resistances +#*
-  - *1222 Adds #-# Poison Damage Over # Seconds*
-
-#### **Death Mask**
-- *Ilvl*: 30.0
-- *LvlReq*: 36.0
-- *Properties*:
-  - *75 - 100 +# Defense*
-  - *15 - 20 +# Life after each Kill*
-  - *3 - 6 +# to Mana after each Kill*
-  - *20 - 30 +# to Energy*
-  - *20 - 30 +# to Vitality*
-
-#### **Scarab Husk**
-- *Ilvl*: 60.0
-- *LvlReq*: 60.0
-- *Properties*:
-  - *120 - 150 +#% Enhanced Defense*
-  - *1 Prevent Monster Heal*
-  - *20 - 30 Damage Reduced by #*
-  - *20 - 30 Magic Damage Reduced by #*
-  - *25 +#% to Poison Skill Damage*
-  - *25 -#% to Enemy Poison Resistance*
-- *Additional Properties*:
-  - *4 +#% to Experience Gained*
-
-## Ethereal Guardians
-
-#### **Ghost Armor**
-- *Ilvl*: 30.0
-- *LvlReq*: 33.0
-- *Properties*:
-  - *100 - 120 +#% Enhanced Defense*
-  - *25 - 35 Fire Resist +#%*
-  - *15 - 25 Damage Reduced by #*
-  - *10 Magic Resist +#%*
-
-#### **Naga**
-- *Ilvl*: 30.0
-- *LvlReq*: 40.0
-- *Properties*:
-  - *120 - 200 +#% Enhanced Damage*
-  - *150 - 250 Adds #-# Fire Damage*
-  - *15 - 20 -#% to Enemy Fire Resistance*
-- *Additional Properties*:
-  - *8 - 12 +# Life after each Kill*
-  - *45 - 135 Adds #-# Damage*
-
-#### **Luna**
-- *Ilvl*: 60.0
-- *LvlReq*: 62.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *20 - 30 #% Increased Chance of Blocking*
-  - *20 +#% Faster Block Rate*
-  - *1 Prevent Monster Heal*
-  - *25 - 35 Cold Resist +#%*
-
-#### **War Boots**
-- *Ilvl*: 30.0
-- *LvlReq*: 43.0
-- *Properties*:
-  - *100 - 125 +#% Enhanced Defense*
-  - *20 +#% Faster Run/Walk*
-  - *8 - 15 +# Kick Damage*
-  - *3 - 6 #% Mana stolen per hit*
-- *Additional Properties*:
-  - *25 +# to Dexterity*
-
-## Serpent's Wisdom
-
-#### **Serpentskin**
-- *Ilvl*: 30.0
-- *LvlReq*: 34.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *1 Cannot Be Frozen*
-  - *250 - 350 +# Defense*
-  - *10 - 20 -#% to Enemy Cold Resistance*
-
-#### **Flanged Mace**
-- *Ilvl*: 30.0
-- *LvlReq*: 31.0
-- *Properties*:
-  - *2 +# to All Skills*
-  - *20 +#% Faster Cast Rate*
-  - *35 - 50 +# to Mana*
-- *Additional Properties*:
-  - *50 Regenerate Mana #%*
-
-#### **Hyporian**
-- *Ilvl*: 60.0
-- *LvlReq*: 64.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *40 - 75 #% Better Chance of Getting Magic Items*
-  - *35 +#% Faster Block Rate*
-  - *30 +#% Faster Hit Recovery*
-  - *15 - 25 +# to Strength*
-
-## Mallet of Legends
-
-#### **Demonhide Armor**
-- *Ilvl*: 30.0
-- *LvlReq*: 36.0
-- *Properties*:
-  - *120 - 200 +#% Enhanced Defense*
-  - *15 - 25 Damage Reduced by #%*
-  - *15 - 25 All Resistances +#*
-  - *1 - 2 +#% to Experience Gained*
-- *Additional Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-
-#### **Legendary Mallet**
-- *Ilvl*: 60.0
-- *LvlReq*: 75.0
-- *Properties*:
-  - *175 - 225 +#% Enhanced Damage*
-  - *60 +#% Increased Attack Speed*
-  - *2 Socketed (#)*
-- *Additional Properties*:
-  - *6 #% Mana stolen per hit*
-  - *6 #% Life stolen per hit*
-
-#### **Scutum**
-- *Ilvl*: 30.0
-- *LvlReq*: 43.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *10 - 20 #% Increased Chance of Blocking*
-  - *1 Ignore Target's Defense*
-  - *35 - 50 +#% Enhanced Damage*
-
-## Dimensional Journey
-
-#### **Trellised Armor**
-- *Ilvl*: 30.0
-- *LvlReq*: 41.0
-- *Properties*:
-  - *25 - 30 #% Better Chance of Getting Magic Items*
-  - *75 #% Extra Gold from Monsters*
-  - *160 - 200 +#% Enhanced Defense*
-- *Additional Properties*:
-  - *10 +# Life after each Kill*
-  - *3 +# to Mana after each Kill*
-
-#### **Demensional Blade**
-- *Ilvl*: 30.0
-- *LvlReq*: 44.0
-- *Properties*:
-  - *35 - 50 +# to Minimum Damage*
-  - *100 - 140 +# to Maximum Damage*
-  - *4 - 20 #% Chance to cast level # [Skill] when struck*
-  - *200 +#% Damage to Demons*
-  - *10 - 15 Fire Absorb #%*
-  - *10 - 15 Cold Absorb #%*
-
-#### **Ring**
-- *Ilvl*: 60.0
-- *LvlReq*: 67.0
-- *Properties*:
-  - *5 +#% Increased Attack Speed*
-  - *10 +#% Faster Cast Rate*
-  - *8 - 15 +# to all Attributes*
-  - *1 +# to All Skills*
-- *Additional Properties*:
-  - *40 +# to Life*
-
-#### **Amulet**
-- *Ilvl*: 60.0
-- *LvlReq*: 67.0
-- *Properties*:
-  - *10 +#% Faster Hit Recovery*
-  - *5 - 10 #% Increased Chance of Blocking*
-  - *4 - 7 +#% to Experience Gained*
-- *Additional Properties*:
-  - *1 +# to All Skills*
-
-#### **Heater**
-- *Ilvl*: 60.0
-- *LvlReq*: 67.0
-- *Properties*:
-  - *130 - 150 +#% Enhanced Defense*
-  - *5 - 8 Replenish Life +#*
-  - *10 - 25 #% Increased Chance of Blocking*
-  - *20 +#% Faster Block Rate*
-  - *20 +#% Faster Hit Recovery*
-
-#### **Heavy Boots**
-- *Ilvl*: 10.0
-- *LvlReq*: 21.0
-- *Properties*:
-  - *25 - 35 +# Defense*
-  - *10 +# to Dexterity*
-- *Additional Properties*:
-  - *25 #% Better Chance of Getting Magic Items*
-  - *30 +#% Faster Run/Walk*
-  - *15 All Resistances +#*
-  - *nan - nan +# to Mana (Based on Character Level)*
-  - *nan - nan +# to Life (Based on Character Level)*
-
-## Dragon's Essence
-
-#### **Tigulated Mail**
-- *Ilvl*: 30.0
-- *LvlReq*: 40.0
-- *Properties*:
-  - *170 - 210 +#% Enhanced Defense*
-  - *30 +#% Faster Hit Recovery*
-  - *nan - nan +# to Life (Based on Character Level)*
-  - *nan - nan +# to Mana (Based on Character Level)*
-
-#### **Ataghan**
-- *Ilvl*: 60.0
-- *LvlReq*: 69.0
-- *Properties*:
-  - *240 - 290 +#% Enhanced Damage*
-  - *30 - 80 Adds #-# Damage*
-  - *15 +#% Increased Attack Speed*
-  - *25 +#% to Lightning Skill Damage*
-  - *8 - 15 Lightning Absorb #%*
-
-#### **Dragon Shield**
-- *Ilvl*: 30.0
-- *LvlReq*: 46.0
-- *Properties*:
-  - *125 +#% Enhanced Defense*
-  - *15 Damage Reduced by #%*
-  - *15 - 20 All Resistances +#*
-  - *1 Socketed (#)*
-- *Additional Properties*:
-  - *20 #% Increased Chance of Blocking*
-  - *20 +#% Faster Block Rate*
-
-#### **Mithril Coil**
-- *Ilvl*: 60.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *25 Increase Maximum Life #%*
-- *Additional Properties*:
-  - *10 +#% Faster Cast Rate*
-  - *30 +# to Mana*
-  - *50 Regenerate Mana #%*
-
-#### **Amulet**
-- *Ilvl*: 50.0
-- *LvlReq*: 50.0
-- *Properties*:
-  - *1 - 2 +#  to Barbarian Skill Levels*
-  - *20 - 30 +#% Enhanced Damage*
-  - *10 - 15 +# to Minimum Damage*
-  - *10 +#% Increased Attack Speed*
-
-## Grim Conquest
-
-#### **Mesh Armor**
-- *Ilvl*: 30.0
-- *LvlReq*: 44.0
-- *Properties*:
-  - *175 - 225 +#% Enhanced Defense*
-  - *15 +#% Increased Attack Speed*
-  - *15 +#% Faster Hit Recovery*
-  - *15 +#% Faster Block Rate*
-- *Additional Properties*:
-  - *200 +# Defense*
-  - *50 #% Better Chance of Getting Magic Items*
-
-#### **Rune Sword**
-- *Ilvl*: 30.0
-- *LvlReq*: 42.0
-- *Properties*:
-  - *200 - 250 +#% Enhanced Damage*
-  - *225 - 250 +# Defense*
-  - *10 - 15 +#% to Cold Skill Damage*
-  - *15 - 20 -#% to Enemy Cold Resistance*
-- *Additional Properties*:
-  - *25 - 75 Adds #-# Damage*
-
-#### **Grim Shield**
-- *Ilvl*: 30.0
-- *LvlReq*: 47.0
-- *Properties*:
-  - *75 - 100 +#% Enhanced Defense*
-  - *40 #% Increased Chance of Blocking*
-  - *15 +#% Faster Block Rate*
-  - *100 +#% Damage to Demons*
-- *Additional Properties*:
-  - *25 All Resistances +#*
-
-#### **Giant Conch**
-- *Ilvl*: 60.0
-- *LvlReq*: 65.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *75 - 100 +#% Enhanced Defense*
-  - *1 +# to All Skills*
-  - *30 +#% Faster Cast Rate*
-  - *75 Regenerate Mana #%*
-  - *20 - 50 #% Better Chance of Getting Magic Items*
-
-#### **Crusader Gauntlets**
-- *Ilvl*: 60.0
-- *LvlReq*: 72.0
-- *Properties*:
-  - *180 - 220 +#% Enhanced Defense*
-  - *1 - 3 +# to [Class Skill Tab] Skills*
-  - *30 - 50 +# to Life*
-  - *5 #% Life stolen per hit*
-
-## Siege of the Wyrm
-
-#### **Russet Armor**
-- *Ilvl*: 30.0
-- *LvlReq*: 47.0
-- *Properties*:
-  - *135 - 180 +#% Enhanced Defense*
-  - *3 Knockback*
-  - *4 - 8 #% Mana stolen per hit*
-  - *8 #% Life stolen per hit*
-
-#### **Long Siege Bow**
-- *Ilvl*: 30.0
-- *LvlReq*: 44.0
-- *Properties*:
-  - *180 - 220 +#% Enhanced Damage*
-  - *20 +#% Increased Attack Speed*
-  - *3 Socketed (#)*
-- *Additional Properties*:
-  - *nan - nan +# to Maximum Damage (Based on Character Level)*
-  - *50 +# to Minimum Damage*
-
-#### **Wyrmhide Boots**
-- *Ilvl*: 60.0
-- *LvlReq*: 60.0
-- *Properties*:
-  - *160 - 200 +#% Enhanced Defense*
-  - *5 - 10 Adds #-# Damage*
-  - *20 - 30 +#% Enhanced Damage*
-  - *15 +# to Strength*
-- *Additional Properties*:
-  - *30 +#% Faster Run/Walk*
-
-## Bonecraft Mystique
-
-#### **Templar Coat**
-- *Ilvl*: 30.0
-- *LvlReq*: 46.0
-- *Properties*:
-  - *150 - 190 +#% Enhanced Defense*
-  - *75 - 100 +# to Life*
-  - *20 - 30 Replenish Life +#*
-  - *100 - 150 Regenerate Mana #%*
-
-#### **Bone Knife**
-- *Ilvl*: 60.0
-- *LvlReq*: 63.0
-- *Properties*:
-  - *220 - 250 +#% Enhanced Damage*
-  - *20 +#% Increased Attack Speed*
-  - *10 - 20 +#% to Poison Skill Damage*
-  - *10 - 20 -#% to Enemy Poison Resistance*
-  - *20 +#% Faster Cast Rate*
-  - *1 - 2 +# to Necromancer Skill Levels*
-
-#### **Bone Shield**
-- *Ilvl*: 12.0
-- *LvlReq*: 16.0
-- *Properties*:
-  - *15 #% Damage Taken Goes To Mana*
-- *Additional Properties*:
-  - *22 #% Increased Chance of Blocking*
-  - *15 +# to Dexterity*
-  - *25 #% Better Chance of Getting Magic Items*
-
-#### **Sharkskin Belt**
-- *Ilvl*: 30.0
-- *LvlReq*: 32.0
-- *Properties*:
-  - *120 - 130 +#% Enhanced Defense*
-  - *55 - 75 +# to Mana*
-  - *2 - 4 +# to Mana after each Kill*
-  - *1 - 2 +#% to Experience Gained*
-
-## Winged Warrior
-
-#### **Sharktooth Armor**
-- *Ilvl*: 30.0
-- *LvlReq*: 48.0
-- *Properties*:
-  - *130 - 160 +#% Enhanced Defense*
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *15 Damage Reduced by #%*
-  - *35 - 50 #% Chance of Open Wounds*
-  - *50 Piercing Attack*
-
-#### **Winged Knife**
-- *Ilvl*: 60.0
-- *LvlReq*: 62.0
-- *Properties*:
-  - *200 - 300 +#% Enhanced Damage*
-  - *20 +#% Increased Attack Speed*
-  - *75 Slows Target by #%*
-  - *20 - 30 -#% Target Defense*
-  - *1 Cannot Be Frozen*
-- *Additional Properties*:
-  - *100 Increased Stack Size*
-
-#### **Basinet**
-- *Ilvl*: 30.0
-- *LvlReq*: 38.0
-- *Properties*:
-  - *170 - 200 +#% Enhanced Defense*
-  - *10 - 20 +# to all Attributes*
-  - *1 - 2 +#% to Experience Gained*
-  - *25 - 35 Fire Resist +#%*
-- *Additional Properties*:
-  - *30 Lightning Resist +#%*
-
-#### **Battle Boots**
-- *Ilvl*: 30.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *100 - 120 +#% Enhanced Defense*
-  - *15 +# to Dexterity*
-  - *300 #% Extra Gold from Monsters*
-- *Additional Properties*:
-  - *20 +#% Faster Run/Walk*
-  - *100 +# to Attack Rating*
-
-## Inferno's Reach
-
-#### **Embossed Armor**
-- *Ilvl*: 30.0
-- *LvlReq*: 50.0
-- *Properties*:
-  - *180 - 220 +#% Enhanced Defense*
-  - *20 +#% Increased Attack Speed*
-  - *2 Socketed (#)*
-  - *55 +# to Life*
-- *Additional Properties*:
-  - *8 Replenish Life +#*
-
-#### **Balrog Spear**
-- *Ilvl*: 60.0
-- *LvlReq*: 64.0
-- *Properties*:
-  - *25 - 100 Adds #-# Damage*
-  - *200 Increased Stack Size*
-  - *150 - 180 +#% Enhanced Damage*
-- *Additional Properties*:
-  - *25 #% Chance of Crushing Blow*
-
-#### **Scarabshell Boots**
-- *Ilvl*: 60.0
-- *LvlReq*: 67.0
-- *Properties*:
-  - *130 - 150 +#% Enhanced Defense*
-  - *25 +#% Faster Run/Walk*
-  - *15 - 25 #% Better Chance of Getting Magic Items*
-  - *15 - 25 +# Life after each Kill*
-
-#### **Vambraces**
-- *Ilvl*: 60.0
-- *LvlReq*: 71.0
-- *Properties*:
-  - *20 +#% Faster Cast Rate*
-  - *nan - nan +# to Mana (Based on Character Level)*
-  - *25 Regenerate Mana #%*
-- *Additional Properties*:
-  - *35 #% Chance of Crushing Blow*
-
-#### **Battle Belt**
-- *Ilvl*: 30.0
-- *LvlReq*: 39.0
-- *Properties*:
-  - *15 +#% to Cold Skill Damage*
-  - *15 - 20 Cold Absorb #%*
-  - *75 - 120 +#% Enhanced Defense*
-  - *6 - 8 #% Mana stolen per hit*
-- *Additional Properties*:
-  - *1 +# to All Skills*
-
-## Chaos of the Stygian
-
-#### **Chaos Armor**
-- *Ilvl*: 30.0
-- *LvlReq*: 51.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *300 - 400 +# Defense*
-  - *3 Hit Blinds Target +#*
-  - *15 - 20 Magic Damage Reduced by #*
-  - *20 All Resistances +#*
-
-#### **Stygian Pike**
-- *Ilvl*: 60.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *240 - 270 +#% Enhanced Damage*
-  - *50 - 200 Adds #-# Damage*
-  - *30 +#% Increased Attack Speed*
-  - *8 #% Life stolen per hit*
-
-#### **Mesh Belt**
-- *Ilvl*: 30.0
-- *LvlReq*: 43.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *20 - 25 #% Better Chance of Getting Magic Items*
-  - *15 - 20 +# to Vitality*
-  - *15 - 20 +# to Energy*
-- *Additional Properties*:
-  - *3 - 5 Replenish Life +#*
-
-## Ogre's Might
-
-#### **Ornate Plate**
-- *Ilvl*: 30.0
-- *LvlReq*: 63.0
-- *Properties*:
-  - *150 - 180 +#% Enhanced Defense*
-  - *75 - 100 All Resistances +#*
-
-#### **Ogre Axe**
-- *Ilvl*: 60.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *220 - 270 +#% Enhanced Damage*
-  - *200 - 300 +# to Maximum Damage*
-  - *20 +#% Increased Attack Speed*
-  - *1 - 3 Socketed (#)*
-
-#### **Spired Helm**
-- *Ilvl*: 60.0
-- *LvlReq*: 74.0
-- *Properties*:
-  - *35 - 50 Damage Reduced by #%*
-  - *155 - 185 +#% Enhanced Defense*
-
-#### **War Gauntlets**
-- *Ilvl*: 30.0
-- *LvlReq*: 55.0
-- *Properties*:
-  - *40 +#% Increased Attack Speed*
-  - *175 - 200 +#% Enhanced Defense*
-
-#### **war Belt**
-- *Ilvl*: 30.0
-- *LvlReq*: 58.0
-- *Properties*:
-  - *175 - 200 +# to Life*
-  - *75 - 100 +# to Mana*
-
-## Mage's War Gear
-
-#### **Mage Plate**
-- *Ilvl*: 30.0
-- *LvlReq*: 59.0
-- *Properties*:
-  - *3 - 4 +# to All Skills*
-  - *2 Socketed (#)*
-  - *300 - 500 +# Defense*
-
-#### **Jo Staff**
-- *Ilvl*: 30.0
-- *LvlReq*: 36.0
-- *Properties*:
-  - *2 +# to All Skills*
-  - *35 Increase Maximum Mana #%*
-- *Additional Properties*:
-  - *20 +#% Faster Cast Rate*
-  - *2 +#% to Experience Gained*
-
-#### **War Hat**
-- *Ilvl*: 30.0
-- *LvlReq*: 38.0
-- *Properties*:
-  - *2 +# to All Skills*
-  - *75 - 100 +#% Enhanced Defense*
-- *Additional Properties*:
-  - *50 #% Better Chance of Getting Magic Items*
-  - *2 +# to all Attributes*
-  - *40 Increase Maximum Life #%*
-  - *150 +# Defense*
-
-#### **Bramble Mitts**
-- *Ilvl*: 60.0
-- *LvlReq*: 71.0
-- *Properties*:
-  - *2 +# to All Skills*
-  - *150 - 200 +# Defense*
-
-#### **Spiderweb Sash**
-- *Ilvl*: 60.0
-- *LvlReq*: 66.0
-- *Properties*:
-  - *2 +# to All Skills*
-  - *125 - 175 +# Defense*
-
-## Night's Cleaver
-
-#### **Dusk Shroud**
-- *Ilvl*: 60.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *160 - 200 +#% Enhanced Defense*
-  - *25 - 30 #% Better Chance of Getting Magic Items*
-  - *1 Prevent Monster Heal*
-
-#### **Cleaver**
-- *Ilvl*: 30.0
-- *LvlReq*: 47.0
-- *Properties*:
-  - *280 - 320 +#% Enhanced Damage*
-  - *2 Knockback*
-  - *25 - 100 Adds #-# Cold Damage*
-  - *10 - 15 -#% to Enemy Cold Resistance*
-  - *40 - 50 Cold Resist +#%*
-- *Additional Properties*:
-  - *40 - 80 Adds #-# Damage*
-
-#### **Luna**
-- *Ilvl*: 60.0
-- *LvlReq*: 65.0
-- *Properties*:
-  - *120 - 160 +#% Enhanced Defense*
-  - *40 +#% Faster Block Rate*
-  - *10 - 15 Damage Reduced by #%*
-  - *15 - 20 Damage Reduced by #*
-  - *10 - 15 +# Magic Absorb*
-  - *8 - 12 +# Life after each Kill*
-
-#### **Ring**
-- *Ilvl*: 30.0
-- *LvlReq*: 33.0
-- *Properties*:
-  - *35 - 50 +# to Life*
-  - *25 - 30 +# to Dexterity*
-  - *15 - 20 +# to Strength*
-  - *125 - 200 +# to Attack Rating*
-  - *nan - nan Attacker Takes Damage of # (Based on Character Level)*
-
-#### **Greaves**
-- *Ilvl*: 15.0
-- *LvlReq*: 22.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *20 +#% Faster Run/Walk*
-- *Additional Properties*:
-  - *10 - 15 +# to Dexterity*
-  - *30 Lightning Resist +#%*
-  - *33 #% Better Chance of Getting Magic Items*
-  - *8 - 15 +#% to Lightning Skill Damage*
-  - *20 +# to Maximum Damage*
-
-#### **Demonhide Sash**
-- *Ilvl*: 30.0
-- *LvlReq*: 30.0
-- *Properties*:
-  - *190 - 230 +#% Enhanced Defense*
-  - *15 - 20 +# to Vitality*
-  - *10 - 15 Magic Damage Reduced by #*
-- *Additional Properties*:
-  - *33 #% Better Chance of Getting Magic Items*
-  - *33 Regenerate Mana #%*
-
-## Wyrm's Fury
-
-#### **Wyrmhide**
-- *Ilvl*: 60.0
-- *LvlReq*: 60.0
-- *Properties*:
-  - *30 +#% Faster Cast Rate*
-  - *20 +#% Faster Hit Recovery*
-  - *25 +#% Increased Attack Speed*
-  - *40 - 60 +# to Life*
-  - *nan - nan +# to Dexterity (Based on Character Level)*
-
-#### **Silver-Edged Axe**
-- *Ilvl*: 60.0
-- *LvlReq*: 72.0
-- *Properties*:
-  - *290 - 350 +#% Enhanced Damage*
-  - *30 +#% Increased Attack Speed*
-  - *12 - 15 #% Life stolen per hit*
-  - *3 - 7 +# to Mana after each Kill*
-  - *2 Socketed (#)*
-- *Additional Properties*:
-  - *nan - nan +# to Maximum Damage (Based on Character Level)*
-
-#### **Casque**
-- *Ilvl*: 30.0
-- *LvlReq*: 40.0
-- *Properties*:
-  - *120 - 150 +#% Enhanced Defense*
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *5 #% Mana stolen per hit*
-  - *1 - 2 +#% to Experience Gained*
-  - *1 +# to All Skills*
-- *Additional Properties*:
-  - *25 #% Better Chance of Getting Magic Items*
-
-#### **Colossus Girdle**
-- *Ilvl*: 60.0
-- *LvlReq*: 75.0
-- *Properties*:
-  - *25 - 35 +#% Enhanced Damage*
-  - *10 - 20 Damage Reduced by #%*
-  - *35 +# to Strength*
-  - *-20 Requirements -#%*
-
-#### **Battle Gauntlets**
-- *Ilvl*: 30.0
-- *LvlReq*: 48.0
-- *Properties*:
-  - *250 +#% Enhanced Defense*
-  - *12 - 3 #% Chance to cast level # [Skill] on striking*
-  - *15 +#% Increased Attack Speed*
-  - *10 - 15 +# to Dexterity*
-- *Additional Properties*:
-  - *45 +# to Life*
-
-## Crystal Vanguard
-
-#### **Diamond Mail**
-- *Ilvl*: 60.0
-- *LvlReq*: 73.0
-- *Properties*:
-  - *230 - 300 +#% Enhanced Defense*
-  - *75 - 100 +#% Enhanced Damage*
-  - *25 - 50 Adds #-# Damage*
-  - *5 - 20 +# to Strength*
-
-#### **Demon Crossbow**
-- *Ilvl*: 60.0
-- *LvlReq*: 79.0
-- *Properties*:
-  - *200 - 240 +#% Enhanced Damage*
-  - *30 - 60 Adds #-# Damage*
-  - *60 +#% Increased Attack Speed*
-  - *40 Piercing Attack*
-  - *1 Knockback*
-- *Additional Properties*:
-  - *10 +# to [Skill]*
-  - *6 +# to [Skill]*
-  - *20 - 100 Adds #-# Damage*
-
-#### **Bone Visage**
-- *Ilvl*: 60.0
-- *LvlReq*: 81.0
-- *Properties*:
-  - *200 - 300 +# Defense*
-  - *50 - 75 +#% Enhanced Damage*
-  - *15 - 30 Adds #-# Damage*
-  - *5 - 20 +# to Dexterity*
-
-#### **Heavy Bracers**
-- *Ilvl*: 30.0
-- *LvlReq*: 44.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *35 - 50 +#% Enhanced Damage*
-  - *15 - 20 +# to Minimum Damage*
-  - *30 - 40 +# to Maximum Damage*
-- *Additional Properties*:
-  - *20 +#% Increased Attack Speed*
-
-#### **Mesh Boots**
-- *Ilvl*: 30.0
-- *LvlReq*: 56.0
-- *Properties*:
-  - *nan - nan +# Defense (Based on Character Level)*
-  - *40 - 60 +#% Enhanced Damage*
-  - *20 - 30 +# to Maximum Damage*
-  - *10 +#% Increased Attack Speed*
-- *Additional Properties*:
-  - *30 +#% Faster Run/Walk*
-
-## Spineguard Bastion
-
-#### **Boneweave**
-- *Ilvl*: 60.0
-- *LvlReq*: 77.0
-- *Properties*:
-  - *150 - 190 +#% Enhanced Defense*
-  - *20 +#% Faster Hit Recovery*
-  - *3 - 5 Replenish Life +#*
-  - *35 - 45 Fire Resist +#%*
-
-#### **Truncheon**
-- *Ilvl*: 60.0
-- *LvlReq*: 68.0
-- *Properties*:
-  - *230 - 280 +#% Enhanced Damage*
-  - *20 +#% Increased Attack Speed*
-  - *2 Knockback*
-  - *35 - 45 Cold Resist +#%*
-
-#### **Pavice**
-- *Ilvl*: 30.0
-- *LvlReq*: 51.0
-- *Properties*:
-  - *100 - 130 +#% Enhanced Defense*
-  - *20 - 30 #% Increased Chance of Blocking*
-  - *100 - 13 Level # [Skill] (#/# Charges)*
-  - *25 +#% Faster Block Rate*
-  - *25 - 35 All Resistances +#*
-
-#### **Hydraskull**
-- *Ilvl*: 60.0
-- *LvlReq*: 60.0
-- *Properties*:
-  - *120 - 140 +#% Enhanced Defense*
-  - *10 - 15 +# to Dexterity*
-  - *10 - 15 +# to Strength*
-  - *100 - 4 #% Chance to cast level # [Skill] when you Kill an Enemy*
-  - *35 - 45 Lightning Resist +#%*
-
-#### **Plated Belt**
-- *Ilvl*: 20.0
-- *LvlReq*: 30.0
-- *Properties*:
-  - *100 - 120 +#% Enhanced Defense*
-  - *35 - 45 Poison Resist +#%*
-- *Additional Properties*:
-  - *30 +# to Life*
-  - *30 +# to Mana*
-  - *1 - 100 Adds #-# Lightning Damage*
-
-## Ancient's Guard
-
-#### **Great Haberk**
-- *Ilvl*: 60.0
-- *LvlReq*: 76.0
-- *Properties*:
-  - *600 - 800 +# Defense*
-  - *-35 Requirements -#%*
-  - *1 - 3 +# to [Class Skill Tab] Skills*
-  - *30 +#% Faster Hit Recovery*
-  - *12 - 30 Level # [Skill] (#/# Charges)*
-
-#### **Ancient Shield**
-- *Ilvl*: 30.0
-- *LvlReq*: 49.0
-- *Properties*:
-  - *120 - 140 +#% Enhanced Defense*
-  - *15 Damage Reduced by #%*
-  - *-50 Requirements -#%*
-  - *4 - 6 #% Life stolen per hit*
-  - *4 Freezes Target +#*
-  - *1 Half Freeze Duration*
-
-#### **Corona**
-- *Ilvl*: 60.0
-- *LvlReq*: 80.0
-- *Properties*:
-  - *135 - 175 +#% Enhanced Defense*
-  - *-60 Requirements -#%*
-  - *35 +# to Mana*
-  - *1 +# to All Skills*
-
-#### **Tomb Wand**
-- *Ilvl*: 30.0
-- *LvlReq*: 40.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *20 +#% Faster Cast Rate*
-  - *nan - nan +# to Mana (Based on Character Level)*
-  - *45 Regenerate Mana #%*
-  - *1 +#% to Experience Gained*
-- *Additional Properties*:
-  - *80 - 180 Adds #-# Damage*
-
-## Infernal Might
-
-#### **Balrog Skin**
-- *Ilvl*: 60.0
-- *LvlReq*: 74.0
-- *Properties*:
-  - *160 - 200 +#% Enhanced Defense*
-  - *200 - 12 Level # [Skill] (#/# Charges)*
-  - *nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)*
-  - *25 Increase Maximum Life #%*
-  - *20 - 25 Magic Damage Reduced by #*
-
-#### **Phase Blade**
-- *Ilvl*: 60.0
-- *LvlReq*: 83.0
-- *Properties*:
-  - *50 - 150 Adds #-# Damage*
-  - *12 - 15 #% Mana stolen per hit*
-  - *15 - 18 #% Life stolen per hit*
-  - *350 +#% Damage to Undead*
-  - *175 +#% Damage to Demons*
-- *Additional Properties*:
-  - *300 - 500 Adds #-# Magic Damage*
-
-#### **Troll Belt**
-- *Ilvl*: 60.0
-- *LvlReq*: 77.0
-- *Properties*:
-  - *110 - 130 +#% Enhanced Defense*
-  - *10 - 15 Damage Reduced by #%*
-  - *10 - 15 All Resistances +#*
-  - *1 +# to All Skills*
-  - *20 +#% Increased Attack Speed*
-
-#### **Battle Boots**
-- *Ilvl*: 30.0
-- *LvlReq*: 58.0
-- *Properties*:
-  - *125 - 150 +#% Enhanced Defense*
-  - *25 - 35 +# to Minimum Damage*
-  - *75 #% Extra Gold from Monsters*
-  - *30 +#% Faster Hit Recovery*
-  - *1 +# to Paladin Skill Levels*
-- *Additional Properties*:
-  - *30 +#% Faster Run/Walk*
-
-#### **Pavice**
-- *Ilvl*: 30.0
-- *LvlReq*: 63.0
-- *Properties*:
-  - *175 - 200 +#% Enhanced Defense*
-  - *100 #% Increased Chance of Blocking*
-  - *15 +#% Faster Block Rate*
-- *Additional Properties*:
-  - *65 #% Better Chance of Getting Magic Items*
-
-## Netherbane Ward
-
-#### **Hellforge Plate**
-- *Ilvl*: 60.0
-- *LvlReq*: 73.0
-- *Properties*:
-  - *200 +#% Damage to Demons*
-  - *100 - 125 +#% Enhanced Defense*
-  - *75 - 100 -#% to Enemy Fire Resistance*
-  - *-75 Fire Resist +#%*
-
-#### **Sallet**
-- *Ilvl*: 30.0
-- *LvlReq*: 40.0
-- *Properties*:
-  - *125 - 150 +#% Enhanced Defense*
-  - *15 Damage Reduced by #%*
-  - *75 - 100 -#% to Enemy Cold Resistance*
-  - *-75 Cold Resist +#%*
-
-#### **Colossus Girdle**
-- *Ilvl*: 60.0
-- *LvlReq*: 75.0
-- *Properties*:
-  - *125 - 150 +#% Enhanced Defense*
-  - *35 - 40 All Resistances +#*
-  - *75 - 100 -#% to Enemy Lightning Resistance*
-  - *-75 Lightning Resist +#%*
-
-#### **Myrmidon Greaves**
-- *Ilvl*: 60.0
-- *LvlReq*: 77.0
-- *Properties*:
-  - *120 - 140 +#% Enhanced Defense*
-  - *20 Magic Resist +#%*
-  - *75 - 100 -#% to Enemy Poison Resistance*
-  - *-75 Poison Resist +#%*
-
-#### **Ogre Gauntlets**
-- *Ilvl*: 60.0
-- *LvlReq*: 76.0
-- *Properties*:
-  - *120 - 150 +#% Enhanced Defense*
-  - *30 +#% Faster Cast Rate*
-  - *-50 Requirements -#%*
-  - *60 Regenerate Mana #%*
-- *Additional Properties*:
-  - *20 +#% Increased Attack Speed*
-
-#### **Devine Scepter**
-- *Ilvl*: 30.0
-- *LvlReq*: 50.0
-- *Properties*:
-  - *200 - 220 +#% Enhanced Damage*
-  - *20 +#% Increased Attack Speed*
-  - *2 - 3 Socketed (#)*
-  - *6 - 8 #% Life stolen per hit*
-  - *5 +# to Light Radius*
-- *Additional Properties*:
-  - *50 - 100 Adds #-# Damage*
-
-## Leviathan's Clasp
-
-#### **Kraken Shell**
-- *Ilvl*: 60.0
-- *LvlReq*: 74.0
-- *Properties*:
-  - *25 Damage Reduced by #%*
-  - *35 - 50 Damage Reduced by #*
-  - *-50 Lightning Resist +#%*
-  - *75 Fire Resist +#%*
-  - *20 +#% Faster Run/Walk*
-
-#### **Great Thresher**
-- *Ilvl*: 60.0
-- *LvlReq*: 77.0
-- *Properties*:
-  - *220 - 290 +#% Enhanced Damage*
-  - *-25 Requirements -#%*
-  - *6 #% Life stolen per hit*
-  - *6 #% Mana stolen per hit*
-  - *3 +#  to Barbarian Skill Levels*
-- *Additional Properties*:
-  - *50 - 250 Adds #-# Damage*
-  - *45 +#% Increased Attack Speed*
-
-#### **Sharkskin Belt**
-- *Ilvl*: 30.0
-- *LvlReq*: 39.0
-- *Properties*:
-  - *130 - 160 +#% Enhanced Defense*
-  - *15 +#% Faster Run/Walk*
-  - *15 +#% Faster Hit Recovery*
-  - *25 +# to Dexterity*
-
-#### **Sharkskin Boots**
-- *Ilvl*: 30.0
-- *LvlReq*: 44.0
-- *Properties*:
-  - *100 +#% Enhanced Defense*
-  - *10 Damage Reduced by #%*
-  - *15 - 25 #% Chance of Crushing Blow*
-  - *60 - 90 +# to Life*
-
-## Lacquered Legacy
-
-#### **Lacquered Plate**
-- *Ilvl*: 60.0
-- *LvlReq*: 81.0
-- *Properties*:
-  - *20 +#% Faster Cast Rate*
-  - *20 - 25 +#% Faster Block Rate*
-  - *20 +#% Faster Hit Recovery*
-  - *nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)*
-  - *1 - 2 Socketed (#)*
-  - *20 +#% Increased Attack Speed*
-
-#### **Gothic Sword**
-- *Ilvl*: 30.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *260 - 300 +#% Enhanced Damage*
-  - *15 #% Deadly Strike*
-  - *15 #% Chance of Crushing Blow*
-  - *-1 - -5 Replenish Life +#*
-  - *20 +#% Increased Attack Speed*
-- *Additional Properties*:
-  - *100 - 200 Adds #-# Magic Damage*
-  - *100 - 200 Adds #-# Cold Damage*
-  - *100 - 200 Adds #-# Fire Damage*
-  - *100 - 200 Adds #-# Lightning Damage*
-  - *250 +# to Maximum Damage*
-
-#### **Demonhide Sash**
-- *Ilvl*: 30.0
-- *LvlReq*: 36.0
-- *Properties*:
-  - *80 - 110 +#% Enhanced Defense*
-  - *35 - 50 +# to Life*
-  - *7 +# to Mana after each Kill*
-  - *6 Replenish Life +#*
-- *Additional Properties*:
-  - *50 Regenerate Mana #%*
-  - *10 All Resistances +#*
-  - *35 #% Better Chance of Getting Magic Items*
-
-#### **Mirrored Boots**
-- *Ilvl*: 60.0
-- *LvlReq*: 70.0
-- *Properties*:
-  - *180 - 210 +#% Enhanced Defense*
-  - *-20 Requirements -#%*
-  - *50 +#% Faster Run/Walk*
-  - *-20 +# to Dexterity*
-  - *-20 +#% Faster Hit Recovery*
-- *Additional Properties*:
-  - *35 +# to Strength*
-
-#### **Armet**
-- *Ilvl*: 60.0
-- *LvlReq*: 61.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *150 - 200 +# Defense*
-  - *30 +# to Mana*
-  - *25 Poison Resist +#%*
-  - *nan - nan +# to Energy (Based on Character Level)*
-
-#### **Ring**
-- *Ilvl*: 49.0
-- *LvlReq*: 49.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *25 +#% Enhanced Damage*
-  - *10 +# Life after each Kill*
-  - *1 - 2 +#% to Experience Gained*
-  - *5 - 10 Reduces all Vendor Prices #%*
-
-## Shadow's Enigma
-
-#### **Shadow Plate**
-- *Ilvl*: 60.0
-- *LvlReq*: 80.0
-- *Properties*:
-  - *-5 +# to Light Radius*
-  - *140 - 160 +#% Enhanced Defense*
-
-#### **Ring**
-- *Ilvl*: 77.0
-- *LvlReq*: 77.0
-- *Properties*:
-  - *1 +# to All Skills*
-  - *50 +# to Life*
-  - *50 +# to Mana*
-  - *10 Damage Reduced by #%*
-  - *20 - 25 Magic Damage Reduced by #*
-- *Additional Properties*:
-  - *50 #% Better Chance of Getting Magic Items*
-
-#### **Amulet**
-- *Ilvl*: 74.0
-- *LvlReq*: 74.0
-- *Properties*:
-  - *2 +# to All Skills*
-  - *35 - 50 #% Better Chance of Getting Magic Items*
-  - *25 Replenish Life +#*
-  - *50 - 75 Regenerate Mana #%*
-
-#### **Harpoon**
-- *Ilvl*: 30.0
-- *LvlReq*: 51.0
-- *Properties*:
-  - *190 - 240 +#% Enhanced Damage*
-  - *75 Increased Stack Size*
-  - *nan - nan Replenishes quantity*
-  - *2 Knockback*
-- *Additional Properties*:
-  - *25 +#% Increased Attack Speed*
-  - *1 +#  to Barbarian Skill Levels*
-
-## Elemental Circle
-
-#### **Ring**
-- *Ilvl*: 45.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *35 - 50 +# to Life*
-  - *25 +# to Mana*
-- *Additional Properties*:
-  - *200 #% Better Chance of Getting Magic Items*
-  - *-20 Replenish Life +#*
-  - *-15 Replenish Life +#*
-  - *100 +#% to Fire Skill Damage*
-
-#### **Ring**
-- *Ilvl*: 45.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *35 - 50 +# to Life*
-  - *25 +# to Mana*
-- *Additional Properties*:
-  - *200 #% Better Chance of Getting Magic Items*
-  - *-20 Replenish Life +#*
-  - *-15 Replenish Life +#*
-  - *100 +#% to Lightning Skill Damage*
-
-#### **Amulet**
-- *Ilvl*: 45.0
-- *LvlReq*: 45.0
-- *Properties*:
-  - *50 - 75 +# to Life*
-  - *40 +# to Mana*
-- *Additional Properties*:
-  - *200 #% Better Chance of Getting Magic Items*
-  - *-20 Replenish Life +#*
-  - *-15 Replenish Life +#*
-  - *100 +#% to Cold Skill Damage*
+<h1>Set Items</h1>
+
+<details><summary><b>Civerb's Vestments Set Bonuses</b></summary>
+### Civerb's Vestments Set Bonuses
+
+**Full Set Bonus**
+- 15 +# to Strength
+- 200 +#% Damage to Undead
+- 25 Lightning Resist +#%
+- 25 #% Bonus to Attack Rating
+- 50 +# Defense
+
+</details>
+
+<details><summary><b>Large Shield</b></summary>
+<p><b>Ilvl:</b> 13.0</p>
+<p><b>LvlReq:</b> 9.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>15 +# Defense</li>
+<li>15 #% Increased Chance of Blocking</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>21 - 22 +# to Mana</li>
+<li>25 - 26 Poison Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 13.0</p>
+<p><b>LvlReq:</b> 9.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 Regenerate Mana #%</li>
+<li>4 Replenish Life +#</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 Cold Resist +#%</li>
+<li>25 +# Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Grand Scepter</b></summary>
+<p><b>Ilvl:</b> 13.0</p>
+<p><b>LvlReq:</b> 9.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 +# to Attack Rating</li>
+<li>17 - 23 +# to Maximum Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Hsarus' Defense Set Bonuses</b></summary>
+### Hsarus' Defense Set Bonuses
+
+**2 Partial Set Bonus**
+- 5 Attacker Takes Damage of #
+
+**Full Set Bonus**
+- 5 +# to Maximum Damage
+- 1 Cannot Be Frozen
+- 25 Lightning Resist +#%
+
+</details>
+
+<details><summary><b>Chain Boots</b></summary>
+<p><b>Ilvl:</b> 4.0</p>
+<p><b>LvlReq:</b> 3.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 Fire Resist +#%</li>
+<li>20 +#% Faster Run/Walk</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Buckler</b></summary>
+<p><b>Ilvl:</b> 4.0</p>
+<p><b>LvlReq:</b> 3.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 Damage Reduced by #</li>
+<li>10 +# to Strength</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Belt</b></summary>
+<p><b>Ilvl:</b> 4.0</p>
+<p><b>LvlReq:</b> 3.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 Cold Resist +#%</li>
+<li>20 +# to Life</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Cleglaw's Brace Set Bonuses</b></summary>
+### Cleglaw's Brace Set Bonuses
+
+**2 Partial Set Bonus**
+- 50 +# Defense
+
+**Full Set Bonus**
+- 50 +# Defense
+- 6 #% Mana stolen per hit
+- 35 #% Chance of Crushing Blow
+- 20 +#% Increased Attack Speed
+
+</details>
+
+<details><summary><b>Long Sword</b></summary>
+<p><b>Ilvl:</b> 6.0</p>
+<p><b>LvlReq:</b> 4.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 #% Bonus to Attack Rating</li>
+<li>50 #% Deadly Strike</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Small Shield</b></summary>
+<p><b>Ilvl:</b> 6.0</p>
+<p><b>LvlReq:</b> 4.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>17 +# Defense</li>
+<li>75 Poison Length Reduced by #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Chain Gloves</b></summary>
+<p><b>Ilvl:</b> 6.0</p>
+<p><b>LvlReq:</b> 4.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 Knockback</li>
+<li>25 Slows Target by #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Iratha's Finery Set Bonuses</b></summary>
+### Iratha's Finery Set Bonuses
+
+**2 Partial Set Bonus**
+- 50 +# Defense
+
+**3 Partial Set Bonus**
+- 20 +#% Faster Run/Walk
+- 24 Piercing Attack
+
+**Full Set Bonus**
+- 20 All Resistances +#
+- 10 +#% to Maximum Fire Resist
+- 10 +#% to Maximum Cold Resist
+- 10 +#% to Maximum Lightning Resist
+- 10 +#% to Maximum Poison Resist
+- 15 +# to Dexterity
+
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 Poison Resist +#%</li>
+<li>75 Poison Length Reduced by #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Light Gauntlets</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 Cold Resist +#%</li>
+<li>1 Half Freeze Duration</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Crown</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 Fire Resist +#%</li>
+<li>30 Lightning Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Belt</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 +# Defense</li>
+<li>5 +# to Minimum Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +# to Dexterity</li>
+</ul>
+</details>
+
+<details><summary><b>Isenhart's Armory Set Bonuses</b></summary>
+### Isenhart's Armory Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 +# to Strength
+
+**3 Partial Set Bonus**
+- 10 +# to Dexterity
+
+**Full Set Bonus**
+- 5 #% Life stolen per hit
+- 10 All Resistances +#
+- 35 #% Bonus to Attack Rating
+- 30 #% Increased Chance of Blocking
+- 20 +#% Faster Run/Walk
+
+</details>
+
+<details><summary><b>Broad Sword</b></summary>
+<p><b>Ilvl:</b> 11.0</p>
+<p><b>LvlReq:</b> 8.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 +# to Minimum Damage</li>
+<li>20 +#% Increased Attack Speed</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Gothic Shield</b></summary>
+<p><b>Ilvl:</b> 11.0</p>
+<p><b>LvlReq:</b> 8.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 +# Defense</li>
+<li>4 Attacker Takes Lightning Damage of #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>8 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Breast Plate</b></summary>
+<p><b>Ilvl:</b> 11.0</p>
+<p><b>LvlReq:</b> 8.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 +# Defense</li>
+<li>2 Magic Damage Reduced by #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Full Helm</b></summary>
+<p><b>Ilvl:</b> 11.0</p>
+<p><b>LvlReq:</b> 8.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>6 +# to Dexterity</li>
+<li>2 Damage Reduced by #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>8 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Vidala's Rig Set Bonuses</b></summary>
+### Vidala's Rig Set Bonuses
+
+**2 Partial Set Bonus**
+- 75 +# to Attack Rating
+- 7 #% Mana stolen per hit
+
+**3 Partial Set Bonus**
+- 15 +# to Dexterity
+
+**Full Set Bonus**
+- nan - nan +# to Maximum Cold Damage (Based on Character Level)
+- 1 Freezes Target +#
+- 50 Piercing Attack
+- 10 +# to Strength
+
+</details>
+
+<details><summary><b>Long Battle Bow</b></summary>
+<p><b>Ilvl:</b> 19.0</p>
+<p><b>LvlReq:</b> 14.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to Minimum Lightning Damage</li>
+<li>20 +# to Maximum Lightning Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Light Plated Boots</b></summary>
+<p><b>Ilvl:</b> 19.0</p>
+<p><b>LvlReq:</b> 14.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>150 +# Maximum Stamina</li>
+<li>30 +#% Faster Run/Walk</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>8 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Leather Armor</b></summary>
+<p><b>Ilvl:</b> 19.0</p>
+<p><b>LvlReq:</b> 14.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 +# Defense</li>
+<li>11 +# to Dexterity</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>24 Fire Resist +#%</li>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 19.0</p>
+<p><b>LvlReq:</b> 14.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>15 +# to Life</li>
+<li>20 Cold Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Milabrega's Regalia Set Bonuses</b></summary>
+### Milabrega's Regalia Set Bonuses
+
+**2 Partial Set Bonus**
+- 75 +# to Attack Rating
+- nan - nan +# to Maximum Lightning Damage (Based on Character Level)
+
+**3 Partial Set Bonus**
+- 125 +# to Attack Rating
+- 1 Cannot Be Frozen
+
+**Full Set Bonus**
+- 8 #% Life stolen per hit
+- 2 +# to Paladin Skill Levels
+- 10 #% Mana stolen per hit
+- 15 Poison Resist +#%
+
+</details>
+
+<details><summary><b>Kite Shield</b></summary>
+<p><b>Ilvl:</b> 23.0</p>
+<p><b>LvlReq:</b> 17.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 #% Better Chance of Getting Magic Items</li>
+<li>25 +# Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Life</li>
+<li>50 +#% Enhanced Defense</li>
+</ul>
+</details>
+
+<details><summary><b>War Scepter</b></summary>
+<p><b>Ilvl:</b> 23.0</p>
+<p><b>LvlReq:</b> 17.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to Paladin Skill Levels</li>
+<li>50 +#% Enhanced Damage</li>
+<li>2 +# to Light Radius</li>
+</ul>
+</details>
+
+<details><summary><b>Crown</b></summary>
+<p><b>Ilvl:</b> 23.0</p>
+<p><b>LvlReq:</b> 17.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>15 +# to Life</li>
+<li>15 +# to Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>40 Cold Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Ancient Armor</b></summary>
+<p><b>Ilvl:</b> 23.0</p>
+<p><b>LvlReq:</b> 17.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>3 Attacker Takes Damage of #</li>
+<li>2 Damage Reduced by #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>100 +#% Enhanced Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Cathan's Traps Set Bonuses</b></summary>
+### Cathan's Traps Set Bonuses
+
+**2 Partial Set Bonus**
+- 15 - 20 Adds #-# Fire Damage
+- 16 Regenerate Mana #%
+
+**3 Partial Set Bonus**
+- 25 Lightning Resist +#%
+
+**Full Set Bonus**
+- 60 +# to Attack Rating
+- 3 Magic Damage Reduced by #
+- 25 All Resistances +#
+- 10 +#% Faster Cast Rate
+- 20 +# to Mana
+
+</details>
+
+<details><summary><b>Battle Staff</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 11.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to Fire Skills</li>
+<li>10 +# to Maximum Fire Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Mana</li>
+<li>10 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Chain Mail</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 11.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>15 +# Defense</li>
+<li>-50 Requirements -#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>5 Attacker Takes Damage of #</li>
+<li>30 Fire Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Mask</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 11.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +# to Mana</li>
+<li>25 Cold Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 11.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 +#% Faster Hit Recovery</li>
+<li>5 Attacker Takes Lightning Damage of #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Attack Rating</li>
+<li>25 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 11.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>6 #% Life stolen per hit</li>
+<li>2 Damage Reduced by #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Tancred's Battlegear Set Bonuses</b></summary>
+### Tancred's Battlegear Set Bonuses
+
+**2 Partial Set Bonus**
+- 15 Adds #-# Lightning Damage
+
+**3 Partial Set Bonus**
+- 5 #% Life stolen per hit
+
+**Full Set Bonus**
+- 75 #% Extra Gold from Monsters
+- 10 All Resistances +#
+- 35 Slows Target by #%
+- 5 #% Mana stolen per hit
+
+</details>
+
+<details><summary><b>Military Pick</b></summary>
+<p><b>Ilvl:</b> 27.0</p>
+<p><b>LvlReq:</b> 20.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 +# to Attack Rating</li>
+<li>80 +#% Enhanced Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +# to Mana</li>
+<li>20 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Full Plate Mail</b></summary>
+<p><b>Ilvl:</b> 27.0</p>
+<p><b>LvlReq:</b> 20.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 +# to Life</li>
+<li>15 +# to Strength</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Boots</b></summary>
+<p><b>Ilvl:</b> 27.0</p>
+<p><b>LvlReq:</b> 20.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 Heal Stamina Plus #%</li>
+<li>10 +# to Dexterity</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +#% Faster Run/Walk</li>
+<li>10 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 27.0</p>
+<p><b>LvlReq:</b> 20.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 Damage Reduced by #</li>
+<li>1 Magic Damage Reduced by #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>78 #% Better Chance of Getting Magic Items</li>
+<li>60 +# to Attack Rating</li>
+</ul>
+</details>
+
+<details><summary><b>Bone Helm</b></summary>
+<p><b>Ilvl:</b> 27.0</p>
+<p><b>LvlReq:</b> 20.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 +#% Enhanced Damage</li>
+<li>40 +# to Attack Rating</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Sigon's Complete Steel Set Bonuses</b></summary>
+### Sigon's Complete Steel Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 #% Life stolen per hit
+
+**3 Partial Set Bonus**
+- 100 +# Defense
+
+**Full Set Bonus**
+- 12 Fire Resist +#%
+- 12 Attacker Takes Damage of #
+- 7 Damage Reduced by #
+- 24 +# to Maximum Fire Damage
+- 20 +# to Mana
+
+</details>
+
+<details><summary><b>Gauntlets</b></summary>
+<p><b>Ilvl:</b> 9.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 +# to Strength</li>
+<li>20 +# to Attack Rating</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Great Helm</b></summary>
+<p><b>Ilvl:</b> 9.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 +# to Mana</li>
+<li>25 +# Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Gothic Plate</b></summary>
+<p><b>Ilvl:</b> 9.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 +#% Enhanced Defense</li>
+<li>30 Lightning Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 Attacker Takes Damage of #</li>
+</ul>
+</details>
+
+<details><summary><b>Greaves</b></summary>
+<p><b>Ilvl:</b> 9.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +#% Faster Run/Walk</li>
+<li>40 Cold Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Attack Rating</li>
+<li>50 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Plated Belt</b></summary>
+<p><b>Ilvl:</b> 9.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 Fire Resist +#%</li>
+<li>20 +# to Life</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Tower Shield</b></summary>
+<p><b>Ilvl:</b> 9.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>20 #% Increased Chance of Blocking</li>
+</ul>
+</details>
+
+<details><summary><b>Infernal Tools Set Bonuses</b></summary>
+### Infernal Tools Set Bonuses
+
+**2 Partial Set Bonus**
+- 25 Adds #-# Poison Damage Over # Seconds
+
+**3 Partial Set Bonus**
+- 10 +# to Mana
+
+**Full Set Bonus**
+- 20 #% Bonus to Attack Rating
+- 1 +# to Necromancer Skill Levels
+- 20 #% Chance of Open Wounds
+- 6 #% Mana stolen per hit
+- 20 Increase Maximum Mana #%
+- 1 Cannot Be Frozen
+
+</details>
+
+<details><summary><b>Cap</b></summary>
+<p><b>Ilvl:</b> 7.0</p>
+<p><b>LvlReq:</b> 5.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 All Resistances +#</li>
+<li>20 #% Damage Taken Goes To Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Grim Wand</b></summary>
+<p><b>Ilvl:</b> 7.0</p>
+<p><b>LvlReq:</b> 5.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>8 +# to Minimum Damage</li>
+<li>1 +# to Necromancer Skill Levels</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Belt</b></summary>
+<p><b>Ilvl:</b> 7.0</p>
+<p><b>LvlReq:</b> 5.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 +# Defense</li>
+<li>20 +# to Life</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 Poison Resist +#%</li>
+<li>1 Half Freeze Duration</li>
+</ul>
+</details>
+
+<details><summary><b>Berserker's Garb Set Bonuses</b></summary>
+### Berserker's Garb Set Bonuses
+
+**2 Partial Set Bonus**
+- 50 +# to Life
+
+**Full Set Bonus**
+- 75 Poison Length Reduced by #%
+- 16 +# to Minimum Poison Damage
+- 32 +# to Maximum Poison Damage
+- 75 +# Defense
+
+</details>
+
+<details><summary><b>Helm</b></summary>
+<p><b>Ilvl:</b> 5.0</p>
+<p><b>LvlReq:</b> 3.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>15 +# Defense</li>
+<li>25 Fire Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Splint Mail</b></summary>
+<p><b>Ilvl:</b> 5.0</p>
+<p><b>LvlReq:</b> 3.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 Magic Damage Reduced by #</li>
+<li>1 +#  to Barbarian Skill Levels</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Double Axe</b></summary>
+<p><b>Ilvl:</b> 5.0</p>
+<p><b>LvlReq:</b> 3.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 #% Bonus to Attack Rating</li>
+<li>5 #% Mana stolen per hit</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +#% Enhanced Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Death's Disguise Set Bonuses</b></summary>
+### Death's Disguise Set Bonuses
+
+**2 Partial Set Bonus**
+- 8 #% Life stolen per hit
+
+**Full Set Bonus**
+- 40 #% Bonus to Attack Rating
+- 10 +# to Minimum Damage
+- 25 All Resistances +#
+
+</details>
+
+<details><summary><b>Leather Gloves</b></summary>
+<p><b>Ilvl:</b> 8.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 Poison Resist +#%</li>
+<li>75 Poison Length Reduced by #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Sash</b></summary>
+<p><b>Ilvl:</b> 8.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +# Defense</li>
+<li>1 Cannot Be Frozen</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>War Sword</b></summary>
+<p><b>Ilvl:</b> 8.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 +#% Enhanced Damage</li>
+<li>4 #% Life stolen per hit</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 - 75 Adds #-# Cold Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Angelical Raiment Set Bonuses</b></summary>
+### Angelical Raiment Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 +# to Dexterity
+
+**3 Partial Set Bonus**
+- 50 +# to Mana
+
+**Full Set Bonus**
+- 25 All Resistances +#
+- 1 Half Freeze Duration
+- 40 #% Better Chance of Getting Magic Items
+- 8 Regenerate Mana #%
+
+</details>
+
+<details><summary><b>Sabre</b></summary>
+<p><b>Ilvl:</b> 17.0</p>
+<p><b>LvlReq:</b> 12.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 +# to Attack Rating</li>
+<li>250 +#% Damage to Undead</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>75 +#% Enhanced Damage</li>
+<li>30 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Ring Mail</b></summary>
+<p><b>Ilvl:</b> 17.0</p>
+<p><b>LvlReq:</b> 12.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>3 Damage Reduced by #</li>
+<li>40 +#% Enhanced Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>150 +# Defense</li>
+<li>50 Fire Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 17.0</p>
+<p><b>LvlReq:</b> 12.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>6 Replenish Life +#</li>
+<li>20 +# to Life</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>50 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 17.0</p>
+<p><b>LvlReq:</b> 12.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>3 +# to Light Radius</li>
+<li>20 #% Damage Taken Goes To Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>75 +# to Life</li>
+<li>1 +# to All Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Arctic Gear Set Bonuses</b></summary>
+### Arctic Gear Set Bonuses
+
+**2 Partial Set Bonus**
+- 5 +# to Strength
+
+**3 Partial Set Bonus**
+- 50 +# to Life
+
+**Full Set Bonus**
+- nan - nan +# to Maximum Cold Damage (Based on Character Level)
+- 1 Cannot Be Frozen
+
+</details>
+
+<details><summary><b>Short War Bow</b></summary>
+<p><b>Ilvl:</b> 3.0</p>
+<p><b>LvlReq:</b> 2.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 #% Bonus to Attack Rating</li>
+<li>50 +#% Enhanced Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>20 - 30 Adds #-# Cold Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Quilted Armor</b></summary>
+<p><b>Ilvl:</b> 3.0</p>
+<p><b>LvlReq:</b> 2.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>275 - 325 +#% Enhanced Defense</li>
+<li>10 All Resistances +#</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>15 Cold Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Light Belt</b></summary>
+<p><b>Ilvl:</b> 3.0</p>
+<p><b>LvlReq:</b> 2.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 Cold Resist +#%</li>
+<li>30 +# Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>40 #% Better Chance of Getting Magic Items</li>
+<li>10 Cold Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Light Gauntlets</b></summary>
+<p><b>Ilvl:</b> 3.0</p>
+<p><b>LvlReq:</b> 2.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +# to Life</li>
+<li>10 +#% Increased Attack Speed</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Attack Rating</li>
+<li>10 +# to Dexterity</li>
+</ul>
+</details>
+
+<details><summary><b>Arcanna's Tricks Set Bonuses</b></summary>
+### Arcanna's Tricks Set Bonuses
+
+**2 Partial Set Bonus**
+- 50 +# to Mana
+
+**3 Partial Set Bonus**
+- 50 +# to Life
+- 12 Regenerate Mana #%
+
+**Full Set Bonus**
+- 20 +#% Faster Cast Rate
+- 5 #% Mana stolen per hit
+- 25 +# to Mana
+- 1 +# to All Skills
+
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>15 +# to Mana</li>
+<li>20 Regenerate Mana #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 #% Better Chance of Getting Magic Items</li>
+<li>20 Fire Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>War Staff</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to Sorceress Skill Levels</li>
+<li>25 #% Deadly Strike</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Mana</li>
+<li>5 Regenerate Mana #%</li>
+</ul>
+</details>
+
+<details><summary><b>Skull Cap</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>4 Replenish Life +#</li>
+<li>2 Attacker Takes Damage of #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>15 Lightning Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Light Plate</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +# to Light Radius</li>
+<li>3 Damage Reduced by #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>100 +# Defense</li>
+<li>10 +# to Energy</li>
+</ul>
+</details>
+
+<details><summary><b>nan Set Bonuses</b></summary>
+### nan Set Bonuses
+
+</details>
+
+<details><summary><b>nan</b></summary>
+<p><b>Ilvl:</b> nan</p>
+<p><b>LvlReq:</b> nan</p>
+</details>
+
+<details><summary><b>Natalya's Odium Set Bonuses</b></summary>
+### Natalya's Odium Set Bonuses
+
+**2 Partial Set Bonus**
+- 15 Magic Damage Reduced by #
+
+**3 Partial Set Bonus**
+- 200 +# Defense
+
+**4 Partial Set Bonus**
+- 20 Poison Resist +#%
+
+**Full Set Bonus**
+- 50 All Resistances +#
+- 3 +# to Assassin Skill Levels
+- 150 +# Defense
+- 14 #% Life stolen per hit
+- 14 #% Mana stolen per hit
+- 30 Damage Reduced by #%
+
+</details>
+
+<details><summary><b>Grim Helm</b></summary>
+<p><b>Ilvl:</b> 22.0</p>
+<p><b>LvlReq:</b> 59.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>135 - 175 +# Defense</li>
+<li>20 - 30 +# to Dexterity</li>
+<li>10 - 20 +# to Strength</li>
+<li>10 - 20 All Resistances +#</li>
+<li>3 Magic Damage Reduced by #</li>
+</ul>
+</details>
+
+<details><summary><b>Scissors Suwayyah</b></summary>
+<p><b>Ilvl:</b> 22.0</p>
+<p><b>LvlReq:</b> 79.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 +#% Increased Attack Speed</li>
+<li>200 +#% Enhanced Damage</li>
+<li>1 Ignore Target's Defense</li>
+<li>50 Adds #-# Cold Damage</li>
+<li>12 - 17 Adds #-# Fire Damage</li>
+<li>200 +#% Damage to Undead</li>
+<li>200 +#% Damage to Demons</li>
+</ul>
+</details>
+
+<details><summary><b>Loricated Mail</b></summary>
+<p><b>Ilvl:</b> 22.0</p>
+<p><b>LvlReq:</b> 73.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>150 - 225 +# Defense</li>
+<li>nan - nan +# to Life (Based on Character Level)</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+<li>75 Poison Length Reduced by #%</li>
+<li>25 Poison Resist +#%</li>
+<li>1 - 3 Socketed (#)</li>
+</ul>
+</details>
+
+<details><summary><b>Mesh Boots</b></summary>
+<p><b>Ilvl:</b> 22.0</p>
+<p><b>LvlReq:</b> 25.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 - 125 +# Defense</li>
+<li>40 +#% Faster Run/Walk</li>
+<li>nan - nan Heal Stamina Plus #% (Based on Character Level)</li>
+<li>50 Durability: # of #</li>
+<li>15 - 25 Cold Resist +#%</li>
+<li>15 - 25 Lightning Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Aldur's Watchtower Set Bonuses</b></summary>
+### Aldur's Watchtower Set Bonuses
+
+**2 Partial Set Bonus**
+- 150 #% Bonus to Attack Rating
+
+**3 Partial Set Bonus**
+- 50 #% Better Chance of Getting Magic Items
+
+**4 Partial Set Bonus**
+- 10 #% Life stolen per hit
+
+**Full Set Bonus**
+- 50 All Resistances +#
+- 3 +# to Druid Skill Levels
+- 150 +# Defense
+- 10 #% Mana stolen per hit
+- 150 +# to Mana
+- 350 +#% Enhanced Damage
+
+</details>
+
+<details><summary><b>Hunter's Guise</b></summary>
+<p><b>Ilvl:</b> 29.0</p>
+<p><b>LvlReq:</b> 36.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>90 +# Defense</li>
+<li>17 Regenerate Mana #%</li>
+<li>5 +# to Light Radius</li>
+<li>25 +#% Faster Hit Recovery</li>
+<li>40 - 50 Cold Resist +#%</li>
+<li>2 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 +# to Energy</li>
+<li>15 +# to Energy</li>
+<li>15 +# to Energy</li>
+</ul>
+</details>
+
+<details><summary><b>Shadow Plate</b></summary>
+<p><b>Ilvl:</b> 29.0</p>
+<p><b>LvlReq:</b> 76.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>300 +# Defense</li>
+<li>1 +# to [Class Skill Tab] Skills</li>
+<li>20 +# to Strength</li>
+<li>15 +# to Dexterity</li>
+<li>40 - 50 Lightning Resist +#%</li>
+<li>-50 Requirements -#%</li>
+<li>1 +# to [Class Skill Tab] Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 +# to Vitality</li>
+<li>15 +# to Vitality</li>
+<li>15 +# to Vitality</li>
+</ul>
+</details>
+
+<details><summary><b>Jagged Star</b></summary>
+<p><b>Ilvl:</b> 29.0</p>
+<p><b>LvlReq:</b> 42.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 - 62 Adds #-# Damage</li>
+<li>50 - 75 Adds #-# Lightning Damage</li>
+<li>10 #% Life stolen per hit</li>
+<li>30 +#% Increased Attack Speed</li>
+<li>200 +#% Damage to Demons</li>
+<li>5 #% Mana stolen per hit</li>
+<li>2 - 5 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 +# to Strength</li>
+<li>15 +# to Strength</li>
+<li>15 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Battle Boots</b></summary>
+<p><b>Ilvl:</b> 29.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 Indestructible</li>
+<li>32 Heal Stamina Plus #%</li>
+<li>50 +# to Life</li>
+<li>10 #% Damage Taken Goes To Mana</li>
+<li>40 +#% Faster Run/Walk</li>
+<li>180 +# Maximum Stamina</li>
+<li>40 - 50 Fire Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 +# to Dexterity</li>
+<li>15 +# to Dexterity</li>
+<li>15 +# to Dexterity</li>
+</ul>
+</details>
+
+<details><summary><b>Immortal King Set Bonuses</b></summary>
+### Immortal King Set Bonuses
+
+**2 Partial Set Bonus**
+- 50 +# to Attack Rating
+- 50 #% Chance of Crushing Blow
+
+**3 Partial Set Bonus**
+- 75 +# to Attack Rating
+
+**4 Partial Set Bonus**
+- 125 +# to Attack Rating
+- 1 Cannot Be Frozen
+
+**5 Partial Set Bonus**
+- 200 +# to Attack Rating
+- 3 +# to Vitality (Based on Character Level)
+
+**Full Set Bonus**
+- 50 All Resistances +#
+- 3 +#  to Barbarian Skill Levels
+- 150 +# to Life
+- 10 Magic Damage Reduced by #
+- 350 +#% Enhanced Damage
+- 50 #% Chance of Crushing Blow
+
+</details>
+
+<details><summary><b>Avenger Guard</b></summary>
+<p><b>Ilvl:</b> 37.0</p>
+<p><b>LvlReq:</b> 47.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>125 +# Defense</li>
+<li>37 #% Extra Gold from Monsters</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+<li>4 +# to Light Radius</li>
+<li>25 - 40 #% Better Chance of Getting Magic Items</li>
+<li>2 Socketed (#)</li>
+</ul>
+</details>
+
+<details><summary><b>Sacred Armor</b></summary>
+<p><b>Ilvl:</b> 37.0</p>
+<p><b>LvlReq:</b> 76.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>400 +# Defense</li>
+<li>5 #% Chance to cast level # [Skill] when struck</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+<li>50 Poison Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 +#% Faster Hit Recovery</li>
+<li>40 Cold Resist +#%</li>
+<li>40 Fire Resist +#%</li>
+<li>40 Lightning Resist +#%</li>
+<li>50 +#% Enhanced Defense</li>
+</ul>
+</details>
+
+<details><summary><b>War Belt</b></summary>
+<p><b>Ilvl:</b> 37.0</p>
+<p><b>LvlReq:</b> 29.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>36 +# Defense</li>
+<li>28 Fire Resist +#%</li>
+<li>25 +# to Strength</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>105 +# Defense</li>
+<li>25 +#% Faster Hit Recovery</li>
+<li>100 +#% Enhanced Defense</li>
+<li>20 Damage Reduced by #%</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+</ul>
+</details>
+
+<details><summary><b>War Gauntlets</b></summary>
+<p><b>Ilvl:</b> 37.0</p>
+<p><b>LvlReq:</b> 30.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>65 +# Defense</li>
+<li>20 +# to Strength</li>
+<li>20 +# to Dexterity</li>
+<li>3 #% Chance to cast level # [Skill] on striking</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 +#% Increased Attack Speed</li>
+<li>120 +# Defense</li>
+<li>10 #% Life stolen per hit</li>
+<li>10 #% Mana stolen per hit</li>
+<li>2 Freezes Target +#</li>
+</ul>
+</details>
+
+<details><summary><b>War Boots</b></summary>
+<p><b>Ilvl:</b> 37.0</p>
+<p><b>LvlReq:</b> 31.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 +# Defense</li>
+<li>40 +#% Faster Run/Walk</li>
+<li>110 +# to Attack Rating</li>
+<li>44 +# to Life</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 #% Better Chance of Getting Magic Items</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+<li>160 +# Defense</li>
+<li>1 Half Freeze Duration</li>
+</ul>
+</details>
+
+<details><summary><b>Ogre Maul</b></summary>
+<p><b>Ilvl:</b> 37.0</p>
+<p><b>LvlReq:</b> 76.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 Indestructible</li>
+<li>40 +#% Increased Attack Speed</li>
+<li>200 +#% Damage to Demons</li>
+<li>200 +#% Damage to Undead</li>
+<li>35 - 40 #% Chance of Crushing Blow</li>
+<li>200 +#% Enhanced Damage</li>
+<li>2 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>211 - 397 Adds #-# Fire Damage</li>
+<li>7 - 477 Adds #-# Lightning Damage</li>
+<li>127 - 364 Adds #-# Cold Damage</li>
+<li>349 Adds #-# Poison Damage Over # Seconds</li>
+<li>250 - 361 Adds #-# Magic Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Tal Rasha's Wrappings Set Bonuses</b></summary>
+### Tal Rasha's Wrappings Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 Replenish Life +#
+
+**3 Partial Set Bonus**
+- 65 #% Better Chance of Getting Magic Items
+
+**4 Partial Set Bonus**
+- 25 +#% Faster Hit Recovery
+
+**Full Set Bonus**
+- 50 All Resistances +#
+- 3 +# to Sorceress Skill Levels
+- 150 +# Defense
+- 150 +# to Life
+- 50 +# Defense vs. Missile
+
+</details>
+
+<details><summary><b>Mesh Belt</b></summary>
+<p><b>Ilvl:</b> 26.0</p>
+<p><b>LvlReq:</b> 53.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>-20 Requirements -#%</li>
+<li>30 +# to Mana</li>
+<li>20 +# to Dexterity</li>
+<li>37 #% Damage Taken Goes To Mana</li>
+<li>10 - 15 #% Better Chance of Getting Magic Items</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>60 +# Defense</li>
+<li>10 +#% Faster Cast Rate</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 26.0</p>
+<p><b>LvlReq:</b> 67.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>33 Lightning Resist +#%</li>
+<li>2 +# to Sorceress Skill Levels</li>
+<li>50 +# to Life</li>
+<li>3 - 32 Adds #-# Lightning Damage</li>
+<li>42 +# to Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +#% Faster Cast Rate</li>
+</ul>
+</details>
+
+<details><summary><b>Swirling Crystal</b></summary>
+<p><b>Ilvl:</b> 26.0</p>
+<p><b>LvlReq:</b> 65.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>57 +# to Life</li>
+<li>77 +# to Mana</li>
+<li>10 +# to Energy</li>
+<li>20 +#% Faster Cast Rate</li>
+<li>1 - 2 +# to [Skill] ([Class] only)</li>
+<li>1 - 2 +# to [Skill] ([Class] only)</li>
+<li>1 - 2 +# to [Skill] ([Class] only)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 +# to Sorceress Skill Levels</li>
+<li>15 -#% to Enemy Fire Resistance</li>
+<li>15 -#% to Enemy Lightning Resistance</li>
+<li>15 +#% to Cold Skill Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Lacquered Plate</b></summary>
+<p><b>Ilvl:</b> 26.0</p>
+<p><b>LvlReq:</b> 71.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>-60 Requirements -#%</li>
+<li>15 Magic Damage Reduced by #</li>
+<li>88 #% Better Chance of Getting Magic Items</li>
+<li>40 Cold Resist +#%</li>
+<li>40 Fire Resist +#%</li>
+<li>40 Lightning Resist +#%</li>
+<li>400 +# Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +#% Faster Cast Rate</li>
+</ul>
+</details>
+
+<details><summary><b>Death Mask</b></summary>
+<p><b>Ilvl:</b> 26.0</p>
+<p><b>LvlReq:</b> 66.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 +# to Mana</li>
+<li>60 +# to Life</li>
+<li>45 +# Defense</li>
+<li>15 All Resistances +#</li>
+<li>10 #% Life stolen per hit</li>
+<li>10 #% Mana stolen per hit</li>
+</ul>
+</details>
+
+<details><summary><b>Griswold's Legacy Set Bonuses</b></summary>
+### Griswold's Legacy Set Bonuses
+
+**2 Partial Set Bonus**
+- 20 +# to Strength
+
+**3 Partial Set Bonus**
+- 30 +# to Dexterity
+
+**Full Set Bonus**
+- 50 All Resistances +#
+- 3 +# to Paladin Skill Levels
+- 200 +# to Attack Rating
+- 150 +# to Life
+- 30 +#% Faster Hit Recovery
+
+</details>
+
+<details><summary><b>Corona</b></summary>
+<p><b>Ilvl:</b> 44.0</p>
+<p><b>LvlReq:</b> 69.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 - 75 +#% Enhanced Defense</li>
+<li>2 Absorbs Cold Damage (Based on Character Level)</li>
+<li>2 Socketed (#)</li>
+<li>-40 Requirements -#%</li>
+<li>20 - 30 #% Better Chance of Getting Magic Items</li>
+<li>5 All Resistances +#</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>2 +# to [Class Skill Tab] Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Ornate Plate</b></summary>
+<p><b>Ilvl:</b> 44.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>500 +# Defense</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+<li>3 Socketed (#)</li>
+<li>20 +# to Strength</li>
+<li>-40 Requirements -#%</li>
+</ul>
+</details>
+
+<details><summary><b>Caduceus</b></summary>
+<p><b>Ilvl:</b> 44.0</p>
+<p><b>LvlReq:</b> 53.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>200 - 240 +#% Enhanced Damage</li>
+<li>40 +#% Increased Attack Speed</li>
+<li>200 +#% Damage to Undead</li>
+<li>-20 Requirements -#%</li>
+<li>3 - 4 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>2 +# to [Class Skill Tab] Skills</li>
+<li>10 - 20 Adds #-# Damage</li>
+<li>10 - 20 Adds #-# Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Vortex Shield</b></summary>
+<p><b>Ilvl:</b> 44.0</p>
+<p><b>LvlReq:</b> 68.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>108 +# Defense</li>
+<li>nan - nan Socketed (#)</li>
+<li>65 +#% Faster Block Rate</li>
+<li>20 #% Increased Chance of Blocking</li>
+<li>45 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Trang-Oul's Avatar Set Bonuses</b></summary>
+### Trang-Oul's Avatar Set Bonuses
+
+**2 Partial Set Bonus**
+- 15 Regenerate Mana #%
+- 1 +# to Necromancer Skill Levels
+
+**3 Partial Set Bonus**
+- 15 Regenerate Mana #%
+
+**Full Set Bonus**
+- 50 All Resistances +#
+- 3 +# to Necromancer Skill Levels
+- 100 +# to Mana
+- 200 +# Defense
+- 15 Regenerate Mana #%
+- 2 - mag%/lvl +# to All Skills
+
+</details>
+
+<details><summary><b>Bone Visage</b></summary>
+<p><b>Ilvl:</b> 32.0</p>
+<p><b>LvlReq:</b> 65.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>80 - 100 +# Defense</li>
+<li>25 +#% Faster Hit Recovery</li>
+<li>20 Attacker Takes Damage of #</li>
+<li>150 +# to Mana</li>
+<li>5 Replenish Life +#</li>
+</ul>
+</details>
+
+<details><summary><b>Chaos Armor</b></summary>
+<p><b>Ilvl:</b> 32.0</p>
+<p><b>LvlReq:</b> 49.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>-40 Requirements -#%</li>
+<li>100 +# Defense vs. Missile</li>
+<li>40 Poison Resist +#%</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+<li>40 +#% Faster Run/Walk</li>
+<li>150 +#% Enhanced Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 Lightning Resist +#%</li>
+<li>25 Damage Reduced by #%</li>
+</ul>
+</details>
+
+<details><summary><b>Cantor Trophy</b></summary>
+<p><b>Ilvl:</b> 32.0</p>
+<p><b>LvlReq:</b> 54.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>125 +# Defense</li>
+<li>25 +# to Strength</li>
+<li>15 +# to Dexterity</li>
+<li>38 - 45 Fire Resist +#%</li>
+<li>30 #% Increased Chance of Blocking</li>
+<li>40 Poison Resist +#%</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 -#% to Enemy Poison Resistance</li>
+<li>15 Replenish Life +#</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Bracers</b></summary>
+<p><b>Ilvl:</b> 32.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 +# Defense</li>
+<li>20 +#% Faster Cast Rate</li>
+<li>30 Cold Resist +#%</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 +#% to Poison Skill Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Troll Belt</b></summary>
+<p><b>Ilvl:</b> 32.0</p>
+<p><b>LvlReq:</b> 47.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 - 100 +# Defense</li>
+<li>30 +# Maximum Stamina</li>
+<li>5 Replenish Life +#</li>
+<li>66 +# to Life</li>
+<li>1 Cannot Be Frozen</li>
+<li>-40 Requirements -#%</li>
+<li>25 - 50 +# to Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>40 Cold Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>M'avina's Battle Hymn Set Bonuses</b></summary>
+### M'avina's Battle Hymn Set Bonuses
+
+**2 Partial Set Bonus**
+- 20 +# to Strength
+- 25 #% Chance of Crushing Blow
+
+**3 Partial Set Bonus**
+- 30 +# to Dexterity
+
+**4 Partial Set Bonus**
+- 45 -#% to Enemy Cold Resistance
+
+**Full Set Bonus**
+- 50 All Resistances +#
+- 3 +# to Amazon Skill Levels
+- 100 +# Defense
+- 100 +# to Attack Rating
+- 100 #% Better Chance of Getting Magic Items
+
+</details>
+
+<details><summary><b>Diadem</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 59.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>150 +# Defense</li>
+<li>10 Replenish Life +#</li>
+<li>30 +#% Increased Attack Speed</li>
+<li>25 +# to Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>50 #% Bonus to Attack Rating</li>
+<li>25 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Kraken Shell</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 - 3 #% Chance to cast level # [Skill] when struck</li>
+<li>-30 Requirements -#%</li>
+<li>5 - 12 Magic Damage Reduced by #</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>350 +# Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +#% Faster Hit Recovery</li>
+</ul>
+</details>
+
+<details><summary><b>Battle Gauntlets</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 32.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>45 - 50 +# Defense</li>
+<li>6 - 18 Adds #-# Cold Damage</li>
+<li>1 Half Freeze Duration</li>
+<li>56 #% Extra Gold from Monsters</li>
+<li>10 +# to Strength</li>
+<li>15 +# to Dexterity</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>131 - 252 Adds #-# Cold Damage</li>
+<li>20 +#% to Cold Skill Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Sharkskin Belt</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 +# Defense</li>
+<li>20 +#% Faster Run/Walk</li>
+<li>5 #% Mana stolen per hit</li>
+<li>5 +# to Light Radius</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Grand Matron Bow</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>188 +#% Enhanced Damage</li>
+<li>40 +#% Increased Attack Speed</li>
+<li>1 Fires Magic Arrows</li>
+<li>50 +# to Attack Rating</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>114 - 377 Adds #-# Magic Damage</li>
+<li>10 - 15 #% Chance to cast level # [Skill] on striking</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+</ul>
+</details>
+
+<details><summary><b>The Disciple Set Bonuses</b></summary>
+### The Disciple Set Bonuses
+
+**2 Partial Set Bonus**
+- 150 +# Defense
+
+**3 Partial Set Bonus**
+- 75 Adds #-# Poison Damage Over # Seconds
+
+**4 Partial Set Bonus**
+- 10 +# to Strength
+
+**5 Partial Set Bonus**
+- 10 +# to Dexterity
+
+**Full Set Bonus**
+- 50 All Resistances +#
+- 3 +# to All Skills
+- 100 +# to Mana
+- 1 +# to Druid Skill Levels
+- 25 - 10 #% Chance to cast level # [Skill] on striking
+
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 39.0</p>
+<p><b>LvlReq:</b> 30.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 - 50 Poison Resist +#%</li>
+<li>1 +# to All Skills</li>
+<li>18 Cold Resist +#%</li>
+<li>8 - 10 Attacker Takes Damage of #</li>
+</ul>
+</details>
+
+<details><summary><b>Bramble Mitts</b></summary>
+<p><b>Ilvl:</b> 39.0</p>
+<p><b>LvlReq:</b> 63.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 +# Defense</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>50 Fire Resist +#%</li>
+<li>350 +#% Damage to Demons</li>
+</ul>
+</details>
+
+<details><summary><b>Demonhide Boots</b></summary>
+<p><b>Ilvl:</b> 39.0</p>
+<p><b>LvlReq:</b> 29.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 +# Defense</li>
+<li>30 +#% Faster Run/Walk</li>
+<li>1 Half Freeze Duration</li>
+<li>15 - 25 +# Maximum Stamina</li>
+</ul>
+</details>
+
+<details><summary><b>Dusk Shroud</b></summary>
+<p><b>Ilvl:</b> 39.0</p>
+<p><b>LvlReq:</b> 43.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>305 - 415 +# Defense</li>
+<li>24 Fire Resist +#%</li>
+<li>25 - 3 #% Chance to cast level # [Skill] when struck</li>
+<li>125 - 175 Adds #-# Poison Damage Over # Seconds</li>
+</ul>
+</details>
+
+<details><summary><b>Mithril Coil</b></summary>
+<p><b>Ilvl:</b> 39.0</p>
+<p><b>LvlReq:</b> 65.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 +# Defense</li>
+<li>10 +# to Strength</li>
+<li>10 +# to Dexterity</li>
+<li>15 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Flail</b></summary>
+<p><b>Ilvl:</b> 29.0</p>
+<p><b>LvlReq:</b> 19.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to Druid Skill Levels</li>
+<li>10 - 20 +#% Enhanced Damage</li>
+<li>5 - 10 +# to Minimum Fire Damage</li>
+<li>5 - 10 +# to Maximum Fire Damage</li>
+<li>50 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Heaven's Brethren Set Bonuses</b></summary>
+### Heaven's Brethren Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 #% Life stolen per hit
+
+**3 Partial Set Bonus**
+- 30 Replenish Life +#
+- nan - nan +# to Maximum Fire Damage (Based on Character Level)
+
+**Full Set Bonus**
+- 50 All Resistances +#
+- 2 +# to All Skills
+- 1 Cannot Be Frozen
+- 5 +# to Light Radius
+- 24 Damage Reduced by #%
+
+</details>
+
+<details><summary><b>Reinforced Mace</b></summary>
+<p><b>Ilvl:</b> 55.0</p>
+<p><b>LvlReq:</b> 68.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+<li>40 +#% Increased Attack Speed</li>
+<li>10 - 3 #% Chance to cast level # [Skill] on striking</li>
+<li>20 - 30 Adds #-# Fire Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Ward</b></summary>
+<p><b>Ilvl:</b> 55.0</p>
+<p><b>LvlReq:</b> 81.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 +# Defense</li>
+<li>100 +# to Mana</li>
+<li>30 Lightning Resist +#%</li>
+<li>30 Attacker Takes Damage of #</li>
+<li>1 Indestructible</li>
+<li>25 #% Increased Chance of Blocking</li>
+<li>30 +#% Faster Block Rate</li>
+</ul>
+</details>
+
+<details><summary><b>Cuirass</b></summary>
+<p><b>Ilvl:</b> 55.0</p>
+<p><b>LvlReq:</b> 44.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>500 +# Defense</li>
+<li>35 +# Defense vs. Missile</li>
+<li>75 +# to Life</li>
+<li>40 +# Defense vs. Melee</li>
+<li>-20 Requirements -#%</li>
+</ul>
+</details>
+
+<details><summary><b>Spired Helm</b></summary>
+<p><b>Ilvl:</b> 55.0</p>
+<p><b>LvlReq:</b> 69.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 +# Defense</li>
+<li>-40 Requirements -#%</li>
+<li>10 - 3 #% Chance to cast level # [Skill] on striking</li>
+<li>10 +# to Strength</li>
+<li>15 +# to Dexterity</li>
+<li>24 +#% Faster Hit Recovery</li>
+</ul>
+</details>
+
+<details><summary><b>Orphan's Call Set Bonuses</b></summary>
+### Orphan's Call Set Bonuses
+
+**2 Partial Set Bonus**
+- 35 +# to Life
+
+**3 Partial Set Bonus**
+- 5 Attacker Takes Damage of #
+
+**4 Partial Set Bonus**
+- 100 +# Defense
+
+**Full Set Bonus**
+- 50 +# to Life
+- 10 +# to Dexterity
+- 20 +# to Strength
+- 100 +# Defense
+- 15 All Resistances +#
+- 80 #% Better Chance of Getting Magic Items
+
+</details>
+
+<details><summary><b>Winged Helm</b></summary>
+<p><b>Ilvl:</b> 41.0</p>
+<p><b>LvlReq:</b> 34.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 +#% Enhanced Defense</li>
+<li>30 +#% Faster Hit Recovery</li>
+<li>35 #% Chance of Crushing Blow</li>
+<li>15 #% Deadly Strike</li>
+<li>15 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Battle Belt</b></summary>
+<p><b>Ilvl:</b> 41.0</p>
+<p><b>LvlReq:</b> 42.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 +#% Enhanced Defense</li>
+<li>5 #% Mana stolen per hit</li>
+<li>10 Cold Resist +#%</li>
+<li>5 #% Life stolen per hit</li>
+</ul>
+</details>
+
+<details><summary><b>Sharkskin Gloves</b></summary>
+<p><b>Ilvl:</b> 41.0</p>
+<p><b>LvlReq:</b> 37.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 +#% Enhanced Defense</li>
+<li>15 Fire Resist +#%</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>3 +# to Light Radius</li>
+<li>100 +# to Attack Rating</li>
+</ul>
+</details>
+
+<details><summary><b>Round Shield</b></summary>
+<p><b>Ilvl:</b> 41.0</p>
+<p><b>LvlReq:</b> 29.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>175 +#% Enhanced Defense</li>
+<li>40 +#% Faster Block Rate</li>
+<li>55 #% Increased Chance of Blocking</li>
+<li>1 Half Freeze Duration</li>
+<li>5 +# to Light Radius</li>
+</ul>
+</details>
+
+<details><summary><b>Hwanin's Majesty Set Bonuses</b></summary>
+### Hwanin's Majesty Set Bonuses
+
+**2 Partial Set Bonus**
+- 100 +# Defense
+
+**3 Partial Set Bonus**
+- 200 +# Defense
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 20 #% Life stolen per hit
+- 30 +#% Faster Run/Walk
+- 30 All Resistances +#
+
+</details>
+
+<details><summary><b>Grand Crown</b></summary>
+<p><b>Ilvl:</b> 28.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 Replenish Life +#</li>
+<li>10 Magic Damage Reduced by #</li>
+<li>37 Cold Resist +#%</li>
+<li>100 +#% Enhanced Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Tigulated Mail</b></summary>
+<p><b>Ilvl:</b> 28.0</p>
+<p><b>LvlReq:</b> 30.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>200 +# Defense</li>
+<li>27 Poison Resist +#%</li>
+<li>100 +# to Life</li>
+<li>10 - 3 #% Chance to cast level # [Skill] when struck</li>
+</ul>
+</details>
+
+<details><summary><b>Belt</b></summary>
+<p><b>Ilvl:</b> 28.0</p>
+<p><b>LvlReq:</b> 35.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>3 - 33 Adds #-# Lightning Damage</li>
+<li>1 Prevent Monster Heal</li>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>12 #% Damage Taken Goes To Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Bill</b></summary>
+<p><b>Ilvl:</b> 28.0</p>
+<p><b>LvlReq:</b> 28.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>330 +# to Attack Rating</li>
+<li>1 Indestructible</li>
+<li>10 - 3 #% Chance to cast level # [Skill] on striking</li>
+<li>40 +#% Increased Attack Speed</li>
+<li>200 +#% Enhanced Damage</li>
+<li>5 - 25 Adds #-# Lightning Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Sazabi's Grand Tribute Set Bonuses</b></summary>
+### Sazabi's Grand Tribute Set Bonuses
+
+**2 Partial Set Bonus**
+- 40 +#% Faster Run/Walk
+- 75 Poison Length Reduced by #%
+
+**Full Set Bonus**
+- 30 All Resistances +#
+- 15 #% Life stolen per hit
+- 27 Increase Maximum Life #%
+- 1 +# to All Skills
+- 16 Damage Reduced by #%
+
+</details>
+
+<details><summary><b>Cryptic Sword</b></summary>
+<p><b>Ilvl:</b> 34.0</p>
+<p><b>LvlReq:</b> 73.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>150 +#% Enhanced Damage</li>
+<li>25 - 35 Adds #-# Cold Damage</li>
+<li>40 +#% Increased Attack Speed</li>
+<li>318 +#% Damage to Demons</li>
+<li>1 Indestructible</li>
+<li>15 +# to Dexterity</li>
+<li>5 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Balrog Skin</b></summary>
+<p><b>Ilvl:</b> 34.0</p>
+<p><b>LvlReq:</b> 67.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>400 +# Defense</li>
+<li>30 +#% Faster Hit Recovery</li>
+<li>25 +# to Strength</li>
+<li>300 +# to Attack Rating against Demons</li>
+<li>50 - 75 +# to Life</li>
+</ul>
+</details>
+
+<details><summary><b>Basinet</b></summary>
+<p><b>Ilvl:</b> 34.0</p>
+<p><b>LvlReq:</b> 43.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 +# Defense</li>
+<li>1 +# to All Skills</li>
+<li>15 - 20 Fire Resist +#%</li>
+<li>15 - 20 Lightning Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Bul-Kathos' Children Set Bonuses</b></summary>
+### Bul-Kathos' Children Set Bonuses
+
+**Full Set Bonus**
+- 200 Adds #-# Fire Damage
+- 2 +# to All Skills
+- 200 +# to Attack Rating
+- 200 +# Defense
+- 200 +#% Damage to Undead
+- 200 +#% Damage to Demons
+- 10 #% Life stolen per hit
+- 20 #% Deadly Strike
+
+</details>
+
+<details><summary><b>Colossus Blade</b></summary>
+<p><b>Ilvl:</b> 50.0</p>
+<p><b>LvlReq:</b> 61.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 #% Chance of Crushing Blow</li>
+<li>20 All Resistances +#</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>200 +#% Enhanced Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Mythical Sword</b></summary>
+<p><b>Ilvl:</b> 50.0</p>
+<p><b>LvlReq:</b> 54.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 Fire Resist +#%</li>
+<li>255 Adds #-# Poison Damage Over # Seconds</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>20 +# to Strength</li>
+<li>200 +#% Enhanced Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Cow King's Leathers Set Bonuses</b></summary>
+### Cow King's Leathers Set Bonuses
+
+**2 Partial Set Bonus**
+- 25 Poison Resist +#%
+- 100 +# Defense
+
+**Full Set Bonus**
+- 100 +# Maximum Stamina
+- 20 +# to Strength
+- 100 #% Better Chance of Getting Magic Items
+- 25 - 5 #% Chance to cast level # [Skill] when struck
+- 30 +#% Increased Attack Speed
+- 100 +# to Life
+- 1 +# to All Skills
+
+</details>
+
+<details><summary><b>War Hat</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 25.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 +# Defense</li>
+<li>1 Half Freeze Duration</li>
+<li>35 #% Damage Taken Goes To Mana</li>
+<li>10 Attacker Takes Damage of #</li>
+</ul>
+</details>
+
+<details><summary><b>Studded Leather</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 18.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>18 All Resistances +#</li>
+<li>60 +#% Enhanced Defense</li>
+<li>30 +# to Life</li>
+<li>18 - 5 #% Chance to cast level # [Skill] when struck</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Boots</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 13.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 - 35 +# Defense</li>
+<li>30 +#% Faster Run/Walk</li>
+<li>25 #% Better Chance of Getting Magic Items</li>
+<li>20 +# to Dexterity</li>
+<li>25 - 35 Adds #-# Fire Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 39.0</p>
+<p><b>LvlReq:</b> 25.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 #% Bonus to Attack Rating</li>
+<li>50 +#% Enhanced Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Chain Gloves</b></summary>
+<p><b>Ilvl:</b> 43.0</p>
+<p><b>LvlReq:</b> 71.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 - 62 Adds #-# Damage</li>
+<li>50 - 75 Adds #-# Lightning Damage</li>
+<li>10 #% Life stolen per hit</li>
+</ul>
+</details>
+
+<details><summary><b>Sash</b></summary>
+<p><b>Ilvl:</b> 36.0</p>
+<p><b>LvlReq:</b> 61.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 +#% Enhanced Defense</li>
+<li>30 +#% Faster Hit Recovery</li>
+<li>35 #% Chance of Crushing Blow</li>
+<li>15 #% Deadly Strike</li>
+<li>15 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Naj's Ancient Set Set Bonuses</b></summary>
+### Naj's Ancient Set Set Bonuses
+
+**2 Partial Set Bonus**
+- 175 +# Defense
+- nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)
+
+**Full Set Bonus**
+- 1 +# to All Skills
+- 20 Replenish Life +#
+- 15 +# to Dexterity
+- 50 All Resistances +#
+- 20 +# to Strength
+- 100 +# to Mana
+- 2 +# to Fire Skills
+- 12 Increase Maximum Life #%
+
+</details>
+
+<details><summary><b>Elder Staff</b></summary>
+<p><b>Ilvl:</b> 43.0</p>
+<p><b>LvlReq:</b> 78.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 +# to Energy</li>
+<li>150 +#% Enhanced Damage</li>
+<li>69 - 11 Level # [Skill] (#/# Charges)</li>
+<li>30 +#% Faster Cast Rate</li>
+<li>6 - 45 Adds #-# Lightning Damage</li>
+<li>70 +# to Mana</li>
+<li>1 +# to All Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Hellforge Plate</b></summary>
+<p><b>Ilvl:</b> 43.0</p>
+<p><b>LvlReq:</b> 71.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>-60 Requirements -#%</li>
+<li>65 +# to Life</li>
+<li>25 All Resistances +#</li>
+<li>45 #% Damage Taken Goes To Mana</li>
+<li>1 +# to All Skills</li>
+<li>300 +# Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Circlet</b></summary>
+<p><b>Ilvl:</b> 43.0</p>
+<p><b>LvlReq:</b> 28.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 +# Defense</li>
+<li>25 - 35 Adds #-# Fire Damage</li>
+<li>5 +# to Light Radius</li>
+<li>15 +# to Strength</li>
+<li>12 - 5 #% Chance to cast level # [Skill] when struck</li>
+</ul>
+</details>
+
+<details><summary><b>McAuley's Folly Set Bonuses</b></summary>
+### McAuley's Folly Set Bonuses
+
+**2 Partial Set Bonus**
+- 50 +# Defense
+
+**3 Partial Set Bonus**
+- 75 +# to Attack Rating
+
+**Full Set Bonus**
+- 1 +# to All Skills
+- 50 #% Better Chance of Getting Magic Items
+- 50 +# to Mana
+- 4 #% Life stolen per hit
+
+</details>
+
+<details><summary><b>Cap</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 25.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 #% Better Chance of Getting Magic Items</li>
+<li>8 Attacker Takes Damage of #</li>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Boots</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 20.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 +#% Faster Run/Walk</li>
+<li>100 +# to Attack Rating</li>
+<li>5 +# to Strength</li>
+<li>10 +# to Dexterity</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Gloves</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 28.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 - 25 +# Defense</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>40 +# to Life</li>
+<li>30 - 36 Adds #-# Poison Damage Over # Seconds</li>
+</ul>
+</details>
+
+<details><summary><b>Bone Wand</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 25.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 +#% Enhanced Damage</li>
+<li>25 +# to Mana</li>
+<li>8 #% Mana stolen per hit</li>
+<li>20 +#% Faster Cast Rate</li>
+<li>25 - 75 Adds #-# Cold Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Heavens Tempest Set Bonuses</b></summary>
+### Heavens Tempest Set Bonuses
+
+**2 Partial Set Bonus**
+- 175 +# Defense
+
+**3 Partial Set Bonus**
+- nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)
+- 3 +# to Amazon Skill Levels
+
+**4 Partial Set Bonus**
+- 45 -#% to Enemy Lightning Resistance
+
+**Full Set Bonus**
+- 1 +# to All Skills
+- 20 Replenish Life +#
+- 15 +# to Dexterity
+- 50 All Resistances +#
+- 20 +# to Strength
+- 12 Increase Maximum Life #%
+
+</details>
+
+<details><summary><b>Heavy Gloves</b></summary>
+<p><b>Ilvl:</b> 9.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 +# to Dexterity</li>
+<li>20 +# to Attack Rating</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Great Helm</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 +# to Energy</li>
+<li>150 +#% Enhanced Damage</li>
+<li>69 - 11 Level # [Skill] (#/# Charges)</li>
+<li>30 +#% Faster Cast Rate</li>
+<li>6 - 45 Adds #-# Lightning Damage</li>
+<li>70 +# to Mana</li>
+<li>1 +# to All Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Archon Plate</b></summary>
+<p><b>Ilvl:</b> 63.0</p>
+<p><b>LvlReq:</b> 84.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 +#% Enhanced Defense</li>
+<li>25 All Resistances +#</li>
+<li>1 +# to All Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 Attacker Takes Damage of #</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Boots</b></summary>
+<p><b>Ilvl:</b> 0.0</p>
+<p><b>LvlReq:</b> 6.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +#% Faster Run/Walk</li>
+<li>40 Cold Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Attack Rating</li>
+<li>50 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Ceremonial Javelin</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 26.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 Fire Resist +#%</li>
+<li>20 +# to Life</li>
+<li>1 +# to Amazon Skill Levels</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Pavise</b></summary>
+<p><b>Ilvl:</b> 50.0</p>
+<p><b>LvlReq:</b> 25.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to Amazon Skill Levels</li>
+<li>20 #% Increased Chance of Blocking</li>
+<li>10 +# to all Attributes</li>
+</ul>
+</details>
+
+<details><summary><b>Atanea's Flame March Set Bonuses</b></summary>
+### Atanea's Flame March Set Bonuses
+
+**2 Partial Set Bonus**
+- 20 +# to Strength
+
+**3 Partial Set Bonus**
+- 30 +# to Dexterity
+
+**4 Partial Set Bonus**
+- 45 -#% to Enemy Fire Resistance
+
+**Full Set Bonus**
+- 50 All Resistances +#
+- 3 +# to Amazon Skill Levels
+- 2 +# to Fire Skills
+- 100 +# to Attack Rating
+- 100 #% Better Chance of Getting Magic Items
+- 15 +# to Dexterity
+- 45 +#% to Fire Skill Damage
+
+</details>
+
+<details><summary><b>Circlet</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 59.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>150 +# Defense</li>
+<li>10 Replenish Life +#</li>
+<li>30 +#% Increased Attack Speed</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>50 #% Bonus to Attack Rating</li>
+<li>25 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Hellforge Plate</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 - 3 #% Chance to cast level # [Skill] when struck</li>
+<li>-30 Requirements -#%</li>
+<li>5 - 12 Magic Damage Reduced by #</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>350 +# Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +#% Faster Hit Recovery</li>
+</ul>
+</details>
+
+<details><summary><b>Bramble Mitts</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 32.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>45 - 50 +# Defense</li>
+<li>6 - 18 Adds #-# Fire Damage</li>
+<li>1 Half Freeze Duration</li>
+<li>25 #% Better Chance of Getting Magic Items</li>
+<li>15 +# to Dexterity</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>131 - 252 Adds #-# Cold Damage</li>
+<li>20 +#% to Cold Skill Damage</li>
+</ul>
+</details>
+
+<details><summary><b>War Belt</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 +# Defense</li>
+<li>20 +#% Faster Run/Walk</li>
+<li>5 #% Mana stolen per hit</li>
+<li>5 +# to Light Radius</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Matriarchal Bow</b></summary>
+<p><b>Ilvl:</b> 21.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>205 +#% Enhanced Damage</li>
+<li>40 +#% Increased Attack Speed</li>
+<li>50 +# to Attack Rating</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>114 - 377 Adds #-# Fire Damage</li>
+<li>10 - 15 #% Chance to cast level # [Skill] on striking</li>
+<li>2 +# to [Class Skill Tab] Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Divine Judgment Set Bonuses</b></summary>
+### Divine Judgment Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 #% Better Chance of Getting Magic Items
+
+**3 Partial Set Bonus**
+- 1 +# to All Skills
+- 25 Monster Magic Immunity is Sundered
+
+**4 Partial Set Bonus**
+- 5 +#% to Maximum Lightning Resist
+
+**Full Set Bonus**
+- 15 Monster Magic Immunity is Sundered
+- 2 +# to Paladin Skill Levels
+- 50 #% Better Chance of Getting Magic Items
+- 2 +# to All Skills
+
+</details>
+
+<details><summary><b>Quilted Armor</b></summary>
+<p><b>Ilvl:</b> 1.0</p>
+<p><b>LvlReq:</b> 0.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 - 2 +# to [Class Skill Tab] Skills</li>
+<li>10 Damage Reduced by #%</li>
+</ul>
+</details>
+
+<details><summary><b>Light Gauntlets</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 0.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +#% Increased Attack Speed</li>
+<li>10 - 15 #% Chance of Crushing Blow</li>
+<li>10 +# to Dexterity</li>
+</ul>
+</details>
+
+<details><summary><b>Light Belt</b></summary>
+<p><b>Ilvl:</b> 3.0</p>
+<p><b>LvlReq:</b> 2.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>5 - 10 +# to all Attributes</li>
+<li>5 +#% to Maximum Poison Resist</li>
+<li>10 - 15 +#% Faster Hit Recovery</li>
+</ul>
+</details>
+
+<details><summary><b>Light Plated Boots</b></summary>
+<p><b>Ilvl:</b> 19.0</p>
+<p><b>LvlReq:</b> 14.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 +#% Faster Run/Walk</li>
+<li>5 +# to [Skill] ([Class] only)</li>
+</ul>
+</details>
+
+<details><summary><b>Rune Scepter</b></summary>
+<p><b>Ilvl:</b> 31.0</p>
+<p><b>LvlReq:</b> 19.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>5 - 10 +# Lightning Absorb</li>
+<li>2 +# to Paladin Skill Levels</li>
+<li>1 - 3 +# to [Skill] ([Class] only)</li>
+</ul>
+</details>
+
+<details><summary><b>Sacred Rondache</b></summary>
+<p><b>Ilvl:</b> 70.0</p>
+<p><b>LvlReq:</b> 52.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +#% Faster Cast Rate</li>
+<li>25 +#% Faster Block Rate</li>
+<li>1 - 2 +# to Paladin Skill Levels</li>
+</ul>
+</details>
+
+<details><summary><b>Dusk Whisper Set Bonuses</b></summary>
+### Dusk Whisper Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 +# to Dexterity
+
+**3 Partial Set Bonus**
+- 10 +# to Strength
+
+**Full Set Bonus**
+- 1 +# to Assassin Skill Levels
+- 50 #% Better Chance of Getting Magic Items
+- 15 +#% Increased Attack Speed
+- 20 All Resistances +#
+
+</details>
+
+<details><summary><b>Hatchet hands</b></summary>
+<p><b>Ilvl:</b> 10.0</p>
+<p><b>LvlReq:</b> 12.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 +#% Enhanced Damage</li>
+<li>5 #% Life stolen per hit</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 +# to Minimum Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Chain Gloves</b></summary>
+<p><b>Ilvl:</b> 10.0</p>
+<p><b>LvlReq:</b> 10.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 +#% Increased Attack Speed</li>
+<li>75 +#% Enhanced Defense</li>
+<li>25 - 35 +# to Life</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>2 +# to [Class Skill Tab] Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Cap</b></summary>
+<p><b>Ilvl:</b> 10.0</p>
+<p><b>LvlReq:</b> 5.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to Assassin Skill Levels</li>
+<li>15 - 25 +# Defense</li>
+<li>20 - 30 +# to Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>6 Magic Damage Reduced by #</li>
+</ul>
+</details>
+
+<details><summary><b>Studded Leather Armor</b></summary>
+<p><b>Ilvl:</b> 10.0</p>
+<p><b>LvlReq:</b> 9.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 - 50 +# Defense</li>
+<li>15 +# to Dexterity</li>
+<li>15 +# to Strength</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>8 Damage Reduced by #</li>
+</ul>
+</details>
+
+<details><summary><b>Elemental Harmony Set Bonuses</b></summary>
+### Elemental Harmony Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 +# to Vitality
+
+**3 Partial Set Bonus**
+- 10 +# to Energy
+
+**Full Set Bonus**
+- 1 +# to Druid Skill Levels
+- 50 #% Better Chance of Getting Magic Items
+- 1 +# to [Class Skill Tab] Skills
+- 30 All Resistances +#
+
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 12.0</p>
+<p><b>LvlReq:</b> 12.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 - 50 +# to Mana</li>
+<li>40 - 50 +# to Life</li>
+</ul>
+</details>
+
+<details><summary><b>Maul</b></summary>
+<p><b>Ilvl:</b> 12.0</p>
+<p><b>LvlReq:</b> 18.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>140 - 200 +#% Enhanced Damage</li>
+<li>15 +#% Increased Attack Speed</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 - 30 Adds #-# Cold Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Hard Leather Armor</b></summary>
+<p><b>Ilvl:</b> 12.0</p>
+<p><b>LvlReq:</b> 7.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>80 - 120 +#% Enhanced Defense</li>
+<li>1 - 3 +# to [Class Skill Tab] Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>3 Replenish Life +#</li>
+<li>75 Regenerate Mana #%</li>
+</ul>
+</details>
+
+<details><summary><b>Antlers</b></summary>
+<p><b>Ilvl:</b> 12.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 - 40 +# Defense</li>
+<li>1 +# to Druid Skill Levels</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>4 +# to [Skill] ([Class] only)</li>
+</ul>
+</details>
+
+<details><summary><b>Cryptwalker Set Bonuses</b></summary>
+### Cryptwalker Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 +# to Energy
+
+**3 Partial Set Bonus**
+- 10 +# to Dexterity
+
+**Full Set Bonus**
+- 1 +# to Necromancer Skill Levels
+- 50 #% Better Chance of Getting Magic Items
+- 10 -#% to Enemy Poison Resistance
+- 25 All Resistances +#
+
+</details>
+
+<details><summary><b>Zombie Head</b></summary>
+<p><b>Ilvl:</b> 11.0</p>
+<p><b>LvlReq:</b> 16.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 - 30 #% Increased Chance of Blocking</li>
+<li>20 +#% Faster Block Rate</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>100 +#% Enhanced Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Bone Wand</b></summary>
+<p><b>Ilvl:</b> 11.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to Necromancer Skill Levels</li>
+<li>33 +# to Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>8 - 20 Adds #-# Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Quilted Armor</b></summary>
+<p><b>Ilvl:</b> 11.0</p>
+<p><b>LvlReq:</b> 11.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 Damage Reduced by #%</li>
+<li>15 - 2 #% Chance to cast level # [Skill] when struck</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>77 +# Defense</li>
+<li>40 Regenerate Mana #%</li>
+</ul>
+</details>
+
+<details><summary><b>Belt</b></summary>
+<p><b>Ilvl:</b> 11.0</p>
+<p><b>LvlReq:</b> 9.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 - 25 +# to Life</li>
+<li>15 +#% Faster Hit Recovery</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +# Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Elemental Dominion Set Bonuses</b></summary>
+### Elemental Dominion Set Bonuses
+
+**2 Partial Set Bonus**
+- 60 +# to Mana
+
+**3 Partial Set Bonus**
+- 20 +#% Faster Cast Rate
+
+**Full Set Bonus**
+- 1 +# to Sorceress Skill Levels
+- 50 #% Better Chance of Getting Magic Items
+- 10 +#% to Fire Skill Damage
+- 10 +#% to Cold Skill Damage
+- 10 +#% to Lightning Skill Damage
+
+</details>
+
+<details><summary><b>Sacred Globe</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to Sorceress Skill Levels</li>
+<li>2 - 4 +# to Mana after each Kill</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 +# to [Class Skill Tab] Skills</li>
+<li>1 +# to [Class Skill Tab] Skills</li>
+<li>1 +# to [Class Skill Tab] Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Light Plate</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 21.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 - 105 +#% Enhanced Defense</li>
+<li>20 All Resistances +#</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 #% Damage Taken Goes To Mana</li>
+<li>nan - nan +# to Mana (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Large Shield</b></summary>
+<p><b>Ilvl:</b> 12.0</p>
+<p><b>LvlReq:</b> 14.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 - 30 +# Defense</li>
+<li>15 - 25 #% Increased Chance of Blocking</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 +#% Faster Block Rate</li>
+<li>20 Cold Resist +#%</li>
+<li>20 Lightning Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Boots</b></summary>
+<p><b>Ilvl:</b> 9.0</p>
+<p><b>LvlReq:</b> 9.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +#% Faster Run/Walk</li>
+<li>20 +#% Faster Hit Recovery</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 Fire Resist +#%</li>
+<li>20 Poison Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Elven Grace Set Bonuses</b></summary>
+### Elven Grace Set Bonuses
+
+**2 Partial Set Bonus**
+- 15 +#% Increased Attack Speed
+
+**3 Partial Set Bonus**
+- 30 +# to Life
+
+**Full Set Bonus**
+- 1 +# to Amazon Skill Levels
+- 50 #% Better Chance of Getting Magic Items
+- 20 +# to Maximum Damage
+- 35 All Resistances +#
+
+</details>
+
+<details><summary><b>Stag Bow</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>15 - 30 Adds #-# Damage</li>
+<li>35 - 55 #% Chance of Open Wounds</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 12.0</p>
+<p><b>LvlReq:</b> 12.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>12 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Scale Mail</b></summary>
+<p><b>Ilvl:</b> 16.0</p>
+<p><b>LvlReq:</b> 14.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 - 40 +# Defense</li>
+<li>15 +# to Dexterity</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>12 Damage Reduced by #</li>
+<li>8 Magic Damage Reduced by #</li>
+<li>5 #% Life stolen per hit</li>
+</ul>
+</details>
+
+<details><summary><b>Light Belt</b></summary>
+<p><b>Ilvl:</b> 8.0</p>
+<p><b>LvlReq:</b> 10.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>5 - 10 Increase Maximum Life #%</li>
+<li>5 - 10 +# to Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +# to Vitality</li>
+</ul>
+</details>
+
+<details><summary><b>Greyhawk's Legacy Set Bonuses</b></summary>
+### Greyhawk's Legacy Set Bonuses
+
+**2 Partial Set Bonus**
+- 8 +# Life after each Kill
+
+**3 Partial Set Bonus**
+- 4 +# to Mana after each Kill
+
+**Full Set Bonus**
+- 1 +# to Paladin Skill Levels
+- 50 #% Better Chance of Getting Magic Items
+- 60 Poison Length Reduced by #%
+- 30 All Resistances +#
+
+</details>
+
+<details><summary><b>Plate Mail</b></summary>
+<p><b>Ilvl:</b> 17.0</p>
+<p><b>LvlReq:</b> 19.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 - 100 +# Defense</li>
+<li>15 - 20 Lightning Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>3 Replenish Life +#</li>
+</ul>
+</details>
+
+<details><summary><b>Scepter</b></summary>
+<p><b>Ilvl:</b> 17.0</p>
+<p><b>LvlReq:</b> 14.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>80 - 120 +#% Enhanced Damage</li>
+<li>10 - 20 Adds #-# Cold Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 - 3 #% Chance to cast level # [Skill] when struck</li>
+</ul>
+</details>
+
+<details><summary><b>Heraldic Shield</b></summary>
+<p><b>Ilvl:</b> 17.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 - 4 Socketed (#)</li>
+<li>15 #% Increased Chance of Blocking</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 +#% Faster Block Rate</li>
+</ul>
+</details>
+
+<details><summary><b>Full Helm</b></summary>
+<p><b>Ilvl:</b> 17.0</p>
+<p><b>LvlReq:</b> 13.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 - 30 +# Defense</li>
+<li>3 - 5 #% Mana stolen per hit</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +# to Life</li>
+</ul>
+</details>
+
+<details><summary><b>Silent Predators Set Bonuses</b></summary>
+### Silent Predators Set Bonuses
+
+**4 Partial Set Bonus**
+- 20 +#% Faster Block Rate
+
+**Full Set Bonus**
+- 1 +# to All Skills
+- 30 All Resistances +#
+- 75 #% Better Chance of Getting Magic Items
+- 3 +#% to Experience Gained
+- 150 #% Extra Gold from Monsters
+
+</details>
+
+<details><summary><b>Bone Shield</b></summary>
+<p><b>Ilvl:</b> 14.0</p>
+<p><b>LvlReq:</b> 18.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>65 - 90 +#% Enhanced Defense</li>
+<li>5 - 10 Damage Reduced by #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 #% Increased Chance of Blocking</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Gloves</b></summary>
+<p><b>Ilvl:</b> 12.0</p>
+<p><b>LvlReq:</b> 14.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +#% Increased Attack Speed</li>
+<li>4 - 6 #% Life stolen per hit</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Full Plate Mail</b></summary>
+<p><b>Ilvl:</b> 22.0</p>
+<p><b>LvlReq:</b> 23.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>90 - 130 +#% Enhanced Defense</li>
+<li>20 +#% Faster Hit Recovery</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>8 Damage Reduced by #%</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Belt</b></summary>
+<p><b>Ilvl:</b> 14.0</p>
+<p><b>LvlReq:</b> 14.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 - 50 +# to Life</li>
+<li>10 - 15 All Resistances +#</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +# Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Bone Helm</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 - 30 +#% Enhanced Damage</li>
+<li>20 - 30 Adds #-# Magic Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Winter's Embrace Set Bonuses</b></summary>
+### Winter's Embrace Set Bonuses
+
+**2 Partial Set Bonus**
+- 30 #% Better Chance of Getting Magic Items
+
+**3 Partial Set Bonus**
+- 15 All Resistances +#
+
+**Full Set Bonus**
+- 1 +# to All Skills
+- 5 #% Mana stolen per hit
+- 5 #% Life stolen per hit
+- 20 +#% Faster Run/Walk
+
+</details>
+
+<details><summary><b>Circlet</b></summary>
+<p><b>Ilvl:</b> 22.0</p>
+<p><b>LvlReq:</b> 22.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>15 +# to Strength</li>
+<li>15 +# to Vitality</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +# to Life</li>
+<li>15 +#% Faster Hit Recovery</li>
+</ul>
+</details>
+
+<details><summary><b>Plated Belt</b></summary>
+<p><b>Ilvl:</b> 22.0</p>
+<p><b>LvlReq:</b> 22.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 125 +#% Enhanced Defense</li>
+<li>10 - 15 All Resistances +#</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 Damage Reduced by #%</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 22.0</p>
+<p><b>LvlReq:</b> 22.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 - 15 All Resistances +#</li>
+<li>6 - 8 Magic Damage Reduced by #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +# to Life</li>
+<li>15 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 22.0</p>
+<p><b>LvlReq:</b> 22.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>15 - 20 All Resistances +#</li>
+<li>20 - 30 #% Better Chance of Getting Magic Items</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Cycle of Seasons Set Bonuses</b></summary>
+### Cycle of Seasons Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 +# to all Attributes
+
+**3 Partial Set Bonus**
+- 25 All Resistances +#
+
+**Full Set Bonus**
+- 1 +# to All Skills
+- 30 All Resistances +#
+- 15 - 6 #% Chance to cast level # [Skill] when struck
+- 15 - 6 #% Chance to cast level # [Skill] when struck
+
+</details>
+
+<details><summary><b>Ancient Armor</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 25.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 - 15 -#% to Enemy Cold Resistance</li>
+<li>10 - 15 +#% to Cold Skill Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +# Cold Absorb</li>
+<li>10 +#% to Maximum Cold Resist</li>
+<li>1 Cannot Be Frozen</li>
+</ul>
+</details>
+
+<details><summary><b>Great Helm</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 22.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 - 15 -#% to Enemy Lightning Resistance</li>
+<li>10 - 15 +#% to Lightning Skill Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +# Lightning Absorb</li>
+<li>10 +#% to Maximum Lightning Resist</li>
+</ul>
+</details>
+
+<details><summary><b>Greaves</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 21.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 - 15 -#% to Enemy Fire Resistance</li>
+<li>10 - 15 +#% to Fire Skill Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +# Fire Absorb</li>
+<li>10 +#% to Maximum Fire Resist</li>
+</ul>
+</details>
+
+<details><summary><b>Light Gauntlets</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 19.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 - 15 -#% to Enemy Poison Resistance</li>
+<li>10 - 15 +#% to Poison Skill Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 Magic Resist +#%</li>
+<li>10 +#% to Maximum Poison Resist</li>
+<li>75 Poison Length Reduced by #%</li>
+</ul>
+</details>
+
+<details><summary><b>Relics of the Forgotten Set Bonuses</b></summary>
+### Relics of the Forgotten Set Bonuses
+
+**2 Partial Set Bonus**
+- 15 +# to Strength
+
+**3 Partial Set Bonus**
+- 15 +# to Dexterity
+
+**4 Partial Set Bonus**
+- 15 +# to Energy
+
+**5 Partial Set Bonus**
+- 15 +# to Vitality
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 40 All Resistances +#
+- 100 #% Better Chance of Getting Magic Items
+- 4 +#% to Experience Gained
+- 200 #% Extra Gold from Monsters
+- 4 Level # [Skill] Aura When Equipped
+
+</details>
+
+<details><summary><b>Breast Plate</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 - 120 +#% Enhanced Defense</li>
+<li>3 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 Magic Resist +#%</li>
+<li>15 Damage Reduced by #%</li>
+</ul>
+</details>
+
+<details><summary><b>Mask</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>60 - 100 +#% Enhanced Defense</li>
+<li>3 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +# to Mana</li>
+<li>50 Regenerate Mana #%</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Belt</b></summary>
+<p><b>Ilvl:</b> 10.0</p>
+<p><b>LvlReq:</b> 10.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 - 30 +# Defense</li>
+<li>2 - 5 Replenish Life +#</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Life</li>
+<li>5 #% Mana stolen per hit</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Gloves</b></summary>
+<p><b>Ilvl:</b> 10.0</p>
+<p><b>LvlReq:</b> 10.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 - 30 +# Defense</li>
+<li>20 +#% Increased Attack Speed</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>5 #% Life stolen per hit</li>
+<li>10 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Light Plate Greaves</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 15.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>80 - 110 +#% Enhanced Defense</li>
+<li>30 +#% Faster Run/Walk</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +#% Faster Hit Recovery</li>
+<li>10 +# to Dexterity</li>
+</ul>
+</details>
+
+<details><summary><b>Spike Shield</b></summary>
+<p><b>Ilvl:</b> 10.0</p>
+<p><b>LvlReq:</b> 10.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 135 +#% Enhanced Defense</li>
+<li>3 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 +#% Faster Block Rate</li>
+<li>20 #% Increased Chance of Blocking</li>
+</ul>
+</details>
+
+<details><summary><b>Insight of the Zealous Set Bonuses</b></summary>
+### Insight of the Zealous Set Bonuses
+
+**2 Partial Set Bonus**
+- 50 #% Better Chance of Getting Magic Items
+
+**3 Partial Set Bonus**
+- 20 +# to Strength
+
+**4 Partial Set Bonus**
+- 20 +# to Dexterity
+
+**Full Set Bonus**
+- 2 +# to Paladin Skill Levels
+- 60 All Resistances +#
+- 50 #% Better Chance of Getting Magic Items
+- 100 +# to Life
+- 50 +# to Mana
+- nan - nan Half Freeze Duration
+
+</details>
+
+<details><summary><b>Battle Gauntlets</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 33.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 +#% Increased Attack Speed</li>
+<li>4 - 6 #% Mana stolen per hit</li>
+<li>15 - 20 Fire Resist +#%</li>
+<li>80 - 100 +#% Enhanced Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Protector Shield</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 38.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 - 30 #% Increased Chance of Blocking</li>
+<li>20 +#% Faster Block Rate</li>
+<li>20 +#% Faster Hit Recovery</li>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 40.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to Paladin Skill Levels</li>
+<li>25 - 50 +# to Life</li>
+<li>25 - 50 Lightning Resist +#%</li>
+<li>60 - 80 Poison Length Reduced by #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Rune Scepter</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 29.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>160 - 190 +#% Enhanced Damage</li>
+<li>20 - 40 Adds #-# Damage</li>
+<li>1 +# to Paladin Skill Levels</li>
+<li>1 Ignore Target's Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Sharktooth Armor</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 36.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 200 +#% Enhanced Defense</li>
+<li>15 Damage Reduced by #%</li>
+<li>15 - 20 Magic Resist +#%</li>
+<li>50 Regenerate Mana #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>3 Replenish Life +#</li>
+</ul>
+</details>
+
+<details><summary><b>Hades' Dominion Set Bonuses</b></summary>
+### Hades' Dominion Set Bonuses
+
+**2 Partial Set Bonus**
+- 2 +# to [Skill] ([Class] only)
+
+**3 Partial Set Bonus**
+- 3 +# to [Skill] ([Class] only)
+
+**Full Set Bonus**
+- 2 +# to Necromancer Skill Levels
+- 20 +# Fire Absorb
+- 20 +# Cold Absorb
+- 20 +# Lightning Absorb
+- 50 #% Better Chance of Getting Magic Items
+
+</details>
+
+<details><summary><b>Demonhide Armor</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 34.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>1 - 3 +# to [Class Skill Tab] Skills</li>
+<li>25 - 40 Lightning Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Sexton Trophy</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 36.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 - 30 #% Increased Chance of Blocking</li>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>25 - 40 Fire Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 Damage Reduced by #%</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 39.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 - 75 Regenerate Mana #%</li>
+<li>10 +#% Faster Cast Rate</li>
+<li>nan - nan +# to Mana (Based on Character Level)</li>
+<li>8 - 15 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Demonhide Boots</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 32.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>30 +#% Faster Run/Walk</li>
+<li>25 - 40 Cold Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 Cannot Be Frozen</li>
+</ul>
+</details>
+
+<details><summary><b>Grand Crown</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 41.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 +#% Enhanced Defense</li>
+<li>20 +#% Faster Hit Recovery</li>
+<li>25 - 40 Poison Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>100 #% Extra Gold from Monsters</li>
+<li>35 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Darque's Mystique Set Bonuses</b></summary>
+### Darque's Mystique Set Bonuses
+
+**2 Partial Set Bonus**
+- 200 +#% Damage to Undead
+
+**3 Partial Set Bonus**
+- 200 +#% Damage to Demons
+
+**Full Set Bonus**
+- 2 +#  to Barbarian Skill Levels
+- 40 All Resistances +#
+- 25 +# to all Attributes
+- 3 +#% to Experience Gained
+- 125 #% Better Chance of Getting Magic Items
+
+</details>
+
+<details><summary><b>Savage Helmet</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 40.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +#  to Barbarian Skill Levels</li>
+<li>50 - 70 +# to Life</li>
+<li>100 +#% Enhanced Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 +# to Maximum Damage</li>
+<li>15 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Embossed Armor</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 43.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>180 - 220 +#% Enhanced Defense</li>
+<li>20 - 30 All Resistances +#</li>
+<li>1 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>100 +#% Damage to Demons</li>
+</ul>
+</details>
+
+<details><summary><b>Executionor Sword</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 42.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>220 - 300 +#% Enhanced Damage</li>
+<li>1 Indestructible</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>40 +#% Increased Attack Speed</li>
+<li>50 - 125 Adds #-# Damage</li>
+<li>1 Prevent Monster Heal</li>
+</ul>
+</details>
+
+<details><summary><b>Ancient Shield</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 41.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 - 35 #% Increased Chance of Blocking</li>
+<li>25 +#% Faster Hit Recovery</li>
+<li>35 - 50 +#% Enhanced Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +#% Faster Block Rate</li>
+</ul>
+</details>
+
+<details><summary><b>Havoc's Call Set Bonuses</b></summary>
+### Havoc's Call Set Bonuses
+
+**2 Partial Set Bonus**
+- 3 +# to [Skill] ([Class] only)
+- 3 +# to [Skill] ([Class] only)
+
+**3 Partial Set Bonus**
+- 3 +# to [Skill] ([Class] only)
+
+**Full Set Bonus**
+- 2 +# to Druid Skill Levels
+- 50 All Resistances +#
+- 30 #% Bonus to Attack Rating
+- 3 +#% to Experience Gained
+- 60 #% Better Chance of Getting Magic Items
+
+</details>
+
+<details><summary><b>Tigulated Mail</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 35.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>8 - 35 Level # [Skill] (#/# Charges)</li>
+<li>nan - nan +#% Enhanced Defense (Based on Character Level)</li>
+<li>20 +#% Faster Run/Walk</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Alpha Helm</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 33.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>180 +#% Enhanced Defense</li>
+<li>2 - 3 +# to [Class Skill Tab] Skills</li>
+<li>2 Socketed (#)</li>
+<li>10 Increase Maximum Life #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>War Club</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 39.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>160 - 200 +#% Enhanced Damage</li>
+<li>50 +#% Increased Attack Speed</li>
+<li>-40 Requirements -#%</li>
+<li>20 #% Bonus to Attack Rating</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>35 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Demonhide Sash</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 32.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>90 - 110 +#% Enhanced Defense</li>
+<li>30 - 40 +# to Life</li>
+<li>10 - 15 All Resistances +#</li>
+<li>20 +#% Faster Cast Rate</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Hadriel's Enchantment Set Bonuses</b></summary>
+### Hadriel's Enchantment Set Bonuses
+
+**2 Partial Set Bonus**
+- 150 +# to Attack Rating
+
+**3 Partial Set Bonus**
+- 40 +#% Enhanced Damage
+
+**4 Partial Set Bonus**
+- 10 +# to Dexterity
+
+**5 Partial Set Bonus**
+- 10 +# to Dexterity
+
+**Full Set Bonus**
+- 2 +# to Amazon Skill Levels
+- 50 All Resistances +#
+- 3 +#% to Experience Gained
+- 75 +# to Life
+- 50 #% Better Chance of Getting Magic Items
+
+</details>
+
+<details><summary><b>Sharkskin Boots</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 32.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 150 +#% Enhanced Defense</li>
+<li>15 +# to Dexterity</li>
+<li>20 - 30 Cold Resist +#%</li>
+<li>5 - 10 +# to Maximum Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +#% Faster Hit Recovery</li>
+</ul>
+</details>
+
+<details><summary><b>Mesh Armor</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 35.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 120 +#% Enhanced Defense</li>
+<li>2 Socketed (#)</li>
+<li>nan - nan +# to Life (Based on Character Level)</li>
+<li>80 Poison Length Reduced by #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 +#% Increased Attack Speed</li>
+<li>25 +# to Life</li>
+</ul>
+</details>
+
+<details><summary><b>Coronet</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 40.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>20 +#% Faster Cast Rate</li>
+<li>22 #% Damage Taken Goes To Mana</li>
+<li>5 #% Mana stolen per hit</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 38.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 +# to Strength</li>
+<li>6 #% Life stolen per hit</li>
+<li>40 - 50 +# to Mana</li>
+<li>2 Knockback</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Bracers</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 33.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 - 40 Fire Resist +#%</li>
+<li>30 - 40 Lightning Resist +#%</li>
+<li>30 - 40 Poison Resist +#%</li>
+<li>30 - 40 Cold Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Ceremonial Bow</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 40.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>170 - 210 +#% Enhanced Damage</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>3 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 - 100 Adds #-# Fire/Lightning/Cold Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Celestial Refuge Set Bonuses</b></summary>
+### Celestial Refuge Set Bonuses
+
+**2 Partial Set Bonus**
+- 50 +# to Mana
+
+**3 Partial Set Bonus**
+- 50 Regenerate Mana #%
+
+**Full Set Bonus**
+- 2 +# to Sorceress Skill Levels
+- 50 All Resistances +#
+- 3 +#% to Experience Gained
+- 50 #% Better Chance of Getting Magic Items
+- 7 +# to Mana after each Kill
+
+</details>
+
+<details><summary><b>Cloudy Sphere</b></summary>
+<p><b>Ilvl:</b> 32.0</p>
+<p><b>LvlReq:</b> 33.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>20 +#% Faster Cast Rate</li>
+<li>20 Increase Maximum Mana #%</li>
+</ul>
+</details>
+
+<details><summary><b>Ghost Armor</b></summary>
+<p><b>Ilvl:</b> 32.0</p>
+<p><b>LvlReq:</b> 33.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 120 +#% Enhanced Defense</li>
+<li>10 - 20 +#% to Fire Skill Damage</li>
+<li>10 - 20 -#% to Enemy Fire Resistance</li>
+<li>10 - 20 +# Fire Absorb</li>
+<li>35 - 50 Fire Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>5 Replenish Life +#</li>
+</ul>
+</details>
+
+<details><summary><b>War Hat</b></summary>
+<p><b>Ilvl:</b> 32.0</p>
+<p><b>LvlReq:</b> 33.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 120 +#% Enhanced Defense</li>
+<li>10 - 20 +#% to Cold Skill Damage</li>
+<li>10 - 20 -#% to Enemy Cold Resistance</li>
+<li>10 - 20 +# Cold Absorb</li>
+<li>35 - 50 Cold Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 Half Freeze Duration</li>
+</ul>
+</details>
+
+<details><summary><b>Defender</b></summary>
+<p><b>Ilvl:</b> 32.0</p>
+<p><b>LvlReq:</b> 33.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 120 +#% Enhanced Defense</li>
+<li>10 - 20 +#% to Lightning Skill Damage</li>
+<li>10 - 20 -#% to Enemy Lightning Resistance</li>
+<li>10 - 20 +# Lightning Absorb</li>
+<li>35 - 50 Lightning Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 #% Increased Chance of Blocking</li>
+</ul>
+</details>
+
+<details><summary><b>Celestial Descent Set Bonuses</b></summary>
+### Celestial Descent Set Bonuses
+
+**2 Partial Set Bonus**
+- -3 +#% to Experience Gained
+
+**3 Partial Set Bonus**
+- -5 +#% to Experience Gained
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 25 All Resistances +#
+- -7 +#% to Experience Gained
+- 200 +#% Enhanced Damage
+- 50 +#% Increased Attack Speed
+
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 45.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>6 - 9 #% Life stolen per hit</li>
+<li>4 - 7 #% Mana stolen per hit</li>
+<li>35 - 50 +# to Life</li>
+<li>60 - 80 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 45.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>3 - 5 Replenish Life +#</li>
+<li>45 - 70 Regenerate Mana #%</li>
+<li>20 +#% Faster Cast Rate</li>
+<li>25 - 35 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 45.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>40 - 50 #% Better Chance of Getting Magic Items</li>
+<li>10 +# to all Attributes</li>
+<li>15 - 25 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Mage Plate</b></summary>
+<p><b>Ilvl:</b> 45.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>160 - 200 +#% Enhanced Defense</li>
+<li>4 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>100 #% Extra Gold from Monsters</li>
+<li>50 #% Better Chance of Getting Magic Items</li>
+<li>1 +# to All Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Volf's Phantom Brigade Set Bonuses</b></summary>
+### Volf's Phantom Brigade Set Bonuses
+
+**2 Partial Set Bonus**
+- -1 Replenish Life +#
+
+**3 Partial Set Bonus**
+- -2 Replenish Life +#
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 35 All Resistances +#
+- -2 Replenish Life +#
+- 300 +#% Damage to Undead
+- 1 Slain Monsters Rest in Peace
+
+</details>
+
+<details><summary><b>Grim Shield</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 38.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>125 - 155 +#% Enhanced Defense</li>
+<li>15 Damage Reduced by #%</li>
+<li>20 - 30 All Resistances +#</li>
+<li>-10 +# to Life</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>35 #% Increased Chance of Blocking</li>
+</ul>
+</details>
+
+<details><summary><b>Battle Sword</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 37.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>160 - 220 +#% Enhanced Damage</li>
+<li>20 - 55 Adds #-# Damage</li>
+<li>15 #% Life stolen per hit</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +#% Increased Attack Speed</li>
+<li>100 +#% Damage to Demons</li>
+</ul>
+</details>
+
+<details><summary><b>Grim Helm</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 39.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>60 - 80 +# to Mana</li>
+<li>25 +#% Faster Cast Rate</li>
+<li>1 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 +# to Strength</li>
+<li>1 +# to Sorceress Skill Levels</li>
+</ul>
+</details>
+
+<details><summary><b>Templar Plate</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 42.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>80 - 120 +#% Enhanced Defense</li>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>25 +#% Faster Hit Recovery</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan Cannot Be Frozen</li>
+</ul>
+</details>
+
+<details><summary><b>Salander's Wrath Set Bonuses</b></summary>
+### Salander's Wrath Set Bonuses
+
+**2 Partial Set Bonus**
+- 20 +#% Increased Attack Speed
+
+**Full Set Bonus**
+- 1 +# to All Skills
+- 25 - 50 Adds #-# Damage
+- 25 All Resistances +#
+- 30 +#% Faster Hit Recovery
+- 20 +# Life after each Kill
+
+</details>
+
+<details><summary><b>Partizan</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 37.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>180 - 240 +#% Enhanced Damage</li>
+<li>30 +#% Increased Attack Speed</li>
+<li>12 Knockback</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>75 - 120 Adds #-# Fire Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Linked Mail</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 35.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 150 +#% Enhanced Defense</li>
+<li>1 Socketed (#)</li>
+<li>25 +#% Faster Hit Recovery</li>
+<li>15 All Resistances +#</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>35 +# to Life</li>
+</ul>
+</details>
+
+<details><summary><b>Casque</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 34.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 - 120 +#% Enhanced Defense</li>
+<li>10 #% Damage Taken Goes To Mana</li>
+<li>3 +# to Mana after each Kill</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>35 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Jerhyn's Dragonheart Set Bonuses</b></summary>
+### Jerhyn's Dragonheart Set Bonuses
+
+**2 Partial Set Bonus**
+- 15 All Resistances +#
+
+**Full Set Bonus**
+- 1 +# to All Skills
+- 25 All Resistances +#
+- 2 +#% to Experience Gained
+- -15 +#% Faster Run/Walk
+
+</details>
+
+<details><summary><b>Tigulated Mail</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 37.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>35 +# Fire Absorb</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>40 +#% to Fire Skill Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Dragon Shield</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 37.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>60 All Resistances +#</li>
+<li>100 +#% Enhanced Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 #% Increased Chance of Blocking</li>
+<li>30 +#% Faster Block Rate</li>
+</ul>
+</details>
+
+<details><summary><b>Winged Helm</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 40.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 Poison Resist +#%</li>
+<li>60 - 90 Poison Length Reduced by #%</li>
+<li>100 - 125 +#% Enhanced Defense</li>
+<li>20 - 25 Damage Reduced by #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 Magic Damage Reduced by #</li>
+</ul>
+</details>
+
+<details><summary><b>Onyx's Cosmic Fury Set Bonuses</b></summary>
+### Onyx's Cosmic Fury Set Bonuses
+
+**2 Partial Set Bonus**
+- 25 All Resistances +#
+
+**3 Partial Set Bonus**
+- 2 +#% to Experience Gained
+
+**4 Partial Set Bonus**
+- 1 +# to All Skills
+
+**Full Set Bonus**
+- 3 +# to All Skills
+- 50 All Resistances +#
+- 3 +#% to Experience Gained
+- 100 #% Better Chance of Getting Magic Items
+
+</details>
+
+<details><summary><b>Myrmidon Greaves</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 77.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>170 - 200 +#% Enhanced Defense</li>
+<li>25 - 35 Lightning Resist +#%</li>
+<li>25 +#% Faster Run/Walk</li>
+<li>20 +#% Faster Hit Recovery</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 Damage Reduced by #</li>
+<li>15 Magic Damage Reduced by #</li>
+<li>30 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Champion Sword</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 69.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>200 - 300 +#% Enhanced Damage</li>
+<li>75 - 200 Adds #-# Damage</li>
+<li>nan - nan Attacker Takes Damage of # (Based on Character Level)</li>
+<li>10 #% Damage Taken Goes To Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>7 #% Mana stolen per hit</li>
+<li>12 #% Life stolen per hit</li>
+<li>40 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Balrog Blade</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 75.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>200 - 300 +#% Enhanced Damage</li>
+<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+<li>30 +#% Increased Attack Speed</li>
+<li>2 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Life</li>
+</ul>
+</details>
+
+<details><summary><b>Balrog Skin</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 80.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>160 - 200 +#% Enhanced Defense</li>
+<li>40 +#% Faster Hit Recovery</li>
+<li>10 - 15 Increase Maximum Life #%</li>
+<li>10 - 15 Increase Maximum Mana #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 +#  to Barbarian Skill Levels</li>
+</ul>
+</details>
+
+<details><summary><b>Guardian Crown</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 79.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +#  to Barbarian Skill Levels</li>
+<li>15 - 20 Damage Reduced by #%</li>
+<li>15 - 25 +# to all Attributes</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>3 +#% to Experience Gained</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>The Arcane Spin Set Bonuses</b></summary>
+### The Arcane Spin Set Bonuses
+
+**2 Partial Set Bonus**
+- 25 #% Better Chance of Getting Magic Items
+
+**3 Partial Set Bonus**
+- 25 #% Better Chance of Getting Magic Items
+
+**4 Partial Set Bonus**
+- 50 #% Better Chance of Getting Magic Items
+
+**Full Set Bonus**
+- 4 +# to All Skills
+- 50 All Resistances +#
+- 5 +#% to Experience Gained
+
+</details>
+
+<details><summary><b>Tiara</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 59.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 All Resistances +#</li>
+<li>15 All Resistances +#</li>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>100 #% Extra Gold from Monsters</li>
+<li>25 #% Better Chance of Getting Magic Items</li>
+<li>nan - nan +# to Mana (Based on Character Level)</li>
+<li>nan - nan +# to Life (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Scarab Husk</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 68.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +# to All Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 Damage Reduced by #%</li>
+<li>120 +#% Enhanced Defense</li>
+<li>15 All Resistances +#</li>
+<li>15 Magic Resist +#%</li>
+<li>20 +#% Faster Hit Recovery</li>
+<li>20 +#% Faster Cast Rate</li>
+</ul>
+</details>
+
+<details><summary><b>Spiderweb Sash</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 63.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +# Cold Absorb</li>
+<li>10 +# Lightning Absorb</li>
+<li>10 +# Fire Absorb</li>
+<li>25 #% Better Chance of Getting Magic Items</li>
+<li>50 Poison Length Reduced by #%</li>
+<li>10 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Aegis</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 84.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>-80 Requirements -#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>40 #% Increased Chance of Blocking</li>
+<li>40 +#% Faster Block Rate</li>
+<li>15 Replenish Life +#</li>
+<li>75 Regenerate Mana #%</li>
+<li>15 Damage Reduced by #%</li>
+<li>110 +#% Enhanced Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Eldritch Orb</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +# to All Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +#% to Fire Skill Damage</li>
+<li>25 Fire Resist +#%</li>
+<li>10 +#% to Cold Skill Damage</li>
+<li>25 Cold Resist +#%</li>
+<li>10 +#% to Lightning Skill Damage</li>
+<li>25 Lightning Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Darkmage's Shadowform Set Bonuses</b></summary>
+### Darkmage's Shadowform Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 +# to all Attributes
+
+**3 Partial Set Bonus**
+- 20 +# to all Attributes
+
+**4 Partial Set Bonus**
+- 20 +# to all Attributes
+
+**Full Set Bonus**
+- 4 +# to All Skills
+- 50 All Resistances +#
+- 4 +#% to Experience Gained
+- 100 #% Better Chance of Getting Magic Items
+
+</details>
+
+<details><summary><b>Boneweave</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 73.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>150 - 180 +#% Enhanced Defense</li>
+<li>1 Socketed (#)</li>
+<li>1 Ethereal</li>
+<li>1 Indestructible</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 Damage Reduced by #%</li>
+<li>15 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Vambraces</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>125 - 150 +#% Enhanced Defense</li>
+<li>30 +#% Increased Attack Speed</li>
+<li>1 Ethereal</li>
+<li>1 Indestructible</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 +# to Dexterity</li>
+<li>25 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Boneweave Boots</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 74.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>140 - 170 +#% Enhanced Defense</li>
+<li>30 +#% Faster Run/Walk</li>
+<li>1 Ethereal</li>
+<li>1 Indestructible</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>6 #% Life stolen per hit</li>
+<li>6 #% Mana stolen per hit</li>
+<li>20 - 14 #% Chance to cast level # [Skill] when struck</li>
+</ul>
+</details>
+
+<details><summary><b>Devil Star</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 69.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>220 - 280 +#% Enhanced Damage</li>
+<li>25 +#% Increased Attack Speed</li>
+<li>1 Ethereal</li>
+<li>1 Indestructible</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>25 #% Chance of Crushing Blow</li>
+</ul>
+</details>
+
+<details><summary><b>Sky Spirit</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 80.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>190 - 220 +#% Enhanced Defense</li>
+<li>20 +#% Faster Hit Recovery</li>
+<li>1 Ethereal</li>
+<li>1 Indestructible</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>2 +# to Druid Skill Levels</li>
+<li>135 +# to Life</li>
+<li>75 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Chaos Infusion Set Bonuses</b></summary>
+### Chaos Infusion Set Bonuses
+
+**2 Partial Set Bonus**
+- 25 +# to Energy
+
+**3 Partial Set Bonus**
+- 25 +# to Vitality
+
+**4 Partial Set Bonus**
+- 25 +# to Dexterity
+
+**Full Set Bonus**
+- 4 +# to All Skills
+- 50 All Resistances +#
+- 5 +#% to Experience Gained
+- 100 #% Better Chance of Getting Magic Items
+- 25 +# to Strength
+
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 72.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +# to All Skills</li>
+<li>35 +#% Faster Cast Rate</li>
+<li>75 Regenerate Mana #%</li>
+<li>10 Damage Reduced by #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>23 All Resistances +#</li>
+<li>35 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Hydroskull</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 69.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 165 +#% Enhanced Defense</li>
+<li>20 +#% Faster Hit Recovery</li>
+<li>1 +# to All Skills</li>
+<li>4 - 8 +# to Mana after each Kill</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +# to Mana</li>
+<li>22 #% Damage Taken Goes To Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Bloodlord Skull</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 83.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>3 +# to Necromancer Skill Levels</li>
+<li>44 - 17 #% Chance to cast level # [Skill] when struck</li>
+<li>20 - 40 #% Increased Chance of Blocking</li>
+<li>30 +#% Faster Block Rate</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>22 All Resistances +#</li>
+<li>55 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Scarabshell Boots</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 74.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 +#% Enhanced Defense</li>
+<li>nan - nan +# to Energy (Based on Character Level)</li>
+<li>3 - 6 #% Mana stolen per hit</li>
+<li>122 Adds #-# Magic Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +#% Faster Run/Walk</li>
+<li>25 #% Better Chance of Getting Magic Items</li>
+<li>20 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Great Hauberk</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 77.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 +#% Faster Cast Rate</li>
+<li>1 +# to All Skills</li>
+<li>7 - 9 Replenish Life +#</li>
+<li>20 Increase Maximum Life #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>85 +# to Life</li>
+<li>77 +# to Mana</li>
+<li>20 Magic Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Aiel's Valor Set Bonuses</b></summary>
+### Aiel's Valor Set Bonuses
+
+**2 Partial Set Bonus**
+- 50 +#% Enhanced Damage
+
+**3 Partial Set Bonus**
+- 1 +# to All Skills
+
+**4 Partial Set Bonus**
+- 2 +#% to Experience Gained
+
+**Full Set Bonus**
+- 3 +# to All Skills
+- 50 All Resistances +#
+- 4 +#% to Experience Gained
+- 100 #% Better Chance of Getting Magic Items
+- 100 +#% Enhanced Damage
+
+</details>
+
+<details><summary><b>Matriarchal Javelins</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 80.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>220 - 250 +#% Enhanced Damage</li>
+<li>35 - 70 Adds #-# Damage</li>
+<li>1 - 3 +# to [Class Skill Tab] Skills</li>
+<li>33 Piercing Attack</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +#% Increased Attack Speed</li>
+<li>2 +# to Amazon Skill Levels</li>
+</ul>
+</details>
+
+<details><summary><b>Monarch</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 73.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>180 - 220 +#% Enhanced Defense</li>
+<li>-40 Requirements -#%</li>
+<li>33 #% Increased Chance of Blocking</li>
+<li>30 +#% Faster Block Rate</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 Damage Reduced by #%</li>
+<li>25 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Loricated Mail</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 75.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>175 - 200 +#% Enhanced Defense</li>
+<li>-35 Requirements -#%</li>
+<li>35 +# to Dexterity</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>75 +# to Life</li>
+<li>75 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 71.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +#% Increased Attack Speed</li>
+<li>8 - 12 #% Life stolen per hit</li>
+<li>6 - 8 #% Mana stolen per hit</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 #% Better Chance of Getting Magic Items</li>
+<li>35 +# to Life</li>
+</ul>
+</details>
+
+<details><summary><b>Spiderweb Sash</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 74.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>160 - 200 +#% Enhanced Defense</li>
+<li>15 +# to all Attributes</li>
+<li>15 -#% to Enemy Lightning Resistance</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 +#% to Lightning Skill Damage</li>
+<li>15 +# Life after each Kill</li>
+</ul>
+</details>
+
+<details><summary><b>Path of Nefarius Set Bonuses</b></summary>
+### Path of Nefarius Set Bonuses
+
+**2 Partial Set Bonus**
+- -3 Replenish Life +#
+
+**3 Partial Set Bonus**
+- -10 +#% to Experience Gained
+
+**Full Set Bonus**
+- 5 +# to All Skills
+- 100 All Resistances +#
+- 50 #% Deadly Strike
+- 50 #% Chance of Crushing Blow
+- 1 Slain Monsters Rest in Peace
+
+</details>
+
+<details><summary><b>Thresher</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 80.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>400 - 500 +#% Enhanced Damage</li>
+<li>20 Requirements -#%</li>
+<li>40 +#% Increased Attack Speed</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)</li>
+<li>nan - nan #% Extra Gold from Monsters (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Hellforged Plate</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 75.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>125 - 175 +#% Enhanced Defense</li>
+<li>40 +#% Faster Hit Recovery</li>
+<li>100 - 160 +#% Enhanced Damage</li>
+<li>30 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Mirrored Boots</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 76.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>200 - 250 +# Defense</li>
+<li>50 +#% Faster Run/Walk</li>
+<li>7 #% Life stolen per hit</li>
+<li>15 - 25 +# to Dexterity</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Demonhead</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>150 - 200 +# to Life</li>
+<li>75 - 100 +# to Mana</li>
+<li>1 - 2 +# to All Skills</li>
+<li>15 - 25 +# Life after each Kill</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>7 +# to Mana after each Kill</li>
+</ul>
+</details>
+
+<details><summary><b>The Dark Weave Set Bonuses</b></summary>
+### The Dark Weave Set Bonuses
+
+**2 Partial Set Bonus**
+- 20 +# to all Attributes
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 25 All Resistances +#
+- 50 +#% Faster Run/Walk
+- 75 Regenerate Mana #%
+- 300 - 500 Adds #-# Fire Damage
+
+</details>
+
+<details><summary><b>Lacquered Plate</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 76.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>170 - 200 +#% Enhanced Defense</li>
+<li>4 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +#% Faster Hit Recovery</li>
+</ul>
+</details>
+
+<details><summary><b>Phase Blade</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 77.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>220 - 300 +#% Enhanced Damage</li>
+<li>6 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Troll Nest</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 78.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>170 - 210 +#% Enhanced Defense</li>
+<li>30 - 50 #% Increased Chance of Blocking</li>
+<li>3 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 +#% Faster Block Rate</li>
+</ul>
+</details>
+
+<details><summary><b>Monarch's Dominion Set Bonuses</b></summary>
+### Monarch's Dominion Set Bonuses
+
+**2 Partial Set Bonus**
+- 50 +# to Life
+
+**3 Partial Set Bonus**
+- 50 +# to Mana
+
+**Full Set Bonus**
+- 25 All Resistances +#
+- 1 +# to All Skills
+
+</details>
+
+<details><summary><b>Battle Belt</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 25.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 #% Better Chance of Getting Magic Items</li>
+<li>2 +# to Light Radius</li>
+<li>25 - 35 +# Defense</li>
+<li>10 +#% Increased Attack Speed</li>
+<li>40 - 60 +#% Enhanced Defense</li>
+<li>50 - 80 #% Extra Gold from Monsters</li>
+</ul>
+</details>
+
+<details><summary><b>Battle Boots</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 42.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 +# to Vitality</li>
+<li>10 +# to Strength</li>
+<li>30 - 50 #% Better Chance of Getting Magic Items</li>
+<li>30 Durability: # of #</li>
+<li>25 +#% Faster Run/Walk</li>
+<li>150 - 190 +#% Enhanced Defense</li>
+<li>15 - 25 Adds #-# Damage</li>
+<li>5 - 10 Attacker Takes Damage of #</li>
+<li>40 #% Slower Stamina Drain</li>
+</ul>
+</details>
+
+<details><summary><b>Russet Armor</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 42.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)</li>
+<li>160 - 200 +#% Enhanced Defense</li>
+<li>60 Durability: # of #</li>
+<li>10 Magic Damage Reduced by #</li>
+<li>nan - nan Repairs 1 durability in # seconds</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +# to Vitality</li>
+<li>10 +# to Energy</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 7.0</p>
+<p><b>LvlReq:</b> 7.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>3 Magic Damage Reduced by #</li>
+<li>3 - 7 Attacker Takes Damage of #</li>
+<li>50 - 80 +# to Attack Rating</li>
+<li>10 - 15 #% Better Chance of Getting Magic Items</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 #% Better Chance of Getting Magic Items</li>
+<li>44 +# to Life</li>
+</ul>
+</details>
+
+<details><summary><b>Shako</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 61.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +# to all Attributes</li>
+<li>nan - nan +# to Mana (Based on Character Level)</li>
+<li>nan - nan +# to Life (Based on Character Level)</li>
+<li>2 +# to All Skills</li>
+<li>50 #% Better Chance of Getting Magic Items</li>
+<li>10 Damage Reduced by #%</li>
+</ul>
+</details>
+
+<details><summary><b>Tulwar</b></summary>
+<p><b>Ilvl:</b> 35.0</p>
+<p><b>LvlReq:</b> 35.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 Socketed (#)</li>
+<li>nan - nan #% Extra Gold from Monsters (Based on Character Level)</li>
+<li>nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)</li>
+<li>15 +# to Mana</li>
+<li>60 - 120 +#% Enhanced Damage</li>
+<li>5 - 15 +# to Dexterity</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 - 120 Adds #-# Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Char's Twilight Path Set Bonuses</b></summary>
+### Char's Twilight Path Set Bonuses
+
+**2 Partial Set Bonus**
+- 25 #% Better Chance of Getting Magic Items
+
+**3 Partial Set Bonus**
+- 25 #% Better Chance of Getting Magic Items
+
+**4 Partial Set Bonus**
+- 25 #% Better Chance of Getting Magic Items
+
+**5 Partial Set Bonus**
+- 25 #% Better Chance of Getting Magic Items
+
+**Full Set Bonus**
+- 200 #% Better Chance of Getting Magic Items
+- 1 +# to All Skills
+- 35 All Resistances +#
+
+</details>
+
+<details><summary><b>Dusk Shroud</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 65.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>65 - 110 +#% Enhanced Defense</li>
+<li>1 Socketed (#)</li>
+<li>15 - 25 All Resistances +#</li>
+<li>10 - 15 Damage Reduced by #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Zhoulomcrist's Curse Set Bonuses</b></summary>
+### Zhoulomcrist's Curse Set Bonuses
+
+**2 Partial Set Bonus**
+- 5 Replenish Life +#
+
+**3 Partial Set Bonus**
+- 50 Regenerate Mana #%
+
+**Full Set Bonus**
+- 3 +# to All Skills
+- 30 Damage Reduced by #%
+- 25 Magic Resist +#%
+- 50 All Resistances +#
+
+</details>
+
+<details><summary><b>War Hat</b></summary>
+<p><b>Ilvl:</b> 25.0</p>
+<p><b>LvlReq:</b> 31.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 - 50 +# to Mana</li>
+<li>15 +#% Faster Cast Rate</li>
+<li>12 - 15 #% Damage Taken Goes To Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 - 35 Adds #-# Cold Damage</li>
+<li>25 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Ettin Axe</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>220 - 260 +#% Enhanced Damage</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>1 Knockback</li>
+<li>65 - 15 Level # [Skill] (#/# Charges)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 - 15 #% Chance to cast level # [Skill] when you Kill an Enemy</li>
+</ul>
+</details>
+
+<details><summary><b>Archon Plate</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 74.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 +#% Faster Hit Recovery</li>
+<li>1 - 5 +#% to Experience Gained</li>
+<li>1 +# to All Skills</li>
+<li>175 - 195 +#% Enhanced Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 Damage Reduced by #</li>
+<li>25 Magic Damage Reduced by #</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 40.0</p>
+<p><b>LvlReq:</b> 50.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 - 50 +# to Life</li>
+<li>10 +#% Faster Cast Rate</li>
+<li>80 - 120 +# Defense</li>
+<li>10 - 20 #% Bonus to Attack Rating</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>2 Freezes Target +#</li>
+</ul>
+</details>
+
+<details><summary><b>Blood Warlord's Arsenal Set Bonuses</b></summary>
+### Blood Warlord's Arsenal Set Bonuses
+
+**2 Partial Set Bonus**
+- 1 +# to All Skills
+
+**3 Partial Set Bonus**
+- 2 +#% to Experience Gained
+
+**4 Partial Set Bonus**
+- 20 All Resistances +#
+
+**5 Partial Set Bonus**
+- 50 #% Better Chance of Getting Magic Items
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 50 #% Better Chance of Getting Magic Items
+- 1 Slain Monsters Rest in Peace
+- 200 #% Extra Gold from Monsters
+
+</details>
+
+<details><summary><b>Gauntlets</b></summary>
+<p><b>Ilvl:</b> 28.0</p>
+<p><b>LvlReq:</b> 29.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +#% Increased Attack Speed</li>
+<li>30 - 50 +#% Enhanced Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 #% Deadly Strike</li>
+<li>15 #% Chance of Crushing Blow</li>
+<li>20 #% Bonus to Attack Rating</li>
+<li>10 Damage Reduced by #%</li>
+<li>250 +# Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Greaves</b></summary>
+<p><b>Ilvl:</b> 28.0</p>
+<p><b>LvlReq:</b> 31.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 +#% Faster Run/Walk</li>
+<li>18 - 1 #% Chance to cast level # [Skill] when struck</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 All Resistances +#</li>
+<li>10 - 20 Adds #-# Damage</li>
+<li>10 Magic Resist +#%</li>
+<li>nan - nan Attacker Takes Damage of # (Based on Character Level)</li>
+<li>313 +# Defense</li>
+</ul>
+</details>
+
+<details><summary><b>War Belt</b></summary>
+<p><b>Ilvl:</b> 45.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>70 - 100 +# to Life</li>
+<li>33 - 45 +# to Mana</li>
+<li>2 Knockback</li>
+<li>120 - 170 +#% Enhanced Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>33 Lightning Resist +#%</li>
+<li>15 -#% to Enemy Lightning Resistance</li>
+<li>25 - 200 Adds #-# Lightning Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Winged Helm</b></summary>
+<p><b>Ilvl:</b> 45.0</p>
+<p><b>LvlReq:</b> 47.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 Socketed (#)</li>
+<li>180 - 200 +#% Enhanced Defense</li>
+<li>50 - 75 +# to Life</li>
+<li>22 - 40 Damage Reduced by #</li>
+<li>20 - 40 Magic Damage Reduced by #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>33 Fire Resist +#%</li>
+<li>15 -#% to Enemy Fire Resistance</li>
+<li>100 - 150 Adds #-# Fire Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Blade Barrier</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 68.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 - 40 #% Increased Chance of Blocking</li>
+<li>40 +#% Faster Block Rate</li>
+<li>15 - 20 Damage Reduced by #%</li>
+<li>35 - 50 All Resistances +#</li>
+<li>160 - 200 +#% Enhanced Defense</li>
+<li>15 -#% to Enemy Cold Resistance</li>
+<li>100 - 150 Adds #-# Cold Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Archon Plate</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 77.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>180 - 220 +#% Enhanced Defense</li>
+<li>75 - 100 +# to Life</li>
+<li>35 - 50 +# to Mana</li>
+<li>15 - 20 +# to Dexterity</li>
+<li>15 - 25 +# to Strength</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 Prevent Monster Heal</li>
+<li>2 +# to All Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Necrotic Mastery Set Bonuses</b></summary>
+### Necrotic Mastery Set Bonuses
+
+**2 Partial Set Bonus**
+- 1 +# to Necromancer Skill Levels
+
+**3 Partial Set Bonus**
+- 1 +# to Necromancer Skill Levels
+
+**4 Partial Set Bonus**
+- 1 +# to Necromancer Skill Levels
+
+**Full Set Bonus**
+- 30 All Resistances +#
+- 5 - 10 #% Chance to cast level # [Skill] when struck
+- 50 #% Better Chance of Getting Magic Items
+- 300 +#% Damage to Undead
+- 3 +# to [Skill] ([Class] only)
+
+</details>
+
+<details><summary><b>Demonhide Sash</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 30.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 120 +#% Enhanced Defense</li>
+<li>1 +# to [Class Skill Tab] Skills</li>
+<li>100 - 40 #% Chance to cast level # [Skill] when you Level-Up</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Mana (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Heater</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 63.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>80 - 140 +#% Enhanced Defense</li>
+<li>30 +#% Faster Block Rate</li>
+<li>100 - 33 #% Chance to cast level # [Skill] when you Level-Up</li>
+<li>1 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 #% Increased Chance of Blocking</li>
+</ul>
+</details>
+
+<details><summary><b>Petrified Wand</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 29.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>25 +#% Faster Cast Rate</li>
+<li>1 - 5 Replenish Life +#</li>
+<li>1 - 7 Level # [Skill] Aura When Equipped</li>
+</ul>
+</details>
+
+<details><summary><b>Mage Plate</b></summary>
+<p><b>Ilvl:</b> 40.0</p>
+<p><b>LvlReq:</b> 50.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>300 - 400 +# Defense</li>
+<li>10 - 15 Damage Reduced by #%</li>
+<li>30 +#% Faster Hit Recovery</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>15 Fire Resist +#%</li>
+<li>20 Cold Resist +#%</li>
+<li>10 Lightning Resist +#%</li>
+<li>25 Poison Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 33.0</p>
+<p><b>LvlReq:</b> 35.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>10 +#% Increased Attack Speed</li>
+<li>50 - 75 #% Better Chance of Getting Magic Items</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>100 #% Extra Gold from Monsters</li>
+</ul>
+</details>
+
+<details><summary><b>Marhawkman's Guise Set Bonuses</b></summary>
+### Marhawkman's Guise Set Bonuses
+
+**2 Partial Set Bonus**
+- 1 +# to All Skills
+
+**3 Partial Set Bonus**
+- 1 +# to All Skills
+
+**Full Set Bonus**
+- 100 - 2 #% Chance to cast level # [Skill] when struck
+- 8 - 12 #% Chance to cast level # [Skill] on striking
+- 30 All Resistances +#
+- 8 #% Life stolen per hit
+- 8 #% Mana stolen per hit
+
+</details>
+
+<details><summary><b>Vampirebone Gloves</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 69.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>90 - 130 +#% Enhanced Defense</li>
+<li>15 +#% Increased Attack Speed</li>
+<li>15 +#% Faster Cast Rate</li>
+<li>60 - 80 Poison Resist +#%</li>
+<li>60 - 90 Poison Length Reduced by #%</li>
+<li>40 - 70 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Boneweave Boots</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 72.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>80 - 120 +#% Enhanced Defense</li>
+<li>25 +#% Faster Run/Walk</li>
+<li>20 - 30 +# to Dexterity</li>
+<li>10 - 20 All Resistances +#</li>
+<li>1222 Adds #-# Poison Damage Over # Seconds</li>
+</ul>
+</details>
+
+<details><summary><b>Death Mask</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 36.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 - 100 +# Defense</li>
+<li>15 - 20 +# Life after each Kill</li>
+<li>3 - 6 +# to Mana after each Kill</li>
+<li>20 - 30 +# to Energy</li>
+<li>20 - 30 +# to Vitality</li>
+</ul>
+</details>
+
+<details><summary><b>Scarab Husk</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 60.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 150 +#% Enhanced Defense</li>
+<li>1 Prevent Monster Heal</li>
+<li>20 - 30 Damage Reduced by #</li>
+<li>20 - 30 Magic Damage Reduced by #</li>
+<li>25 +#% to Poison Skill Damage</li>
+<li>25 -#% to Enemy Poison Resistance</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>4 +#% to Experience Gained</li>
+</ul>
+</details>
+
+<details><summary><b>Ethereal Guardians Set Bonuses</b></summary>
+### Ethereal Guardians Set Bonuses
+
+**3 Partial Set Bonus**
+- 1 +# to All Skills
+
+**Full Set Bonus**
+- 100 +#% Enhanced Damage
+- 50 #% Better Chance of Getting Magic Items
+- 25 - 2 #% Chance to cast level # [Skill] when struck
+- 1 +# to [Skill] ([Class] only)
+- 15 Slows Target by #%
+
+</details>
+
+<details><summary><b>Ghost Armor</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 33.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 120 +#% Enhanced Defense</li>
+<li>25 - 35 Fire Resist +#%</li>
+<li>15 - 25 Damage Reduced by #</li>
+<li>10 Magic Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Naga</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 40.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 200 +#% Enhanced Damage</li>
+<li>150 - 250 Adds #-# Fire Damage</li>
+<li>15 - 20 -#% to Enemy Fire Resistance</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>8 - 12 +# Life after each Kill</li>
+<li>45 - 135 Adds #-# Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Luna</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 62.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>20 - 30 #% Increased Chance of Blocking</li>
+<li>20 +#% Faster Block Rate</li>
+<li>1 Prevent Monster Heal</li>
+<li>25 - 35 Cold Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>War Boots</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 43.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 125 +#% Enhanced Defense</li>
+<li>20 +#% Faster Run/Walk</li>
+<li>8 - 15 +# Kick Damage</li>
+<li>3 - 6 #% Mana stolen per hit</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 +# to Dexterity</li>
+</ul>
+</details>
+
+<details><summary><b>Serpent's Wisdom Set Bonuses</b></summary>
+### Serpent's Wisdom Set Bonuses
+
+**2 Partial Set Bonus**
+- 20 +# to Dexterity
+
+**Full Set Bonus**
+- 200 #% Extra Gold from Monsters
+- 100 #% Better Chance of Getting Magic Items
+- 3 +#% to Experience Gained
+- 75 +# to Life
+- 350 +# Defense
+- 15 #% Increased Chance of Blocking
+
+</details>
+
+<details><summary><b>Serpentskin</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 34.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>1 Cannot Be Frozen</li>
+<li>250 - 350 +# Defense</li>
+<li>10 - 20 -#% to Enemy Cold Resistance</li>
+</ul>
+</details>
+
+<details><summary><b>Flanged Mace</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 31.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +# to All Skills</li>
+<li>20 +#% Faster Cast Rate</li>
+<li>35 - 50 +# to Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 Regenerate Mana #%</li>
+</ul>
+</details>
+
+<details><summary><b>Hyporian</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 64.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>40 - 75 #% Better Chance of Getting Magic Items</li>
+<li>35 +#% Faster Block Rate</li>
+<li>30 +#% Faster Hit Recovery</li>
+<li>15 - 25 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Mallet of Legends Set Bonuses</b></summary>
+### Mallet of Legends Set Bonuses
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 1 Slain Monsters Rest in Peace
+- 25 - 12 #% Chance to cast level # [Skill] when struck
+- 200 - 250 Adds #-# Cold Damage
+
+</details>
+
+<details><summary><b>Demonhide Armor</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 36.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 200 +#% Enhanced Defense</li>
+<li>15 - 25 Damage Reduced by #%</li>
+<li>15 - 25 All Resistances +#</li>
+<li>1 - 2 +#% to Experience Gained</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Legendary Mallet</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 75.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>175 - 225 +#% Enhanced Damage</li>
+<li>60 +#% Increased Attack Speed</li>
+<li>2 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>6 #% Mana stolen per hit</li>
+<li>6 #% Life stolen per hit</li>
+</ul>
+</details>
+
+<details><summary><b>Scutum</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 43.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>10 - 20 #% Increased Chance of Blocking</li>
+<li>1 Ignore Target's Defense</li>
+<li>35 - 50 +#% Enhanced Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Dimensional Journey Set Bonuses</b></summary>
+### Dimensional Journey Set Bonuses
+
+**2 Partial Set Bonus**
+- 1 +# to All Skills
+
+**3 Partial Set Bonus**
+- 35 #% Better Chance of Getting Magic Items
+
+**4 Partial Set Bonus**
+- 65 #% Better Chance of Getting Magic Items
+
+**5 Partial Set Bonus**
+- 1 +# to All Skills
+
+**Full Set Bonus**
+- nan - nan #% Extra Gold from Monsters (Based on Character Level)
+- 40 All Resistances +#
+- 30 +#% Increased Attack Speed
+- 40 +# to Maximum Damage
+
+</details>
+
+<details><summary><b>Trellised Armor</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 41.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 - 30 #% Better Chance of Getting Magic Items</li>
+<li>75 #% Extra Gold from Monsters</li>
+<li>160 - 200 +#% Enhanced Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +# Life after each Kill</li>
+<li>3 +# to Mana after each Kill</li>
+</ul>
+</details>
+
+<details><summary><b>Demensional Blade</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 44.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 - 50 +# to Minimum Damage</li>
+<li>100 - 140 +# to Maximum Damage</li>
+<li>4 - 20 #% Chance to cast level # [Skill] when struck</li>
+<li>200 +#% Damage to Demons</li>
+<li>10 - 15 Fire Absorb #%</li>
+<li>10 - 15 Cold Absorb #%</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 67.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>5 +#% Increased Attack Speed</li>
+<li>10 +#% Faster Cast Rate</li>
+<li>8 - 15 +# to all Attributes</li>
+<li>1 +# to All Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>40 +# to Life</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 67.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>10 +#% Faster Hit Recovery</li>
+<li>5 - 10 #% Increased Chance of Blocking</li>
+<li>4 - 7 +#% to Experience Gained</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Heater</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 67.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>130 - 150 +#% Enhanced Defense</li>
+<li>5 - 8 Replenish Life +#</li>
+<li>10 - 25 #% Increased Chance of Blocking</li>
+<li>20 +#% Faster Block Rate</li>
+<li>20 +#% Faster Hit Recovery</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Boots</b></summary>
+<p><b>Ilvl:</b> 10.0</p>
+<p><b>LvlReq:</b> 21.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 - 35 +# Defense</li>
+<li>10 +# to Dexterity</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 #% Better Chance of Getting Magic Items</li>
+<li>30 +#% Faster Run/Walk</li>
+<li>15 All Resistances +#</li>
+<li>nan - nan +# to Mana (Based on Character Level)</li>
+<li>nan - nan +# to Life (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Dragon's Essence Set Bonuses</b></summary>
+### Dragon's Essence Set Bonuses
+
+**2 Partial Set Bonus**
+- 20 +#% Enhanced Damage
+
+**3 Partial Set Bonus**
+- 30 +#% Enhanced Damage
+
+**4 Partial Set Bonus**
+- 50 +#% Enhanced Damage
+
+**Full Set Bonus**
+- 1 +# to All Skills
+- nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)
+- 10 #% Chance to cast level # [Skill] on striking
+- 1 Prevent Monster Heal
+- 800 Adds #-# Poison Damage Over # Seconds
+- 35 All Resistances +#
+
+</details>
+
+<details><summary><b>Tigulated Mail</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 40.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>170 - 210 +#% Enhanced Defense</li>
+<li>30 +#% Faster Hit Recovery</li>
+<li>nan - nan +# to Life (Based on Character Level)</li>
+<li>nan - nan +# to Mana (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Ataghan</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 69.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>240 - 290 +#% Enhanced Damage</li>
+<li>30 - 80 Adds #-# Damage</li>
+<li>15 +#% Increased Attack Speed</li>
+<li>25 +#% to Lightning Skill Damage</li>
+<li>8 - 15 Lightning Absorb #%</li>
+</ul>
+</details>
+
+<details><summary><b>Dragon Shield</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 46.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>125 +#% Enhanced Defense</li>
+<li>15 Damage Reduced by #%</li>
+<li>15 - 20 All Resistances +#</li>
+<li>1 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 #% Increased Chance of Blocking</li>
+<li>20 +#% Faster Block Rate</li>
+</ul>
+</details>
+
+<details><summary><b>Mithril Coil</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>25 Increase Maximum Life #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +#% Faster Cast Rate</li>
+<li>30 +# to Mana</li>
+<li>50 Regenerate Mana #%</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 50.0</p>
+<p><b>LvlReq:</b> 50.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 - 2 +#  to Barbarian Skill Levels</li>
+<li>20 - 30 +#% Enhanced Damage</li>
+<li>10 - 15 +# to Minimum Damage</li>
+<li>10 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Grim Conquest Set Bonuses</b></summary>
+### Grim Conquest Set Bonuses
+
+**2 Partial Set Bonus**
+- 1 +# to All Skills
+
+**3 Partial Set Bonus**
+- 1 +# to All Skills
+
+**4 Partial Set Bonus**
+- 1 - 300 Adds #-# Lightning Damage
+
+**Full Set Bonus**
+- 25 +#% to Experience Gained
+- nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)
+- nan - nan #% Extra Gold from Monsters (Based on Character Level)
+
+</details>
+
+<details><summary><b>Mesh Armor</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 44.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>175 - 225 +#% Enhanced Defense</li>
+<li>15 +#% Increased Attack Speed</li>
+<li>15 +#% Faster Hit Recovery</li>
+<li>15 +#% Faster Block Rate</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>200 +# Defense</li>
+<li>50 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Rune Sword</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 42.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>200 - 250 +#% Enhanced Damage</li>
+<li>225 - 250 +# Defense</li>
+<li>10 - 15 +#% to Cold Skill Damage</li>
+<li>15 - 20 -#% to Enemy Cold Resistance</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 - 75 Adds #-# Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Grim Shield</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 47.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>75 - 100 +#% Enhanced Defense</li>
+<li>40 #% Increased Chance of Blocking</li>
+<li>15 +#% Faster Block Rate</li>
+<li>100 +#% Damage to Demons</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Giant Conch</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 65.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>75 - 100 +#% Enhanced Defense</li>
+<li>1 +# to All Skills</li>
+<li>30 +#% Faster Cast Rate</li>
+<li>75 Regenerate Mana #%</li>
+<li>20 - 50 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Crusader Gauntlets</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 72.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>180 - 220 +#% Enhanced Defense</li>
+<li>1 - 3 +# to [Class Skill Tab] Skills</li>
+<li>30 - 50 +# to Life</li>
+<li>5 #% Life stolen per hit</li>
+</ul>
+</details>
+
+<details><summary><b>Siege of the Wyrm Set Bonuses</b></summary>
+### Siege of the Wyrm Set Bonuses
+
+**3 Partial Set Bonus**
+- 1 +# to All Skills
+
+**Full Set Bonus**
+- 300 #% Better Chance of Getting Magic Items
+- 25 - 50 Adds #-# Damage
+- 2 +# to All Skills
+- 30 Piercing Attack
+
+</details>
+
+<details><summary><b>Russet Armor</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 47.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>135 - 180 +#% Enhanced Defense</li>
+<li>3 Knockback</li>
+<li>4 - 8 #% Mana stolen per hit</li>
+<li>8 #% Life stolen per hit</li>
+</ul>
+</details>
+
+<details><summary><b>Long Siege Bow</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 44.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>180 - 220 +#% Enhanced Damage</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>3 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+<li>50 +# to Minimum Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Wyrmhide Boots</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 60.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>160 - 200 +#% Enhanced Defense</li>
+<li>5 - 10 Adds #-# Damage</li>
+<li>20 - 30 +#% Enhanced Damage</li>
+<li>15 +# to Strength</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +#% Faster Run/Walk</li>
+</ul>
+</details>
+
+<details><summary><b>Bonecraft Mystique Set Bonuses</b></summary>
+### Bonecraft Mystique Set Bonuses
+
+**2 Partial Set Bonus**
+- 15 +# to Energy
+
+**3 Partial Set Bonus**
+- 15 +# to Vitality
+
+**Full Set Bonus**
+- 3 +# to All Skills
+- 25 #% Bonus to Attack Rating
+- 30 +#% Faster Cast Rate
+
+</details>
+
+<details><summary><b>Templar Coat</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 46.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>150 - 190 +#% Enhanced Defense</li>
+<li>75 - 100 +# to Life</li>
+<li>20 - 30 Replenish Life +#</li>
+<li>100 - 150 Regenerate Mana #%</li>
+</ul>
+</details>
+
+<details><summary><b>Bone Knife</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 63.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>220 - 250 +#% Enhanced Damage</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>10 - 20 +#% to Poison Skill Damage</li>
+<li>10 - 20 -#% to Enemy Poison Resistance</li>
+<li>20 +#% Faster Cast Rate</li>
+<li>1 - 2 +# to Necromancer Skill Levels</li>
+</ul>
+</details>
+
+<details><summary><b>Bone Shield</b></summary>
+<p><b>Ilvl:</b> 12.0</p>
+<p><b>LvlReq:</b> 16.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>15 #% Damage Taken Goes To Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>22 #% Increased Chance of Blocking</li>
+<li>15 +# to Dexterity</li>
+<li>25 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Sharkskin Belt</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 32.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 130 +#% Enhanced Defense</li>
+<li>55 - 75 +# to Mana</li>
+<li>2 - 4 +# to Mana after each Kill</li>
+<li>1 - 2 +#% to Experience Gained</li>
+</ul>
+</details>
+
+<details><summary><b>Winged Warrior Set Bonuses</b></summary>
+### Winged Warrior Set Bonuses
+
+**2 Partial Set Bonus**
+- 1 +# to All Skills
+
+**3 Partial Set Bonus**
+- 1 +# to All Skills
+
+**Full Set Bonus**
+- 150 #% Better Chance of Getting Magic Items
+- 100 +# to Life
+- 50 +# to Mana
+
+</details>
+
+<details><summary><b>Sharktooth Armor</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 48.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>130 - 160 +#% Enhanced Defense</li>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>15 Damage Reduced by #%</li>
+<li>35 - 50 #% Chance of Open Wounds</li>
+<li>50 Piercing Attack</li>
+</ul>
+</details>
+
+<details><summary><b>Winged Knife</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 62.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>200 - 300 +#% Enhanced Damage</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>75 Slows Target by #%</li>
+<li>20 - 30 -#% Target Defense</li>
+<li>1 Cannot Be Frozen</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>100 Increased Stack Size</li>
+</ul>
+</details>
+
+<details><summary><b>Basinet</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 38.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>170 - 200 +#% Enhanced Defense</li>
+<li>10 - 20 +# to all Attributes</li>
+<li>1 - 2 +#% to Experience Gained</li>
+<li>25 - 35 Fire Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 Lightning Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Battle Boots</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 120 +#% Enhanced Defense</li>
+<li>15 +# to Dexterity</li>
+<li>300 #% Extra Gold from Monsters</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +#% Faster Run/Walk</li>
+<li>100 +# to Attack Rating</li>
+</ul>
+</details>
+
+<details><summary><b>Inferno's Reach Set Bonuses</b></summary>
+### Inferno's Reach Set Bonuses
+
+**2 Partial Set Bonus**
+- 1 +# to All Skills
+
+**3 Partial Set Bonus**
+- 2 +#% to Experience Gained
+
+**4 Partial Set Bonus**
+- 1 +# to All Skills
+
+**Full Set Bonus**
+- 50 All Resistances +#
+- 50 Damage Reduced by #%
+
+</details>
+
+<details><summary><b>Embossed Armor</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 50.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>180 - 220 +#% Enhanced Defense</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>2 Socketed (#)</li>
+<li>55 +# to Life</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>8 Replenish Life +#</li>
+</ul>
+</details>
+
+<details><summary><b>Balrog Spear</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 64.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 - 100 Adds #-# Damage</li>
+<li>200 Increased Stack Size</li>
+<li>150 - 180 +#% Enhanced Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 #% Chance of Crushing Blow</li>
+</ul>
+</details>
+
+<details><summary><b>Scarabshell Boots</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 67.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>130 - 150 +#% Enhanced Defense</li>
+<li>25 +#% Faster Run/Walk</li>
+<li>15 - 25 #% Better Chance of Getting Magic Items</li>
+<li>15 - 25 +# Life after each Kill</li>
+</ul>
+</details>
+
+<details><summary><b>Vambraces</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 71.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +#% Faster Cast Rate</li>
+<li>nan - nan +# to Mana (Based on Character Level)</li>
+<li>25 Regenerate Mana #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>35 #% Chance of Crushing Blow</li>
+</ul>
+</details>
+
+<details><summary><b>Battle Belt</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 39.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>15 +#% to Cold Skill Damage</li>
+<li>15 - 20 Cold Absorb #%</li>
+<li>75 - 120 +#% Enhanced Defense</li>
+<li>6 - 8 #% Mana stolen per hit</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Chaos of the Stygian Set Bonuses</b></summary>
+### Chaos of the Stygian Set Bonuses
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 350 +# to Attack Rating
+- 15 Slows Target by #%
+- 5 +# to [Skill] ([Class] only)
+
+</details>
+
+<details><summary><b>Chaos Armor</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 51.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>300 - 400 +# Defense</li>
+<li>3 Hit Blinds Target +#</li>
+<li>15 - 20 Magic Damage Reduced by #</li>
+<li>20 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Stygian Pike</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>240 - 270 +#% Enhanced Damage</li>
+<li>50 - 200 Adds #-# Damage</li>
+<li>30 +#% Increased Attack Speed</li>
+<li>8 #% Life stolen per hit</li>
+</ul>
+</details>
+
+<details><summary><b>Mesh Belt</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 43.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>20 - 25 #% Better Chance of Getting Magic Items</li>
+<li>15 - 20 +# to Vitality</li>
+<li>15 - 20 +# to Energy</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>3 - 5 Replenish Life +#</li>
+</ul>
+</details>
+
+<details><summary><b>Ogre's Might Set Bonuses</b></summary>
+### Ogre's Might Set Bonuses
+
+**2 Partial Set Bonus**
+- 1 +# to All Skills
+
+**3 Partial Set Bonus**
+- 1 +# to All Skills
+
+**4 Partial Set Bonus**
+- 1 +# to All Skills
+
+**Full Set Bonus**
+- 5 +# to All Skills
+- 25 +# to all Attributes
+- 4 +#% to Experience Gained
+- 125 #% Better Chance of Getting Magic Items
+- 125 #% Extra Gold from Monsters
+
+</details>
+
+<details><summary><b>Ornate Plate</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 63.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>150 - 180 +#% Enhanced Defense</li>
+<li>75 - 100 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Ogre Axe</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>220 - 270 +#% Enhanced Damage</li>
+<li>200 - 300 +# to Maximum Damage</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>1 - 3 Socketed (#)</li>
+</ul>
+</details>
+
+<details><summary><b>Spired Helm</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 74.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 - 50 Damage Reduced by #%</li>
+<li>155 - 185 +#% Enhanced Defense</li>
+</ul>
+</details>
+
+<details><summary><b>War Gauntlets</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 55.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>40 +#% Increased Attack Speed</li>
+<li>175 - 200 +#% Enhanced Defense</li>
+</ul>
+</details>
+
+<details><summary><b>war Belt</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 58.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>175 - 200 +# to Life</li>
+<li>75 - 100 +# to Mana</li>
+</ul>
+</details>
+
+<details><summary><b>Mage's War Gear Set Bonuses</b></summary>
+### Mage's War Gear Set Bonuses
+
+**2 Partial Set Bonus**
+- 25 All Resistances +#
+
+**3 Partial Set Bonus**
+- 25 All Resistances +#
+
+**4 Partial Set Bonus**
+- 25 Damage Reduced by #%
+
+**Full Set Bonus**
+- 4 +# to All Skills
+- 75 #% Better Chance of Getting Magic Items
+- 50 All Resistances +#
+- 20 +# Life after each Kill
+- 5 +# to Mana after each Kill
+
+</details>
+
+<details><summary><b>Mage Plate</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 59.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>3 - 4 +# to All Skills</li>
+<li>2 Socketed (#)</li>
+<li>300 - 500 +# Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Jo Staff</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 36.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +# to All Skills</li>
+<li>35 Increase Maximum Mana #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +#% Faster Cast Rate</li>
+<li>2 +#% to Experience Gained</li>
+</ul>
+</details>
+
+<details><summary><b>War Hat</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 38.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +# to All Skills</li>
+<li>75 - 100 +#% Enhanced Defense</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 #% Better Chance of Getting Magic Items</li>
+<li>2 +# to all Attributes</li>
+<li>40 Increase Maximum Life #%</li>
+<li>150 +# Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Bramble Mitts</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 71.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +# to All Skills</li>
+<li>150 - 200 +# Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Spiderweb Sash</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 66.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +# to All Skills</li>
+<li>125 - 175 +# Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Night's Cleaver Set Bonuses</b></summary>
+### Night's Cleaver Set Bonuses
+
+**2 Partial Set Bonus**
+- 25 #% Better Chance of Getting Magic Items
+
+**3 Partial Set Bonus**
+- 25 #% Better Chance of Getting Magic Items
+
+**4 Partial Set Bonus**
+- 25 #% Better Chance of Getting Magic Items
+
+**5 Partial Set Bonus**
+- 25 #% Better Chance of Getting Magic Items
+
+**Full Set Bonus**
+- 3 +# to All Skills
+- 100 #% Extra Gold from Monsters
+- 25 All Resistances +#
+- 50 +#% Enhanced Damage
+
+</details>
+
+<details><summary><b>Dusk Shroud</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>160 - 200 +#% Enhanced Defense</li>
+<li>25 - 30 #% Better Chance of Getting Magic Items</li>
+<li>1 Prevent Monster Heal</li>
+</ul>
+</details>
+
+<details><summary><b>Cleaver</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 47.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>280 - 320 +#% Enhanced Damage</li>
+<li>2 Knockback</li>
+<li>25 - 100 Adds #-# Cold Damage</li>
+<li>10 - 15 -#% to Enemy Cold Resistance</li>
+<li>40 - 50 Cold Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>40 - 80 Adds #-# Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Luna</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 65.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 160 +#% Enhanced Defense</li>
+<li>40 +#% Faster Block Rate</li>
+<li>10 - 15 Damage Reduced by #%</li>
+<li>15 - 20 Damage Reduced by #</li>
+<li>10 - 15 +# Magic Absorb</li>
+<li>8 - 12 +# Life after each Kill</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 33.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 - 50 +# to Life</li>
+<li>25 - 30 +# to Dexterity</li>
+<li>15 - 20 +# to Strength</li>
+<li>125 - 200 +# to Attack Rating</li>
+<li>nan - nan Attacker Takes Damage of # (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Greaves</b></summary>
+<p><b>Ilvl:</b> 15.0</p>
+<p><b>LvlReq:</b> 22.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>20 +#% Faster Run/Walk</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 - 15 +# to Dexterity</li>
+<li>30 Lightning Resist +#%</li>
+<li>33 #% Better Chance of Getting Magic Items</li>
+<li>8 - 15 +#% to Lightning Skill Damage</li>
+<li>20 +# to Maximum Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Demonhide Sash</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 30.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>190 - 230 +#% Enhanced Defense</li>
+<li>15 - 20 +# to Vitality</li>
+<li>10 - 15 Magic Damage Reduced by #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>33 #% Better Chance of Getting Magic Items</li>
+<li>33 Regenerate Mana #%</li>
+</ul>
+</details>
+
+<details><summary><b>Wyrm's Fury Set Bonuses</b></summary>
+### Wyrm's Fury Set Bonuses
+
+**2 Partial Set Bonus**
+- 1 - 15 All Resistances +#
+
+**3 Partial Set Bonus**
+- 1 - 20 All Resistances +#
+
+**4 Partial Set Bonus**
+- 10 - 40 All Resistances +#
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 50 #% Better Chance of Getting Magic Items
+- nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)
+- 100 Attacker Takes Lightning Damage of #
+- 20 +# Lightning Absorb
+
+</details>
+
+<details><summary><b>Wyrmhide</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 60.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>30 +#% Faster Cast Rate</li>
+<li>20 +#% Faster Hit Recovery</li>
+<li>25 +#% Increased Attack Speed</li>
+<li>40 - 60 +# to Life</li>
+<li>nan - nan +# to Dexterity (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Silver-Edged Axe</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 72.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>290 - 350 +#% Enhanced Damage</li>
+<li>30 +#% Increased Attack Speed</li>
+<li>12 - 15 #% Life stolen per hit</li>
+<li>3 - 7 +# to Mana after each Kill</li>
+<li>2 Socketed (#)</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Casque</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 40.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 150 +#% Enhanced Defense</li>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>5 #% Mana stolen per hit</li>
+<li>1 - 2 +#% to Experience Gained</li>
+<li>1 +# to All Skills</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Colossus Girdle</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 75.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 - 35 +#% Enhanced Damage</li>
+<li>10 - 20 Damage Reduced by #%</li>
+<li>35 +# to Strength</li>
+<li>-20 Requirements -#%</li>
+</ul>
+</details>
+
+<details><summary><b>Battle Gauntlets</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 48.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>250 +#% Enhanced Defense</li>
+<li>12 - 3 #% Chance to cast level # [Skill] on striking</li>
+<li>15 +#% Increased Attack Speed</li>
+<li>10 - 15 +# to Dexterity</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>45 +# to Life</li>
+</ul>
+</details>
+
+<details><summary><b>Crystal Vanguard Set Bonuses</b></summary>
+### Crystal Vanguard Set Bonuses
+
+**2 Partial Set Bonus**
+- 15 +#% Faster Hit Recovery
+
+**3 Partial Set Bonus**
+- 25 +#% Faster Hit Recovery
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 40 All Resistances +#
+- 20 +#% Increased Attack Speed
+- nan - nan #% Deadly Strike (Based on Character Level)
+
+</details>
+
+<details><summary><b>Diamond Mail</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 73.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>230 - 300 +#% Enhanced Defense</li>
+<li>75 - 100 +#% Enhanced Damage</li>
+<li>25 - 50 Adds #-# Damage</li>
+<li>5 - 20 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Demon Crossbow</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 79.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>200 - 240 +#% Enhanced Damage</li>
+<li>30 - 60 Adds #-# Damage</li>
+<li>60 +#% Increased Attack Speed</li>
+<li>40 Piercing Attack</li>
+<li>1 Knockback</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>10 +# to [Skill]</li>
+<li>6 +# to [Skill]</li>
+<li>20 - 100 Adds #-# Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Bone Visage</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 81.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>200 - 300 +# Defense</li>
+<li>50 - 75 +#% Enhanced Damage</li>
+<li>15 - 30 Adds #-# Damage</li>
+<li>5 - 20 +# to Dexterity</li>
+</ul>
+</details>
+
+<details><summary><b>Heavy Bracers</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 44.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>35 - 50 +#% Enhanced Damage</li>
+<li>15 - 20 +# to Minimum Damage</li>
+<li>30 - 40 +# to Maximum Damage</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Mesh Boots</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 56.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>40 - 60 +#% Enhanced Damage</li>
+<li>20 - 30 +# to Maximum Damage</li>
+<li>10 +#% Increased Attack Speed</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +#% Faster Run/Walk</li>
+</ul>
+</details>
+
+<details><summary><b>Spineguard Bastion Set Bonuses</b></summary>
+### Spineguard Bastion Set Bonuses
+
+**2 Partial Set Bonus**
+- 20 #% Deadly Strike
+
+**3 Partial Set Bonus**
+- 20 #% Chance of Crushing Blow
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- nan - nan +# to Life (Based on Character Level)
+- nan - nan +# to Mana (Based on Character Level)
+
+</details>
+
+<details><summary><b>Boneweave</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 77.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>150 - 190 +#% Enhanced Defense</li>
+<li>20 +#% Faster Hit Recovery</li>
+<li>3 - 5 Replenish Life +#</li>
+<li>35 - 45 Fire Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Truncheon</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 68.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>230 - 280 +#% Enhanced Damage</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>2 Knockback</li>
+<li>35 - 45 Cold Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Pavice</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 51.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 130 +#% Enhanced Defense</li>
+<li>20 - 30 #% Increased Chance of Blocking</li>
+<li>100 - 13 Level # [Skill] (#/# Charges)</li>
+<li>25 +#% Faster Block Rate</li>
+<li>25 - 35 All Resistances +#</li>
+</ul>
+</details>
+
+<details><summary><b>Hydraskull</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 60.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 140 +#% Enhanced Defense</li>
+<li>10 - 15 +# to Dexterity</li>
+<li>10 - 15 +# to Strength</li>
+<li>100 - 4 #% Chance to cast level # [Skill] when you Kill an Enemy</li>
+<li>35 - 45 Lightning Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Plated Belt</b></summary>
+<p><b>Ilvl:</b> 20.0</p>
+<p><b>LvlReq:</b> 30.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 - 120 +#% Enhanced Defense</li>
+<li>35 - 45 Poison Resist +#%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +# to Life</li>
+<li>30 +# to Mana</li>
+<li>1 - 100 Adds #-# Lightning Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Ancient's Guard Set Bonuses</b></summary>
+### Ancient's Guard Set Bonuses
+
+**2 Partial Set Bonus**
+- 1 +# to All Skills
+
+**3 Partial Set Bonus**
+- 50 +# to Life
+
+**Full Set Bonus**
+- 75 #% Better Chance of Getting Magic Items
+- 30 All Resistances +#
+- 30 +#% Faster Hit Recovery
+- 5 +# to Mana after each Kill
+- 1 +# to All Skills
+- 100 - 9 #% Chance to cast level # [Skill] when struck
+
+</details>
+
+<details><summary><b>Great Haberk</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 76.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>600 - 800 +# Defense</li>
+<li>-35 Requirements -#%</li>
+<li>1 - 3 +# to [Class Skill Tab] Skills</li>
+<li>30 +#% Faster Hit Recovery</li>
+<li>12 - 30 Level # [Skill] (#/# Charges)</li>
+</ul>
+</details>
+
+<details><summary><b>Ancient Shield</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 49.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 140 +#% Enhanced Defense</li>
+<li>15 Damage Reduced by #%</li>
+<li>-50 Requirements -#%</li>
+<li>4 - 6 #% Life stolen per hit</li>
+<li>4 Freezes Target +#</li>
+<li>1 Half Freeze Duration</li>
+</ul>
+</details>
+
+<details><summary><b>Corona</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 80.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>135 - 175 +#% Enhanced Defense</li>
+<li>-60 Requirements -#%</li>
+<li>35 +# to Mana</li>
+<li>1 +# to All Skills</li>
+</ul>
+</details>
+
+<details><summary><b>Tomb Wand</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 40.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>20 +#% Faster Cast Rate</li>
+<li>nan - nan +# to Mana (Based on Character Level)</li>
+<li>45 Regenerate Mana #%</li>
+<li>1 +#% to Experience Gained</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>80 - 180 Adds #-# Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Infernal Might Set Bonuses</b></summary>
+### Infernal Might Set Bonuses
+
+**2 Partial Set Bonus**
+- 10 +#% Increased Attack Speed
+
+**3 Partial Set Bonus**
+- 10 +#% Increased Attack Speed
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 25 +# Fire Absorb
+- 25 +# Cold Absorb
+- 25 +# Lightning Absorb
+- 70 Poison Length Reduced by #%
+
+</details>
+
+<details><summary><b>Balrog Skin</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 74.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>160 - 200 +#% Enhanced Defense</li>
+<li>200 - 12 Level # [Skill] (#/# Charges)</li>
+<li>nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)</li>
+<li>25 Increase Maximum Life #%</li>
+<li>20 - 25 Magic Damage Reduced by #</li>
+</ul>
+</details>
+
+<details><summary><b>Phase Blade</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 83.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 - 150 Adds #-# Damage</li>
+<li>12 - 15 #% Mana stolen per hit</li>
+<li>15 - 18 #% Life stolen per hit</li>
+<li>350 +#% Damage to Undead</li>
+<li>175 +#% Damage to Demons</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>300 - 500 Adds #-# Magic Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Troll Belt</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 77.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>110 - 130 +#% Enhanced Defense</li>
+<li>10 - 15 Damage Reduced by #%</li>
+<li>10 - 15 All Resistances +#</li>
+<li>1 +# to All Skills</li>
+<li>20 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Battle Boots</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 58.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>125 - 150 +#% Enhanced Defense</li>
+<li>25 - 35 +# to Minimum Damage</li>
+<li>75 #% Extra Gold from Monsters</li>
+<li>30 +#% Faster Hit Recovery</li>
+<li>1 +# to Paladin Skill Levels</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>30 +#% Faster Run/Walk</li>
+</ul>
+</details>
+
+<details><summary><b>Pavice</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 63.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>175 - 200 +#% Enhanced Defense</li>
+<li>100 #% Increased Chance of Blocking</li>
+<li>15 +#% Faster Block Rate</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>65 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Netherbane Ward Set Bonuses</b></summary>
+### Netherbane Ward Set Bonuses
+
+**2 Partial Set Bonus**
+- 20 +#% Faster Hit Recovery
+
+**3 Partial Set Bonus**
+- 20 +#% Faster Hit Recovery
+
+**4 Partial Set Bonus**
+- 30 +#% Faster Block Rate
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 15 #% Increased Chance of Blocking
+- 2 +#% to Experience Gained
+- 30 +#% Faster Run/Walk
+- 50 All Resistances +#
+
+</details>
+
+<details><summary><b>Hellforge Plate</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 73.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>200 +#% Damage to Demons</li>
+<li>100 - 125 +#% Enhanced Defense</li>
+<li>75 - 100 -#% to Enemy Fire Resistance</li>
+<li>-75 Fire Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Sallet</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 40.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>125 - 150 +#% Enhanced Defense</li>
+<li>15 Damage Reduced by #%</li>
+<li>75 - 100 -#% to Enemy Cold Resistance</li>
+<li>-75 Cold Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Colossus Girdle</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 75.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>125 - 150 +#% Enhanced Defense</li>
+<li>35 - 40 All Resistances +#</li>
+<li>75 - 100 -#% to Enemy Lightning Resistance</li>
+<li>-75 Lightning Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Myrmidon Greaves</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 77.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 140 +#% Enhanced Defense</li>
+<li>20 Magic Resist +#%</li>
+<li>75 - 100 -#% to Enemy Poison Resistance</li>
+<li>-75 Poison Resist +#%</li>
+</ul>
+</details>
+
+<details><summary><b>Ogre Gauntlets</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 76.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>120 - 150 +#% Enhanced Defense</li>
+<li>30 +#% Faster Cast Rate</li>
+<li>-50 Requirements -#%</li>
+<li>60 Regenerate Mana #%</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>20 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Devine Scepter</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 50.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>200 - 220 +#% Enhanced Damage</li>
+<li>20 +#% Increased Attack Speed</li>
+<li>2 - 3 Socketed (#)</li>
+<li>6 - 8 #% Life stolen per hit</li>
+<li>5 +# to Light Radius</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 - 100 Adds #-# Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Leviathan's Clasp Set Bonuses</b></summary>
+### Leviathan's Clasp Set Bonuses
+
+**2 Partial Set Bonus**
+- 1 Half Freeze Duration
+
+**3 Partial Set Bonus**
+- 25 #% Deadly Strike
+
+**Full Set Bonus**
+- 2 +# to All Skills
+- 66 #% Chance of Crushing Blow
+- 150 +#% Enhanced Damage
+- 25 - 50 Adds #-# Damage
+
+</details>
+
+<details><summary><b>Kraken Shell</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 74.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>25 Damage Reduced by #%</li>
+<li>35 - 50 Damage Reduced by #</li>
+<li>-50 Lightning Resist +#%</li>
+<li>75 Fire Resist +#%</li>
+<li>20 +#% Faster Run/Walk</li>
+</ul>
+</details>
+
+<details><summary><b>Great Thresher</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 77.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>220 - 290 +#% Enhanced Damage</li>
+<li>-25 Requirements -#%</li>
+<li>6 #% Life stolen per hit</li>
+<li>6 #% Mana stolen per hit</li>
+<li>3 +#  to Barbarian Skill Levels</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 - 250 Adds #-# Damage</li>
+<li>45 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Sharkskin Belt</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 39.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>130 - 160 +#% Enhanced Defense</li>
+<li>15 +#% Faster Run/Walk</li>
+<li>15 +#% Faster Hit Recovery</li>
+<li>25 +# to Dexterity</li>
+</ul>
+</details>
+
+<details><summary><b>Sharkskin Boots</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 44.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>100 +#% Enhanced Defense</li>
+<li>10 Damage Reduced by #%</li>
+<li>15 - 25 #% Chance of Crushing Blow</li>
+<li>60 - 90 +# to Life</li>
+</ul>
+</details>
+
+<details><summary><b>Lacquered Legacy Set Bonuses</b></summary>
+### Lacquered Legacy Set Bonuses
+
+**2 Partial Set Bonus**
+- 20 #% Better Chance of Getting Magic Items
+
+**3 Partial Set Bonus**
+- 25 #% Better Chance of Getting Magic Items
+
+**4 Partial Set Bonus**
+- 45 #% Better Chance of Getting Magic Items
+
+**5 Partial Set Bonus**
+- 2 +# to All Skills
+
+**Full Set Bonus**
+- 40 All Resistances +#
+- 20 Replenish Life +#
+- 1 Slain Monsters Rest in Peace
+
+</details>
+
+<details><summary><b>Lacquered Plate</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 81.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>20 +#% Faster Cast Rate</li>
+<li>20 - 25 +#% Faster Block Rate</li>
+<li>20 +#% Faster Hit Recovery</li>
+<li>nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)</li>
+<li>1 - 2 Socketed (#)</li>
+<li>20 +#% Increased Attack Speed</li>
+</ul>
+</details>
+
+<details><summary><b>Gothic Sword</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>260 - 300 +#% Enhanced Damage</li>
+<li>15 #% Deadly Strike</li>
+<li>15 #% Chance of Crushing Blow</li>
+<li>-1 - -5 Replenish Life +#</li>
+<li>20 +#% Increased Attack Speed</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>100 - 200 Adds #-# Magic Damage</li>
+<li>100 - 200 Adds #-# Cold Damage</li>
+<li>100 - 200 Adds #-# Fire Damage</li>
+<li>100 - 200 Adds #-# Lightning Damage</li>
+<li>250 +# to Maximum Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Demonhide Sash</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 36.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>80 - 110 +#% Enhanced Defense</li>
+<li>35 - 50 +# to Life</li>
+<li>7 +# to Mana after each Kill</li>
+<li>6 Replenish Life +#</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 Regenerate Mana #%</li>
+<li>10 All Resistances +#</li>
+<li>35 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Mirrored Boots</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 70.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>180 - 210 +#% Enhanced Defense</li>
+<li>-20 Requirements -#%</li>
+<li>50 +#% Faster Run/Walk</li>
+<li>-20 +# to Dexterity</li>
+<li>-20 +#% Faster Hit Recovery</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>35 +# to Strength</li>
+</ul>
+</details>
+
+<details><summary><b>Armet</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 61.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>150 - 200 +# Defense</li>
+<li>30 +# to Mana</li>
+<li>25 Poison Resist +#%</li>
+<li>nan - nan +# to Energy (Based on Character Level)</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 49.0</p>
+<p><b>LvlReq:</b> 49.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>25 +#% Enhanced Damage</li>
+<li>10 +# Life after each Kill</li>
+<li>1 - 2 +#% to Experience Gained</li>
+<li>5 - 10 Reduces all Vendor Prices #%</li>
+</ul>
+</details>
+
+<details><summary><b>Shadow's Enigma Set Bonuses</b></summary>
+### Shadow's Enigma Set Bonuses
+
+**2 Partial Set Bonus**
+- 2 +# to All Skills
+
+**Full Set Bonus**
+- 75 Piercing Attack
+- 13 - 31 #% Chance to cast level # [Skill] when struck
+- 20 Slows Target by #%
+- 40 All Resistances +#
+- 1 Prevent Monster Heal
+- 55 #% Chance of Open Wounds
+
+</details>
+
+<details><summary><b>Shadow Plate</b></summary>
+<p><b>Ilvl:</b> 60.0</p>
+<p><b>LvlReq:</b> 80.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>-5 +# to Light Radius</li>
+<li>140 - 160 +#% Enhanced Defense</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 77.0</p>
+<p><b>LvlReq:</b> 77.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>1 +# to All Skills</li>
+<li>50 +# to Life</li>
+<li>50 +# to Mana</li>
+<li>10 Damage Reduced by #%</li>
+<li>20 - 25 Magic Damage Reduced by #</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>50 #% Better Chance of Getting Magic Items</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 74.0</p>
+<p><b>LvlReq:</b> 74.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>2 +# to All Skills</li>
+<li>35 - 50 #% Better Chance of Getting Magic Items</li>
+<li>25 Replenish Life +#</li>
+<li>50 - 75 Regenerate Mana #%</li>
+</ul>
+</details>
+
+<details><summary><b>Harpoon</b></summary>
+<p><b>Ilvl:</b> 30.0</p>
+<p><b>LvlReq:</b> 51.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>190 - 240 +#% Enhanced Damage</li>
+<li>75 Increased Stack Size</li>
+<li>nan - nan Replenishes quantity</li>
+<li>2 Knockback</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>25 +#% Increased Attack Speed</li>
+<li>1 +#  to Barbarian Skill Levels</li>
+</ul>
+</details>
+
+<details><summary><b>Elemental Circle Set Bonuses</b></summary>
+### Elemental Circle Set Bonuses
+
+**2 Partial Set Bonus**
+- -15 Replenish Life +#
+
+**Full Set Bonus**
+- -45 Replenish Life +#
+- -90 +#% to Experience Gained
+- 100 +#% to Poison Skill Damage
+- 100 #% Better Chance of Getting Magic Items
+- 10 +# to All Skills
+
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 45.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 - 50 +# to Life</li>
+<li>25 +# to Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>200 #% Better Chance of Getting Magic Items</li>
+<li>-20 Replenish Life +#</li>
+<li>-15 Replenish Life +#</li>
+<li>100 +#% to Fire Skill Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Ring</b></summary>
+<p><b>Ilvl:</b> 45.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>35 - 50 +# to Life</li>
+<li>25 +# to Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>200 #% Better Chance of Getting Magic Items</li>
+<li>-20 Replenish Life +#</li>
+<li>-15 Replenish Life +#</li>
+<li>100 +#% to Lightning Skill Damage</li>
+</ul>
+</details>
+
+<details><summary><b>Amulet</b></summary>
+<p><b>Ilvl:</b> 45.0</p>
+<p><b>LvlReq:</b> 45.0</p>
+<p><b>Properties:</b></p>
+<ul>
+<li>50 - 75 +# to Life</li>
+<li>40 +# to Mana</li>
+</ul>
+<p><b>Additional Properties:</b></p>
+<ul>
+<li>200 #% Better Chance of Getting Magic Items</li>
+<li>-20 Replenish Life +#</li>
+<li>-15 Replenish Life +#</li>
+<li>100 +#% to Cold Skill Damage</li>
+</ul>
+</details>
+
