@@ -2,7 +2,8 @@
 # Set Items
 
 <table>
-<tr><td>
+<tr>
+<td>
 <details><summary><strong>Civerb's Vestments</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -53,8 +54,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Hsarus' Defense</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -104,8 +105,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Cleglaw's Brace</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -156,8 +157,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Iratha's Finery</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -225,8 +226,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Isenhart's Armory</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -292,8 +293,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Vidala's Rig</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -360,8 +361,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Milabrega's Regalia</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -427,8 +428,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Cathan's Traps</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -509,8 +510,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Tancred's Battlegear</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -589,8 +590,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Sigon's Complete Steel</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -676,8 +677,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Infernal Tools</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -734,8 +735,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Berserker's Garb</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -786,8 +787,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Death's Disguise</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -837,8 +838,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Angelical Raiment</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -907,8 +908,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Arctic Gear</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -975,8 +976,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Arcanna's Tricks</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1046,8 +1047,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>nan</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1060,8 +1061,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Natalya's Odium</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1135,8 +1136,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Aldur's Watchtower</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1233,8 +1234,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Immortal King</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1364,8 +1365,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Tal Rasha's Wrappings</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1466,8 +1467,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Griswold's Legacy</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1542,8 +1543,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Trang-Oul's Avatar</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1640,8 +1641,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>M'avina's Battle Hymn</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1741,8 +1742,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>The Disciple</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1831,8 +1832,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Heaven's Brethren</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1901,8 +1902,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Orphan's Call</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -1971,8 +1972,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Hwanin's Majesty</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2035,8 +2036,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Sazabi's Grand Tribute</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2090,8 +2091,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Bul-Kathos' Children</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2131,8 +2132,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Cow King's Leathers</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2213,8 +2214,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Naj's Ancient Set</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2273,8 +2274,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>McAuley's Folly</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2335,8 +2336,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Heavens Tempest</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2435,8 +2436,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Atanea's Flame March</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2534,8 +2535,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Divine Judgment</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2612,8 +2613,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Dusk Whisper</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2681,8 +2682,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Elemental Harmony</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2745,8 +2746,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Cryptwalker</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2812,8 +2813,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Elemental Dominion</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2885,8 +2886,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Elven Grace</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -2952,8 +2953,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Greyhawk's Legacy</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3018,8 +3019,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Silent Predators</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3090,8 +3091,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Winter's Embrace</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3158,8 +3159,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Cycle of Seasons</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3230,8 +3231,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Relics of the Forgotten</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3332,8 +3333,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Insight of the Zealous</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3421,8 +3422,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Hades' Dominion</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3503,8 +3504,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Darque's Mystique</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3576,8 +3577,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Havoc's Call</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3651,8 +3652,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Hadriel's Enchantment</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3752,8 +3753,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Celestial Refuge</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3826,8 +3827,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Celestial Descent</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3892,8 +3893,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Volf's Phantom Brigade</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -3966,8 +3967,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Salander's Wrath</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4023,8 +4024,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Jerhyn's Dragonheart</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4078,8 +4079,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Onyx's Cosmic Fury</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4173,8 +4174,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>The Arcane Spin</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4273,8 +4274,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Darkmage's Shadowform</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4370,8 +4371,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Chaos Infusion</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4468,8 +4469,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Aiel's Valor</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4561,8 +4562,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Path of Nefarius</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4633,8 +4634,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>The Dark Weave</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4687,8 +4688,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Monarch's Dominion</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4791,8 +4792,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Char's Twilight Path</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4831,8 +4832,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Zhoulomcrist's Curse</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -4906,8 +4907,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Blood Warlord's Arsenal</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5023,8 +5024,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Necrotic Mastery</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5111,8 +5112,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Marhawkman's Guise</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5183,8 +5184,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Ethereal Guardians</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5250,8 +5251,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Serpent's Wisdom</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5304,8 +5305,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Mallet of Legends</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5356,8 +5357,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Dimensional Journey</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5460,8 +5461,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Dragon's Essence</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5545,8 +5546,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Grim Conquest</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5631,8 +5632,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Siege of the Wyrm</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5686,8 +5687,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Bonecraft Mystique</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5751,8 +5752,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Winged Warrior</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5823,8 +5824,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Inferno's Reach</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5906,8 +5907,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Chaos of the Stygian</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -5956,8 +5957,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Ogre's Might</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6024,8 +6025,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Mage's War Gear</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6101,8 +6102,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Night's Cleaver</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6203,8 +6204,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Wyrm's Fury</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6291,8 +6292,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Crystal Vanguard</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6375,8 +6376,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Spineguard Bastion</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6451,8 +6452,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Ancient's Guard</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6522,8 +6523,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Infernal Might</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6607,8 +6608,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Netherbane Ward</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6700,8 +6701,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Leviathan's Clasp</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6768,8 +6769,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Lacquered Legacy</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6876,8 +6877,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Shadow's Enigma</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -6943,8 +6944,8 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
-<tr><td>
+</td>
+<td>
 <details><summary><strong>Elemental Circle</strong></summary>
 <strong>Set Bonuses</strong>
 <ul>
@@ -7005,5 +7006,7 @@
 </ul></li>
 </ul>
 </details>
-</td></tr>
+</td>
+</tr>
 </table>
+
