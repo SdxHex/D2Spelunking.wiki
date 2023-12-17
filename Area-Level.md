@@ -11,6 +11,7 @@
 | Black Marsh         |     12 |        69 |   85 |
 | Tamoe Highland      |     14 |        69 |   85 |
 | Catacombs           |     23 |        85 |   87 |
+|                     |        |           |      |
 
 <center>**Act 2: The Secret of the Vizjerei**</center>
 
@@ -22,6 +23,7 @@
 | Lost City           |     28 |        77 |   90 |
 | Valley of Snakes    |     30 |        77 |   90 |
 | Canyon of the Magi  |     31 |        79 |   90 |
+|                     |        |           |      |
 
 <center>**Act 3: The Infernal Gate**</center>
 
@@ -30,6 +32,7 @@
 | Spider Forest        |     35 |        79 |   94 |
 | Great Marsh          |     35 |        80 |   94 |
 | Flayer Jungle        |     37 |        80 |   94 |
+|                     |        |           |      |
 
 <center>**Act 4: The Harrowing**</center>
 
@@ -40,6 +43,7 @@
 | City of the Damned  |     54 |        84 |  125 |
 | River of Flame      |     54 |        85 |  125 |
 | The Chaos Sanctuary |     54 |        85 |  125 |
+|                     |        |           |      |
 
 <center>**Act 5: Lord of Destruction**</center>
 
@@ -70,3 +74,4 @@
 | Forgotten Sands     |     50 |        83 |  135 |
 | Furnace of Pain     |     50 |        83 |  135 |
 | Tristram            |     50 |        83 |  135 |
+|                     |        |           |      |
