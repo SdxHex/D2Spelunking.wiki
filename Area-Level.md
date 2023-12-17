@@ -51,17 +51,51 @@
 
 
 
-<center>**Act 2: The Secret of the Vizjerei**</center>
 
-| Location            | Normal | Nightmare | Hell |
-|---------------------|-------:|----------:|-----:|
-| Rocky Waste         |     24 |        75 |   90 |
-| Dry Hills           |     25 |        76 |   90 |
-| Far Oasis           |     27 |        76 |   90 |
-| Lost City           |     28 |        77 |   90 |
-| Valley of Snakes    |     30 |        77 |   90 |
-| Canyon of the Magi  |     31 |        79 |   90 |
-| ____________________|________|___________|_____|
+
+<details>
+<summary><center>**Act 2: The Secret of the Vizjerei**</center></summary>
+
+| Location                  | Normal | Nightmare | Hell |
+|---------------------------|-------:|----------:|-----:|
+| Lut Gholein               |       0 |          |      |
+| Rocky Waste               |      24 |        75 |   75 |
+| Dry Hills                 |      25 |        76 |   76 |
+| Far Oasis                 |      27 |        76 |   76 |
+| Lost City                 |      28 |        77 |   77 |
+| Valley of Snakes          |      30 |        77 |   77 |
+| Canyon of the Magi        |      31 |        79 |   79 |
+| Sewers Level 1            |      32 |        74 |   74 |
+| Sewers Level 2            |      33 |        74 |   74 |
+| Sewers Level 3            |      32 |        75 |   75 |
+| Harem Level 1             |       0 |          |      |
+| Harem Level 2             |      31 |        78 |   78 |
+| Palace Cellar Level 1     |      32 |        78 |   78 |
+| Palace Cellar Level 2     |      32 |        78 |   78 |
+| Palace Cellar Level 3     |      32 |        78 |   78 |
+| Stony Tomb Level 1        |      32 |        85 |   85 |
+| Halls of the Dead Level 1 |      32 |        79 |   79 |
+| Halls of the Dead Level 2 |      32 |        81 |   81 |
+| Claw Viper Temple Level 1 |      32 |        82 |   82 |
+| Stony Tomb Level 2        |      32 |        85 |   85 |
+| Halls of the Dead Level 3 |      32 |        82 |   82 |
+| Claw Viper Temple Level 2 |      32 |        83 |   83 |
+| Maggot Lair Level 1       |      32 |        84 |   84 |
+| Maggot Lair Level 2       |      32 |        84 |   84 |
+| Maggot Lair Level 3       |      32 |        85 |   85 |
+| Ancient Tunnels           |      35 |        85 |   85 |
+| Tal Rasha's Tomb          |      35 |        80 |   80 |
+| Tal Rasha's Tomb          |      35 |        80 |   80 |
+| Tal Rasha's Tomb          |      35 |        80 |   80 |
+| Tal Rasha's Tomb          |      35 |        80 |   80 |
+| Tal Rasha's Tomb          |      35 |        80 |   80 |
+| Tal Rasha's Tomb          |      35 |        80 |   80 |
+| Tal Rasha's Tomb          |      35 |        80 |   80 |
+| Duriel's Lair             |      35 |        80 |   80 |
+| Arcane Sanctuary           |      32 |        79 |   79 |
+| ____________________      | ______ | _________ | ____ |
+
+</details>
 
 
 <center>**Act 3: The Infernal Gate**</center>
