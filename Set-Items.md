@@ -92,7 +92,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 5 Attacker Takes Damage of #</li>
 </ul>
@@ -177,7 +177,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 50 +# Defense</li>
 </ul>
@@ -263,12 +263,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 50 +# Defense</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 20 +#% Faster Run/Walk</li>
 <li>- 24 Piercing Attack</li>
@@ -375,12 +375,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 +# to Strength</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 10 +# to Dexterity</li>
 </ul>
@@ -485,13 +485,13 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 75 +# to Attack Rating</li>
 <li>- 7 #% Mana stolen per hit</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 15 +# to Dexterity</li>
 </ul>
@@ -596,13 +596,13 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 75 +# to Attack Rating</li>
 <li>- nan - nan +# to Maximum Lightning Damage (Based on Character Level)</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 125 +# to Attack Rating</li>
 <li>- 1 Cannot Be Frozen</li>
@@ -704,13 +704,13 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 15 - 20 Adds #-# Fire Damage</li>
 <li>- 16 Regenerate Mana #%</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 25 Lightning Resist +#%</li>
 </ul>
@@ -836,12 +836,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 15 Adds #-# Lightning Damage</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 5 #% Life stolen per hit</li>
 </ul>
@@ -966,12 +966,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 #% Life stolen per hit</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 100 +# Defense</li>
 </ul>
@@ -1108,12 +1108,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 25 Adds #-# Poison Damage Over # Seconds</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 10 +# to Mana</li>
 </ul>
@@ -1202,7 +1202,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 50 +# to Life</li>
 </ul>
@@ -1288,7 +1288,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 8 #% Life stolen per hit</li>
 </ul>
@@ -1373,12 +1373,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 50 +# to Mana</li>
 </ul>
@@ -1486,12 +1486,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 5 +# to Strength</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 50 +# to Life</li>
 </ul>
@@ -1597,12 +1597,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 50 +# to Mana</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 50 +# to Life</li>
 <li>- 12 Regenerate Mana #%</li>
@@ -1737,17 +1737,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 15 Magic Damage Reduced by #</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 200 +# Defense</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 20 Poison Resist +#%</li>
 </ul>
@@ -1849,17 +1849,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 150 #% Bonus to Attack Rating</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 10 #% Life stolen per hit</li>
 </ul>
@@ -1992,24 +1992,24 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 50 +# to Attack Rating</li>
 <li>- 50 #% Chance of Crushing Blow</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 75 +# to Attack Rating</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 125 +# to Attack Rating</li>
 <li>- 1 Cannot Be Frozen</li>
 </ul>
 </li>
-<li>#### 5 Partial Set Bonus
+<li>5 Partial Set Bonus
 <ul>
 <li>- 200 +# to Attack Rating</li>
 <li>- 3 +# to Vitality (Based on Character Level)</li>
@@ -2182,17 +2182,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 Replenish Life +#</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 65 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 25 +#% Faster Hit Recovery</li>
 </ul>
@@ -2334,12 +2334,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 20 +# to Strength</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 30 +# to Dexterity</li>
 </ul>
@@ -2449,13 +2449,13 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 15 Regenerate Mana #%</li>
 <li>- 1 +# to Necromancer Skill Levels</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 15 Regenerate Mana #%</li>
 </ul>
@@ -2595,18 +2595,18 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 20 +# to Strength</li>
 <li>- 25 #% Chance of Crushing Blow</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 30 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 45 -#% to Enemy Cold Resistance</li>
 </ul>
@@ -2748,22 +2748,22 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 150 +# Defense</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 75 Adds #-# Poison Damage Over # Seconds</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 10 +# to Strength</li>
 </ul>
 </li>
-<li>#### 5 Partial Set Bonus
+<li>5 Partial Set Bonus
 <ul>
 <li>- 10 +# to Dexterity</li>
 </ul>
@@ -2887,12 +2887,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 #% Life stolen per hit</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 30 Replenish Life +#</li>
 <li>- nan - nan +# to Maximum Fire Damage (Based on Character Level)</li>
@@ -2992,17 +2992,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 35 +# to Life</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 5 Attacker Takes Damage of #</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 100 +# Defense</li>
 </ul>
@@ -3099,12 +3099,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 100 +# Defense</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 200 +# Defense</li>
 </ul>
@@ -3198,7 +3198,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 40 +#% Faster Run/Walk</li>
 <li>- 75 Poison Length Reduced by #%</li>
@@ -3343,7 +3343,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 25 Poison Resist +#%</li>
 <li>- 100 +# Defense</li>
@@ -3468,7 +3468,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 175 +# Defense</li>
 <li>- nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)</li>
@@ -3556,12 +3556,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 50 +# Defense</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 75 +# to Attack Rating</li>
 </ul>
@@ -3653,18 +3653,18 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 175 +# Defense</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- nan - nan #% Better Chance of Getting Magic Items (Based on Character Level)</li>
 <li>- 3 +# to Amazon Skill Levels</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 45 -#% to Enemy Lightning Resistance</li>
 </ul>
@@ -3810,17 +3810,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 20 +# to Strength</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 30 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 45 -#% to Enemy Fire Resistance</li>
 </ul>
@@ -3961,18 +3961,18 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 <li>- 25 Monster Magic Immunity is Sundered</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 5 +#% to Maximum Lightning Resist</li>
 </ul>
@@ -4086,12 +4086,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 10 +# to Strength</li>
 </ul>
@@ -4198,12 +4198,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 +# to Vitality</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 10 +# to Energy</li>
 </ul>
@@ -4303,12 +4303,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 +# to Energy</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 10 +# to Dexterity</li>
 </ul>
@@ -4413,12 +4413,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 60 +# to Mana</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 20 +#% Faster Cast Rate</li>
 </ul>
@@ -4529,12 +4529,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 15 +#% Increased Attack Speed</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 30 +# to Life</li>
 </ul>
@@ -4639,12 +4639,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 8 +# Life after each Kill</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 4 +# to Mana after each Kill</li>
 </ul>
@@ -4748,7 +4748,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 20 +#% Faster Block Rate</li>
 </ul>
@@ -4866,12 +4866,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 30 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 15 All Resistances +#</li>
 </ul>
@@ -4977,12 +4977,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 +# to all Attributes</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 25 All Resistances +#</li>
 </ul>
@@ -5092,22 +5092,22 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 15 +# to Strength</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 15 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 15 +# to Energy</li>
 </ul>
 </li>
-<li>#### 5 Partial Set Bonus
+<li>5 Partial Set Bonus
 <ul>
 <li>- 15 +# to Vitality</li>
 </ul>
@@ -5255,17 +5255,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 20 +# to Strength</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 20 +# to Dexterity</li>
 </ul>
@@ -5394,12 +5394,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 2 +# to [Skill] ([Class] only)</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 3 +# to [Skill] ([Class] only)</li>
 </ul>
@@ -5524,12 +5524,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 200 +#% Damage to Undead</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 200 +#% Damage to Demons</li>
 </ul>
@@ -5640,13 +5640,13 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 3 +# to [Skill] ([Class] only)</li>
 <li>- 3 +# to [Skill] ([Class] only)</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 3 +# to [Skill] ([Class] only)</li>
 </ul>
@@ -5758,22 +5758,22 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 150 +# to Attack Rating</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 40 +#% Enhanced Damage</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 10 +# to Dexterity</li>
 </ul>
 </li>
-<li>#### 5 Partial Set Bonus
+<li>5 Partial Set Bonus
 <ul>
 <li>- 10 +# to Dexterity</li>
 </ul>
@@ -5916,12 +5916,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 50 +# to Mana</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 50 Regenerate Mana #%</li>
 </ul>
@@ -6031,12 +6031,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- -3 +#% to Experience Gained</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- -5 +#% to Experience Gained</li>
 </ul>
@@ -6134,12 +6134,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- -1 Replenish Life +#</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- -2 Replenish Life +#</li>
 </ul>
@@ -6251,7 +6251,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 20 +#% Increased Attack Speed</li>
 </ul>
@@ -6342,7 +6342,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 15 All Resistances +#</li>
 </ul>
@@ -6431,17 +6431,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 25 All Resistances +#</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 2 +#% to Experience Gained</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
@@ -6578,17 +6578,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
 </ul>
@@ -6730,17 +6730,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 +# to all Attributes</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 20 +# to all Attributes</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 20 +# to all Attributes</li>
 </ul>
@@ -6879,17 +6879,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 25 +# to Energy</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 25 +# to Vitality</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 25 +# to Dexterity</li>
 </ul>
@@ -7029,17 +7029,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 50 +#% Enhanced Damage</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 2 +#% to Experience Gained</li>
 </ul>
@@ -7174,12 +7174,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- -3 Replenish Life +#</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- -10 +#% to Experience Gained</li>
 </ul>
@@ -7287,7 +7287,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 20 +# to all Attributes</li>
 </ul>
@@ -7375,12 +7375,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 50 +# to Life</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 50 +# to Mana</li>
 </ul>
@@ -7530,22 +7530,22 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 5 Partial Set Bonus
+<li>5 Partial Set Bonus
 <ul>
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
@@ -7596,12 +7596,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 5 Replenish Life +#</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 50 Regenerate Mana #%</li>
 </ul>
@@ -7714,22 +7714,22 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 2 +#% to Experience Gained</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 20 All Resistances +#</li>
 </ul>
 </li>
-<li>#### 5 Partial Set Bonus
+<li>5 Partial Set Bonus
 <ul>
 <li>- 50 #% Better Chance of Getting Magic Items</li>
 </ul>
@@ -7890,17 +7890,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 1 +# to Necromancer Skill Levels</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 1 +# to Necromancer Skill Levels</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 1 +# to Necromancer Skill Levels</li>
 </ul>
@@ -8028,12 +8028,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
@@ -8137,7 +8137,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
@@ -8241,7 +8241,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 20 +# to Dexterity</li>
 </ul>
@@ -8407,22 +8407,22 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 35 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 65 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 5 Partial Set Bonus
+<li>5 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
@@ -8568,17 +8568,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 20 +#% Enhanced Damage</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 30 +#% Enhanced Damage</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 50 +#% Enhanced Damage</li>
 </ul>
@@ -8699,17 +8699,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 1 - 300 Adds #-# Lightning Damage</li>
 </ul>
@@ -8833,7 +8833,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
@@ -8920,12 +8920,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 15 +# to Energy</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 15 +# to Vitality</li>
 </ul>
@@ -9022,12 +9022,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
@@ -9135,17 +9135,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 2 +#% to Experience Gained</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
@@ -9346,17 +9346,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
@@ -9456,17 +9456,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 25 All Resistances +#</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 25 All Resistances +#</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 25 Damage Reduced by #%</li>
 </ul>
@@ -9579,22 +9579,22 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 5 Partial Set Bonus
+<li>5 Partial Set Bonus
 <ul>
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
@@ -9736,17 +9736,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 1 - 15 All Resistances +#</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 1 - 20 All Resistances +#</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 10 - 40 All Resistances +#</li>
 </ul>
@@ -9872,12 +9872,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 15 +#% Faster Hit Recovery</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 25 +#% Faster Hit Recovery</li>
 </ul>
@@ -10002,12 +10002,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 20 #% Deadly Strike</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 20 #% Chance of Crushing Blow</li>
 </ul>
@@ -10120,12 +10120,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 1 +# to All Skills</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 50 +# to Life</li>
 </ul>
@@ -10228,12 +10228,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 10 +#% Increased Attack Speed</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 10 +#% Increased Attack Speed</li>
 </ul>
@@ -10359,17 +10359,17 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 20 +#% Faster Hit Recovery</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 20 +#% Faster Hit Recovery</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 30 +#% Faster Block Rate</li>
 </ul>
@@ -10503,12 +10503,12 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 1 Half Freeze Duration</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 25 #% Deadly Strike</li>
 </ul>
@@ -10608,22 +10608,22 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 20 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 3 Partial Set Bonus
+<li>3 Partial Set Bonus
 <ul>
 <li>- 25 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 4 Partial Set Bonus
+<li>4 Partial Set Bonus
 <ul>
 <li>- 45 #% Better Chance of Getting Magic Items</li>
 </ul>
 </li>
-<li>#### 5 Partial Set Bonus
+<li>5 Partial Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 </ul>
@@ -10771,7 +10771,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- 2 +# to All Skills</li>
 </ul>
@@ -10875,7 +10875,7 @@
 <ul>
 <li>Set Bonuses
 <ul>
-<li>#### 2 Partial Set Bonus
+<li>2 Partial Set Bonus
 <ul>
 <li>- -15 Replenish Life +#</li>
 </ul>
