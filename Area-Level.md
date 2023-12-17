@@ -22,7 +22,6 @@
 | Lost City           |     28 |        77 |   90 |
 | Valley of Snakes    |     30 |        77 |   90 |
 | Canyon of the Magi  |     31 |        79 |   90 |
-|                     |         |            |      |
 
 <center>**Act 3: The Infernal Gate**</center>
 
@@ -31,7 +30,6 @@
 | Spider Forest        |     35 |        79 |   94 |
 | Great Marsh          |     35 |        80 |   94 |
 | Flayer Jungle        |     37 |        80 |   94 |
-|                     |         |            |      |
 
 <center>**Act 4: The Harrowing**</center>
 
@@ -42,7 +40,6 @@
 | City of the Damned  |     54 |        84 |  125 |
 | River of Flame      |     54 |        85 |  125 |
 | The Chaos Sanctuary |     54 |        85 |  125 |
-|                     |         |            |      |
 
 <center>**Act 5: Lord of Destruction**</center>
 
@@ -51,4 +48,25 @@
 | Bloody Foothills    |     55 |        80 |  135 |
 | Frigid Highlands    |     55 |        81 |  135 |
 | Arreat Plateau      |     55 |        81 |  135 |
-|                     |         |            |      |
+| Crystalline Passage |     55 |        82 |  135 |
+| Frozen River        |     51 |        83 |  135 |
+| Glacial Trail       |     51 |        83 |  135 |
+| Drifter Cavern      |     51 |        85 |  135 |
+| Frozen Tundra       |     51 |        81 |  135 |
+| The Ancients' Way   |     51 |        82 |  135 |
+| Icy Cellar          |     85 |        85 |  135 |
+| Arreat Summit       |     51 |        87 |  135 |
+| Nihlathak's Temple  |     65 |        83 |  135 |
+| Halls of Anguish    |     65 |        83 |  135 |
+| Halls of Pain       |     65 |        84 |  135 |
+| Halls of Vaught     |     65 |        84 |  135 |
+| Abaddon             |     65 |        85 |  135 |
+| Pit of Acheron      |     65 |        85 |  135 |
+| Infernal Pit        |     65 |        85 |  135 |
+| The Worldstone Keep |     65 |        85 |  150 |
+| Throne of Destruction|     65 |        85 |  150 |
+| The Worldstone Chamber|    65 |        85 |  135 |
+| Matron's Den        |     50 |        83 |  135 |
+| Forgotten Sands     |     50 |        83 |  135 |
+| Furnace of Pain     |     50 |        83 |  135 |
+| Tristram            |     50 |        83 |  135 |
