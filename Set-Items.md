@@ -1,14 +1,12 @@
-
 ![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/1cdb1ebb-44b8-4dc5-b52a-98b9d7ed300d)
 
-# Set Items
-
 ## Civerb's Vestments
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+15 to Strength*</li>
 <li>- *+200% Damage to Undead*</li>
@@ -17,7 +15,7 @@
 <li>- *+50 Defense*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Large Shield</summary>
 <ul>
@@ -67,22 +65,23 @@
 
 </details>
 ## Hsarus' Defense
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Attacker Takes Damage of 5*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+5 to Maximum Damage*</li>
 <li>- *Cannot Be Frozen*</li>
 <li>- *Lightning Resist +25%*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Chain Boots</summary>
 <ul>
@@ -130,15 +129,16 @@
 
 </details>
 ## Cleglaw's Brace
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 Defense*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+50 Defense*</li>
 <li>- *6% Mana stolen per hit*</li>
@@ -146,7 +146,7 @@
 <li>- *+20% Increased Attack Speed*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Long Sword</summary>
 <ul>
@@ -194,20 +194,21 @@
 
 </details>
 ## Iratha's Finery
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 Defense*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+20% Faster Run/Walk*</li>
 <li>- *Piercing Attack*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +20*</li>
 <li>- *+10% to Maximum Fire Resist*</li>
@@ -217,7 +218,7 @@
 <li>- *+15 to Dexterity*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Amulet</summary>
 <ul>
@@ -279,19 +280,20 @@
 
 </details>
 ## Isenhart's Armory
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Strength*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Dexterity*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *5% Life stolen per hit*</li>
 <li>- *All Resistances +10*</li>
@@ -300,7 +302,7 @@
 <li>- *+20% Faster Run/Walk*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Broad Sword</summary>
 <ul>
@@ -362,20 +364,21 @@
 
 </details>
 ## Vidala's Rig
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+75 to Attack Rating*</li>
 <li>- *7% Mana stolen per hit*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+15 to Dexterity*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *12 +# to Maximum Cold Damage (Based on Character Level)*</li>
 <li>- *Freezes Target +1*</li>
@@ -383,7 +386,7 @@
 <li>- *+10 to Strength*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Long Battle Bow</summary>
 <ul>
@@ -446,21 +449,22 @@
 
 </details>
 ## Milabrega's Regalia
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+75 to Attack Rating*</li>
 <li>- *16 +# to Maximum Lightning Damage (Based on Character Level)*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+125 to Attack Rating*</li>
 <li>- *Cannot Be Frozen*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *8% Life stolen per hit*</li>
 <li>- *+2 to Paladin Skill Levels*</li>
@@ -468,7 +472,7 @@
 <li>- *Poison Resist +15%*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Kite Shield</summary>
 <ul>
@@ -528,20 +532,21 @@
 
 </details>
 ## Cathan's Traps
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Adds 15 - 20-15 - 20 Fire Damage*</li>
 <li>- *Regenerate Mana 16%*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *Lightning Resist +25%*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+60 to Attack Rating*</li>
 <li>- *Magic Damage Reduced by 3*</li>
@@ -550,7 +555,7 @@
 <li>- *+20 to Mana*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Battle Staff</summary>
 <ul>
@@ -629,19 +634,20 @@
 
 </details>
 ## Tancred's Battlegear
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Adds 15-15 Lightning Damage*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *5% Life stolen per hit*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *75% Extra Gold from Monsters*</li>
 <li>- *All Resistances +10*</li>
@@ -649,7 +655,7 @@
 <li>- *5% Mana stolen per hit*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Military Pick</summary>
 <ul>
@@ -728,19 +734,20 @@
 
 </details>
 ## Sigon's Complete Steel
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *10% Life stolen per hit*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+100 Defense*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *Fire Resist +12%*</li>
 <li>- *Attacker Takes Damage of 12*</li>
@@ -749,7 +756,7 @@
 <li>- *+20 to Mana*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Gauntlets</summary>
 <ul>
@@ -836,19 +843,20 @@
 
 </details>
 ## Infernal Tools
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Adds 25-25 Poison Damage Over 25 Seconds*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Mana*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *20% Bonus to Attack Rating*</li>
 <li>- *+1 to Necromancer Skill Levels*</li>
@@ -858,7 +866,7 @@
 <li>- *Cannot Be Frozen*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Cap</summary>
 <ul>
@@ -907,15 +915,16 @@
 
 </details>
 ## Berserker's Garb
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 to Life*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *Poison Length Reduced by 75%*</li>
 <li>- *+16 to Minimum Poison Damage*</li>
@@ -923,7 +932,7 @@
 <li>- *+75 Defense*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Helm</summary>
 <ul>
@@ -971,22 +980,23 @@
 
 </details>
 ## Death's Disguise
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *8% Life stolen per hit*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *40% Bonus to Attack Rating*</li>
 <li>- *+10 to Minimum Damage*</li>
 <li>- *All Resistances +25*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Leather Gloves</summary>
 <ul>
@@ -1034,19 +1044,20 @@
 
 </details>
 ## Angelical Raiment
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Dexterity*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 to Mana*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +25*</li>
 <li>- *Half Freeze Duration*</li>
@@ -1054,7 +1065,7 @@
 <li>- *Regenerate Mana 8%*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Sabre</summary>
 <ul>
@@ -1120,25 +1131,26 @@
 
 </details>
 ## Arctic Gear
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+5 to Strength*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 to Life*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *16 +# to Maximum Cold Damage (Based on Character Level)*</li>
 <li>- *Cannot Be Frozen*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Short War Bow</summary>
 <ul>
@@ -1204,20 +1216,21 @@
 
 </details>
 ## Arcanna's Tricks
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 to Mana*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 to Life*</li>
 <li>- *Regenerate Mana 12%*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+20% Faster Cast Rate*</li>
 <li>- *5% Mana stolen per hit*</li>
@@ -1225,7 +1238,7 @@
 <li>- *+1 to All Skills*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Amulet</summary>
 <ul>
@@ -1291,12 +1304,13 @@
 
 </details>
 ## nan
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>nan</summary>
 <ul>
@@ -1307,23 +1321,24 @@
 
 </details>
 ## Natalya's Odium
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Magic Damage Reduced by 15*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+200 Defense*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *Poison Resist +20%*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +50*</li>
 <li>- *+3 to Assassin Skill Levels*</li>
@@ -1333,7 +1348,7 @@
 <li>- *Damage Reduced by 30%*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Grim Helm</summary>
 <ul>
@@ -1395,23 +1410,24 @@
 
 </details>
 ## Aldur's Watchtower
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *150% Bonus to Attack Rating*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *50% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *10% Life stolen per hit*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +50*</li>
 <li>- *+3 to Druid Skill Levels*</li>
@@ -1421,7 +1437,7 @@
 <li>- *+350% Enhanced Damage*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Hunter's Guise</summary>
 <ul>
@@ -1510,30 +1526,31 @@
 
 </details>
 ## Immortal King
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 to Attack Rating*</li>
 <li>- *50% Chance of Crushing Blow*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+75 to Attack Rating*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+125 to Attack Rating*</li>
 <li>- *Cannot Be Frozen*</li>
 </ul></li>
-<li>#### 5 Partial Set Bonus
+<li><strong>5 Partial Set Bonus</strong>
 <ul>
 <li>- *+200 to Attack Rating*</li>
 <li>- *+3 to Vitality (Based on Character Level)*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +50*</li>
 <li>- *+3  to Barbarian Skill Levels*</li>
@@ -1543,7 +1560,7 @@
 <li>- *50% Chance of Crushing Blow*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Avenger Guard</summary>
 <ul>
@@ -1664,23 +1681,24 @@
 
 </details>
 ## Tal Rasha's Wrappings
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Replenish Life +10*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *65% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+25% Faster Hit Recovery*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +50*</li>
 <li>- *+3 to Sorceress Skill Levels*</li>
@@ -1689,7 +1707,7 @@
 <li>- *+50 Defense vs. Missile*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Mesh Belt</summary>
 <ul>
@@ -1785,19 +1803,20 @@
 
 </details>
 ## Griswold's Legacy
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+20 to Strength*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+30 to Dexterity*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +50*</li>
 <li>- *+3 to Paladin Skill Levels*</li>
@@ -1806,7 +1825,7 @@
 <li>- *+30% Faster Hit Recovery*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Corona</summary>
 <ul>
@@ -1875,20 +1894,21 @@
 
 </details>
 ## Trang-Oul's Avatar
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Regenerate Mana 15%*</li>
 <li>- *+1 to Necromancer Skill Levels*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *Regenerate Mana 15%*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +50*</li>
 <li>- *+3 to Necromancer Skill Levels*</li>
@@ -1898,7 +1918,7 @@
 <li>- *+2 to All Skills*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Bone Visage</summary>
 <ul>
@@ -1991,24 +2011,25 @@
 
 </details>
 ## M'avina's Battle Hymn
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+20 to Strength*</li>
 <li>- *25% Chance of Crushing Blow*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+30 to Dexterity*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *-45% to Enemy Cold Resistance*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +50*</li>
 <li>- *+3 to Amazon Skill Levels*</li>
@@ -2017,7 +2038,7 @@
 <li>- *100% Better Chance of Getting Magic Items*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Diadem</summary>
 <ul>
@@ -2112,27 +2133,28 @@
 
 </details>
 ## The Disciple
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+150 Defense*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *Adds 75-75 Poison Damage Over 75 Seconds*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Strength*</li>
 </ul></li>
-<li>#### 5 Partial Set Bonus
+<li><strong>5 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Dexterity*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +50*</li>
 <li>- *+3 to All Skills*</li>
@@ -2141,7 +2163,7 @@
 <li>- *25 - 10% Chance to cast level 25 - 10 [Skill] on striking*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Amulet</summary>
 <ul>
@@ -2220,20 +2242,21 @@
 
 </details>
 ## Heaven's Brethren
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *10% Life stolen per hit*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *Replenish Life +30*</li>
 <li>- *24.0 +# to Maximum Fire Damage (Based on Character Level)*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +50*</li>
 <li>- *+2 to All Skills*</li>
@@ -2242,7 +2265,7 @@
 <li>- *Damage Reduced by 24%*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Reinforced Mace</summary>
 <ul>
@@ -2302,23 +2325,24 @@
 
 </details>
 ## Orphan's Call
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+35 to Life*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *Attacker Takes Damage of 5*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+100 Defense*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+50 to Life*</li>
 <li>- *+10 to Dexterity*</li>
@@ -2328,7 +2352,7 @@
 <li>- *80% Better Chance of Getting Magic Items*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Winged Helm</summary>
 <ul>
@@ -2385,19 +2409,20 @@
 
 </details>
 ## Hwanin's Majesty
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+100 Defense*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+200 Defense*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *20% Life stolen per hit*</li>
@@ -2405,7 +2430,7 @@
 <li>- *All Resistances +30*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Grand Crown</summary>
 <ul>
@@ -2461,16 +2486,17 @@
 
 </details>
 ## Sazabi's Grand Tribute
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+40% Faster Run/Walk*</li>
 <li>- *Poison Length Reduced by 75%*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +30*</li>
 <li>- *15% Life stolen per hit*</li>
@@ -2479,7 +2505,7 @@
 <li>- *Damage Reduced by 16%*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Cryptic Sword</summary>
 <ul>
@@ -2525,11 +2551,12 @@
 
 </details>
 ## Bul-Kathos' Children
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *Adds 200-200 Fire Damage*</li>
 <li>- *+2 to All Skills*</li>
@@ -2541,7 +2568,7 @@
 <li>- *20% Deadly Strike*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Colossus Blade</summary>
 <ul>
@@ -2572,16 +2599,17 @@
 
 </details>
 ## Cow King's Leathers
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Poison Resist +25%*</li>
 <li>- *+100 Defense*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+100 Maximum Stamina*</li>
 <li>- *+20 to Strength*</li>
@@ -2592,7 +2620,7 @@
 <li>- *+1 to All Skills*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>War Hat</summary>
 <ul>
@@ -2669,16 +2697,17 @@
 
 </details>
 ## Naj's Ancient Set
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+175 Defense*</li>
 <li>- *12 #% Better Chance of Getting Magic Items (Based on Character Level)*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 <li>- *Replenish Life +20*</li>
@@ -2690,7 +2719,7 @@
 <li>- *Increase Maximum Life 12%*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Elder Staff</summary>
 <ul>
@@ -2738,19 +2767,20 @@
 
 </details>
 ## McAuley's Folly
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 Defense*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+75 to Attack Rating*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 <li>- *50% Better Chance of Getting Magic Items*</li>
@@ -2758,7 +2788,7 @@
 <li>- *4% Life stolen per hit*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Cap</summary>
 <ul>
@@ -2812,24 +2842,25 @@
 
 </details>
 ## Heavens Tempest
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+175 Defense*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *12 #% Better Chance of Getting Magic Items (Based on Character Level)*</li>
 <li>- *+3 to Amazon Skill Levels*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *-45% to Enemy Lightning Resistance*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 <li>- *Replenish Life +20*</li>
@@ -2839,7 +2870,7 @@
 <li>- *Increase Maximum Life 12%*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Heavy Gloves</summary>
 <ul>
@@ -2934,23 +2965,24 @@
 
 </details>
 ## Atanea's Flame March
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+20 to Strength*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+30 to Dexterity*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *-45% to Enemy Fire Resistance*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +50*</li>
 <li>- *+3 to Amazon Skill Levels*</li>
@@ -2961,7 +2993,7 @@
 <li>- *+45% to Fire Skill Damage*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Circlet</summary>
 <ul>
@@ -3053,24 +3085,25 @@
 
 </details>
 ## Divine Judgment
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *10% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 <li>- *Monster Magic Immunity is Sundered*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+5% to Maximum Lightning Resist*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *Monster Magic Immunity is Sundered*</li>
 <li>- *+2 to Paladin Skill Levels*</li>
@@ -3078,7 +3111,7 @@
 <li>- *+2 to All Skills*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Quilted Armor</summary>
 <ul>
@@ -3148,19 +3181,20 @@
 
 </details>
 ## Dusk Whisper
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Dexterity*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Strength*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to Assassin Skill Levels*</li>
 <li>- *50% Better Chance of Getting Magic Items*</li>
@@ -3168,7 +3202,7 @@
 <li>- *All Resistances +20*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Hatchet hands</summary>
 <ul>
@@ -3233,19 +3267,20 @@
 
 </details>
 ## Elemental Harmony
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Vitality*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Energy*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to Druid Skill Levels*</li>
 <li>- *50% Better Chance of Getting Magic Items*</li>
@@ -3253,7 +3288,7 @@
 <li>- *All Resistances +30*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Ring</summary>
 <ul>
@@ -3312,19 +3347,20 @@
 
 </details>
 ## Cryptwalker
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Energy*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Dexterity*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to Necromancer Skill Levels*</li>
 <li>- *50% Better Chance of Getting Magic Items*</li>
@@ -3332,7 +3368,7 @@
 <li>- *All Resistances +25*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Zombie Head</summary>
 <ul>
@@ -3395,19 +3431,20 @@
 
 </details>
 ## Elemental Dominion
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+60 to Mana*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+20% Faster Cast Rate*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to Sorceress Skill Levels*</li>
 <li>- *50% Better Chance of Getting Magic Items*</li>
@@ -3416,7 +3453,7 @@
 <li>- *+10% to Lightning Skill Damage*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Sacred Globe</summary>
 <ul>
@@ -3484,19 +3521,20 @@
 
 </details>
 ## Elven Grace
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+15% Increased Attack Speed*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+30 to Life*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to Amazon Skill Levels*</li>
 <li>- *50% Better Chance of Getting Magic Items*</li>
@@ -3504,7 +3542,7 @@
 <li>- *All Resistances +35*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Stag Bow</summary>
 <ul>
@@ -3567,19 +3605,20 @@
 
 </details>
 ## Greyhawk's Legacy
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+8 Life after each Kill*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+4 to Mana after each Kill*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to Paladin Skill Levels*</li>
 <li>- *50% Better Chance of Getting Magic Items*</li>
@@ -3587,7 +3626,7 @@
 <li>- *All Resistances +30*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Plate Mail</summary>
 <ul>
@@ -3649,15 +3688,16 @@
 
 </details>
 ## Silent Predators
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+20% Faster Block Rate*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 <li>- *All Resistances +30*</li>
@@ -3666,7 +3706,7 @@
 <li>- *150% Extra Gold from Monsters*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Bone Shield</summary>
 <ul>
@@ -3738,19 +3778,20 @@
 
 </details>
 ## Winter's Embrace
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *30% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *All Resistances +15*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 <li>- *5% Mana stolen per hit*</li>
@@ -3758,7 +3799,7 @@
 <li>- *+20% Faster Run/Walk*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Circlet</summary>
 <ul>
@@ -3822,19 +3863,20 @@
 
 </details>
 ## Cycle of Seasons
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to all Attributes*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *All Resistances +25*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 <li>- *All Resistances +30*</li>
@@ -3842,7 +3884,7 @@
 <li>- *15 - 6% Chance to cast level 15 - 6 [Skill] when struck*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Ancient Armor</summary>
 <ul>
@@ -3910,27 +3952,28 @@
 
 </details>
 ## Relics of the Forgotten
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+15 to Strength*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+15 to Dexterity*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+15 to Energy*</li>
 </ul></li>
-<li>#### 5 Partial Set Bonus
+<li><strong>5 Partial Set Bonus</strong>
 <ul>
 <li>- *+15 to Vitality*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *All Resistances +40*</li>
@@ -3940,7 +3983,7 @@
 <li>- *Level 4 [Skill] Aura When Equipped*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Breast Plate</summary>
 <ul>
@@ -4036,23 +4079,24 @@
 
 </details>
 ## Insight of the Zealous
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *50% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+20 to Strength*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+20 to Dexterity*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to Paladin Skill Levels*</li>
 <li>- *All Resistances +60*</li>
@@ -4062,7 +4106,7 @@
 <li>- *nan Half Freeze Duration*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Battle Gauntlets</summary>
 <ul>
@@ -4144,19 +4188,20 @@
 
 </details>
 ## Hades' Dominion
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+2 to [Skill] ([Class] only)*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+3 to [Skill] ([Class] only)*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to Necromancer Skill Levels*</li>
 <li>- *+20 Fire Absorb*</li>
@@ -4165,7 +4210,7 @@
 <li>- *50% Better Chance of Getting Magic Items*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Demonhide Armor</summary>
 <ul>
@@ -4244,19 +4289,20 @@
 
 </details>
 ## Darque's Mystique
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+200% Damage to Undead*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+200% Damage to Demons*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2  to Barbarian Skill Levels*</li>
 <li>- *All Resistances +40*</li>
@@ -4265,7 +4311,7 @@
 <li>- *125% Better Chance of Getting Magic Items*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Savage Helmet</summary>
 <ul>
@@ -4333,20 +4379,21 @@
 
 </details>
 ## Havoc's Call
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+3 to [Skill] ([Class] only)*</li>
-<li>- *+3 to [Skill] ([Class] only)*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
-<ul>
 <li>- *+3 to [Skill] ([Class] only)*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
+<ul>
+<li>- *+3 to [Skill] ([Class] only)*</li>
+</ul></li>
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to Druid Skill Levels*</li>
 <li>- *All Resistances +50*</li>
@@ -4355,7 +4402,7 @@
 <li>- *60% Better Chance of Getting Magic Items*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Tigulated Mail</summary>
 <ul>
@@ -4424,27 +4471,28 @@
 
 </details>
 ## Hadriel's Enchantment
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+150 to Attack Rating*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+40% Enhanced Damage*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Dexterity*</li>
 </ul></li>
-<li>#### 5 Partial Set Bonus
+<li><strong>5 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to Dexterity*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to Amazon Skill Levels*</li>
 <li>- *All Resistances +50*</li>
@@ -4453,7 +4501,7 @@
 <li>- *50% Better Chance of Getting Magic Items*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Sharkskin Boots</summary>
 <ul>
@@ -4547,19 +4595,20 @@
 
 </details>
 ## Celestial Refuge
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 to Mana*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *Regenerate Mana 50%*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to Sorceress Skill Levels*</li>
 <li>- *All Resistances +50*</li>
@@ -4568,7 +4617,7 @@
 <li>- *+7 to Mana after each Kill*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Cloudy Sphere</summary>
 <ul>
@@ -4636,19 +4685,20 @@
 
 </details>
 ## Celestial Descent
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+-3% to Experience Gained*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+-5% to Experience Gained*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *All Resistances +25*</li>
@@ -4657,7 +4707,7 @@
 <li>- *+50% Increased Attack Speed*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Ring</summary>
 <ul>
@@ -4715,19 +4765,20 @@
 
 </details>
 ## Volf's Phantom Brigade
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Replenish Life +-1*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *Replenish Life +-2*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *All Resistances +35*</li>
@@ -4736,7 +4787,7 @@
 <li>- *Slain Monsters Rest in Peace*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Grim Shield</summary>
 <ul>
@@ -4805,15 +4856,16 @@
 
 </details>
 ## Salander's Wrath
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+20% Increased Attack Speed*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 <li>- *Adds 25 - 50-25 - 50 Damage*</li>
@@ -4822,7 +4874,7 @@
 <li>- *+20 Life after each Kill*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Partizan</summary>
 <ul>
@@ -4874,15 +4926,16 @@
 
 </details>
 ## Jerhyn's Dragonheart
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *All Resistances +15*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 <li>- *All Resistances +25*</li>
@@ -4890,7 +4943,7 @@
 <li>- *+-15% Faster Run/Walk*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Tigulated Mail</summary>
 <ul>
@@ -4941,23 +4994,24 @@
 
 </details>
 ## Onyx's Cosmic Fury
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *All Resistances +25*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+2% to Experience Gained*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+3 to All Skills*</li>
 <li>- *All Resistances +50*</li>
@@ -4965,7 +5019,7 @@
 <li>- *100% Better Chance of Getting Magic Items*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Myrmidon Greaves</summary>
 <ul>
@@ -5056,30 +5110,31 @@
 
 </details>
 ## The Arcane Spin
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
-<ul>
-<li>- *25% Better Chance of Getting Magic Items*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *25% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
+<ul>
+<li>- *25% Better Chance of Getting Magic Items*</li>
+</ul></li>
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *50% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+4 to All Skills*</li>
 <li>- *All Resistances +50*</li>
 <li>- *+5% to Experience Gained*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Tiara</summary>
 <ul>
@@ -5176,23 +5231,24 @@
 
 </details>
 ## Darkmage's Shadowform
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+10 to all Attributes*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+20 to all Attributes*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+20 to all Attributes*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+4 to All Skills*</li>
 <li>- *All Resistances +50*</li>
@@ -5200,7 +5256,7 @@
 <li>- *100% Better Chance of Getting Magic Items*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Boneweave</summary>
 <ul>
@@ -5293,23 +5349,24 @@
 
 </details>
 ## Chaos Infusion
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+25 to Energy*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+25 to Vitality*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+25 to Dexterity*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+4 to All Skills*</li>
 <li>- *All Resistances +50*</li>
@@ -5318,7 +5375,7 @@
 <li>- *+25 to Strength*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Amulet</summary>
 <ul>
@@ -5411,23 +5468,24 @@
 
 </details>
 ## Aiel's Valor
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+50% Enhanced Damage*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+2% to Experience Gained*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+3 to All Skills*</li>
 <li>- *All Resistances +50*</li>
@@ -5436,7 +5494,7 @@
 <li>- *+100% Enhanced Damage*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Matriarchal Javelins</summary>
 <ul>
@@ -5524,19 +5582,20 @@
 
 </details>
 ## Path of Nefarius
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Replenish Life +-3*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+-10% to Experience Gained*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+5 to All Skills*</li>
 <li>- *All Resistances +100*</li>
@@ -5545,7 +5604,7 @@
 <li>- *Slain Monsters Rest in Peace*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Thresher</summary>
 <ul>
@@ -5611,15 +5670,16 @@
 
 </details>
 ## The Dark Weave
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+20 to all Attributes*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *All Resistances +25*</li>
@@ -5628,7 +5688,7 @@
 <li>- *Adds 300 - 500-300 - 500 Fire Damage*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Lacquered Plate</summary>
 <ul>
@@ -5677,25 +5737,26 @@
 
 </details>
 ## Monarch's Dominion
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 to Life*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 to Mana*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +25*</li>
 <li>- *+1 to All Skills*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Battle Belt</summary>
 <ul>
@@ -5800,34 +5861,35 @@
 
 </details>
 ## Char's Twilight Path
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
-<ul>
-<li>- *25% Better Chance of Getting Magic Items*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *25% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *25% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 5 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *25% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>5 Partial Set Bonus</strong>
+<ul>
+<li>- *25% Better Chance of Getting Magic Items*</li>
+</ul></li>
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *200% Better Chance of Getting Magic Items*</li>
 <li>- *+1 to All Skills*</li>
 <li>- *All Resistances +35*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Dusk Shroud</summary>
 <ul>
@@ -5849,19 +5911,20 @@
 
 </details>
 ## Zhoulomcrist's Curse
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Replenish Life +5*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *Regenerate Mana 50%*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+3 to All Skills*</li>
 <li>- *Damage Reduced by 30%*</li>
@@ -5869,7 +5932,7 @@
 <li>- *All Resistances +50*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>War Hat</summary>
 <ul>
@@ -5940,27 +6003,28 @@
 
 </details>
 ## Blood Warlord's Arsenal
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+2% to Experience Gained*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *All Resistances +20*</li>
 </ul></li>
-<li>#### 5 Partial Set Bonus
+<li><strong>5 Partial Set Bonus</strong>
 <ul>
 <li>- *50% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *50% Better Chance of Getting Magic Items*</li>
@@ -5968,7 +6032,7 @@
 <li>- *200% Extra Gold from Monsters*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Gauntlets</summary>
 <ul>
@@ -6080,23 +6144,24 @@
 
 </details>
 ## Necrotic Mastery
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
-<ul>
-<li>- *+1 to Necromancer Skill Levels*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to Necromancer Skill Levels*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to Necromancer Skill Levels*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
+<ul>
+<li>- *+1 to Necromancer Skill Levels*</li>
+</ul></li>
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +30*</li>
 <li>- *5 - 10% Chance to cast level 5 - 10 [Skill] when struck*</li>
@@ -6105,7 +6170,7 @@
 <li>- *+3 to [Skill] ([Class] only)*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Demonhide Sash</summary>
 <ul>
@@ -6187,19 +6252,20 @@
 
 </details>
 ## Marhawkman's Guise
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
-<ul>
-<li>- *+1 to All Skills*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
+<ul>
+<li>- *+1 to All Skills*</li>
+</ul></li>
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *100 - 2% Chance to cast level 100 - 2 [Skill] when struck*</li>
 <li>- *8 - 12% Chance to cast level 8 - 12 [Skill] on striking*</li>
@@ -6208,7 +6274,7 @@
 <li>- *8% Mana stolen per hit*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Vampirebone Gloves</summary>
 <ul>
@@ -6272,15 +6338,16 @@
 
 </details>
 ## Ethereal Guardians
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+100% Enhanced Damage*</li>
 <li>- *50% Better Chance of Getting Magic Items*</li>
@@ -6289,7 +6356,7 @@
 <li>- *Slows Target by 15%*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Ghost Armor</summary>
 <ul>
@@ -6352,15 +6419,16 @@
 
 </details>
 ## Serpent's Wisdom
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+20 to Dexterity*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *200% Extra Gold from Monsters*</li>
 <li>- *100% Better Chance of Getting Magic Items*</li>
@@ -6370,7 +6438,7 @@
 <li>- *15% Increased Chance of Blocking*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Serpentskin</summary>
 <ul>
@@ -6416,11 +6484,12 @@
 
 </details>
 ## Mallet of Legends
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *Slain Monsters Rest in Peace*</li>
@@ -6428,7 +6497,7 @@
 <li>- *Adds 200 - 250-200 - 250 Cold Damage*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Demonhide Armor</summary>
 <ul>
@@ -6478,27 +6547,28 @@
 
 </details>
 ## Dimensional Journey
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *35% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *65% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 5 Partial Set Bonus
+<li><strong>5 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *25 #% Extra Gold from Monsters (Based on Character Level)*</li>
 <li>- *All Resistances +40*</li>
@@ -6506,7 +6576,7 @@
 <li>- *+40 to Maximum Damage*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Trellised Armor</summary>
 <ul>
@@ -6604,23 +6674,24 @@
 
 </details>
 ## Dragon's Essence
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+20% Enhanced Damage*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+30% Enhanced Damage*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+50% Enhanced Damage*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 <li>- *12.0 #% Better Chance of Getting Magic Items (Based on Character Level)*</li>
@@ -6630,7 +6701,7 @@
 <li>- *All Resistances +35*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Tigulated Mail</summary>
 <ul>
@@ -6706,30 +6777,31 @@
 
 </details>
 ## Grim Conquest
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
-<ul>
-<li>- *+1 to All Skills*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
+<ul>
+<li>- *+1 to All Skills*</li>
+</ul></li>
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *Adds 1 - 300-1 - 300 Lightning Damage*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+25% to Experience Gained*</li>
 <li>- *20.0 #% Better Chance of Getting Magic Items (Based on Character Level)*</li>
 <li>- *40 #% Extra Gold from Monsters (Based on Character Level)*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Mesh Armor</summary>
 <ul>
@@ -6810,15 +6882,16 @@
 
 </details>
 ## Siege of the Wyrm
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *300% Better Chance of Getting Magic Items*</li>
 <li>- *Adds 25 - 50-25 - 50 Damage*</li>
@@ -6826,7 +6899,7 @@
 <li>- *Piercing Attack*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Russet Armor</summary>
 <ul>
@@ -6876,26 +6949,27 @@
 
 </details>
 ## Bonecraft Mystique
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+15 to Energy*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+15 to Vitality*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+3 to All Skills*</li>
 <li>- *25% Bonus to Attack Rating*</li>
 <li>- *+30% Faster Cast Rate*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Templar Coat</summary>
 <ul>
@@ -6954,26 +7028,27 @@
 
 </details>
 ## Winged Warrior
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
-<ul>
-<li>- *+1 to All Skills*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
+<ul>
+<li>- *+1 to All Skills*</li>
+</ul></li>
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *150% Better Chance of Getting Magic Items*</li>
 <li>- *+100 to Life*</li>
 <li>- *+50 to Mana*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Sharktooth Armor</summary>
 <ul>
@@ -7041,29 +7116,30 @@
 
 </details>
 ## Inferno's Reach
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+2% to Experience Gained*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +50*</li>
 <li>- *Damage Reduced by 50%*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Embossed Armor</summary>
 <ul>
@@ -7143,11 +7219,12 @@
 
 </details>
 ## Chaos of the Stygian
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *+350 to Attack Rating*</li>
@@ -7155,7 +7232,7 @@
 <li>- *+5 to [Skill] ([Class] only)*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Chaos Armor</summary>
 <ul>
@@ -7202,23 +7279,24 @@
 
 </details>
 ## Ogre's Might
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
-<ul>
-<li>- *+1 to All Skills*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
+<ul>
+<li>- *+1 to All Skills*</li>
+</ul></li>
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+5 to All Skills*</li>
 <li>- *+25 to all Attributes*</li>
@@ -7227,7 +7305,7 @@
 <li>- *125% Extra Gold from Monsters*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Ornate Plate</summary>
 <ul>
@@ -7285,23 +7363,24 @@
 
 </details>
 ## Mage's War Gear
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
-<ul>
-<li>- *All Resistances +25*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *All Resistances +25*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
+<ul>
+<li>- *All Resistances +25*</li>
+</ul></li>
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *Damage Reduced by 25%*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+4 to All Skills*</li>
 <li>- *75% Better Chance of Getting Magic Items*</li>
@@ -7310,7 +7389,7 @@
 <li>- *+5 to Mana after each Kill*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Mage Plate</summary>
 <ul>
@@ -7379,27 +7458,28 @@
 
 </details>
 ## Night's Cleaver
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
-<ul>
-<li>- *25% Better Chance of Getting Magic Items*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *25% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *25% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 5 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *25% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>5 Partial Set Bonus</strong>
+<ul>
+<li>- *25% Better Chance of Getting Magic Items*</li>
+</ul></li>
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+3 to All Skills*</li>
 <li>- *100% Extra Gold from Monsters*</li>
@@ -7407,7 +7487,7 @@
 <li>- *+50% Enhanced Damage*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Dusk Shroud</summary>
 <ul>
@@ -7502,23 +7582,24 @@
 
 </details>
 ## Wyrm's Fury
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *All Resistances +1 - 15*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *All Resistances +1 - 20*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *All Resistances +10 - 40*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *50% Better Chance of Getting Magic Items*</li>
@@ -7527,7 +7608,7 @@
 <li>- *+20 Lightning Absorb*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Wyrmhide</summary>
 <ul>
@@ -7608,19 +7689,20 @@
 
 </details>
 ## Crystal Vanguard
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+15% Faster Hit Recovery*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+25% Faster Hit Recovery*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *All Resistances +40*</li>
@@ -7628,7 +7710,7 @@
 <li>- *6 #% Deadly Strike (Based on Character Level)*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Diamond Mail</summary>
 <ul>
@@ -7709,26 +7791,27 @@
 
 </details>
 ## Spineguard Bastion
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *20% Deadly Strike*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *20% Chance of Crushing Blow*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *24.0 +# to Life (Based on Character Level)*</li>
 <li>- *12 +# to Mana (Based on Character Level)*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Boneweave</summary>
 <ul>
@@ -7800,19 +7883,20 @@
 
 </details>
 ## Ancient's Guard
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+1 to All Skills*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *+50 to Life*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *75% Better Chance of Getting Magic Items*</li>
 <li>- *All Resistances +30*</li>
@@ -7822,7 +7906,7 @@
 <li>- *100 - 9% Chance to cast level 100 - 9 [Skill] when struck*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Great Haberk</summary>
 <ul>
@@ -7884,19 +7968,20 @@
 
 </details>
 ## Infernal Might
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
-<ul>
-<li>- *+10% Increased Attack Speed*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+10% Increased Attack Speed*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
+<ul>
+<li>- *+10% Increased Attack Speed*</li>
+</ul></li>
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *+25 Fire Absorb*</li>
@@ -7905,7 +7990,7 @@
 <li>- *Poison Length Reduced by 70%*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Balrog Skin</summary>
 <ul>
@@ -7986,23 +8071,24 @@
 
 </details>
 ## Netherbane Ward
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
-<ul>
-<li>- *+20% Faster Hit Recovery*</li>
-</ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+20% Faster Hit Recovery*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
+<ul>
+<li>- *+20% Faster Hit Recovery*</li>
+</ul></li>
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *+30% Faster Block Rate*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *15% Increased Chance of Blocking*</li>
@@ -8011,7 +8097,7 @@
 <li>- *All Resistances +50*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Hellforge Plate</summary>
 <ul>
@@ -8098,19 +8184,20 @@
 
 </details>
 ## Leviathan's Clasp
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Half Freeze Duration*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *25% Deadly Strike*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 <li>- *66% Chance of Crushing Blow*</li>
@@ -8118,7 +8205,7 @@
 <li>- *Adds 25 - 50-25 - 50 Damage*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Kraken Shell</summary>
 <ul>
@@ -8179,34 +8266,35 @@
 
 </details>
 ## Lacquered Legacy
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *20% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 3 Partial Set Bonus
+<li><strong>3 Partial Set Bonus</strong>
 <ul>
 <li>- *25% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 4 Partial Set Bonus
+<li><strong>4 Partial Set Bonus</strong>
 <ul>
 <li>- *45% Better Chance of Getting Magic Items*</li>
 </ul></li>
-<li>#### 5 Partial Set Bonus
+<li><strong>5 Partial Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *All Resistances +40*</li>
 <li>- *Replenish Life +20*</li>
 <li>- *Slain Monsters Rest in Peace*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Lacquered Plate</summary>
 <ul>
@@ -8308,15 +8396,16 @@
 
 </details>
 ## Shadow's Enigma
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *+2 to All Skills*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *Piercing Attack*</li>
 <li>- *13 - 31% Chance to cast level 13 - 31 [Skill] when struck*</li>
@@ -8326,7 +8415,7 @@
 <li>- *55% Chance of Open Wounds*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Shadow Plate</summary>
 <ul>
@@ -8388,15 +8477,16 @@
 
 </details>
 ## Elemental Circle
-<details><summary>Set Details</summary>
 
-### Set Bonuses
+<details><summary><strong>Set Details</strong></summary>
+
+<strong>Set Bonuses</strong>
 <ul>
-<li>#### 2 Partial Set Bonus
+<li><strong>2 Partial Set Bonus</strong>
 <ul>
 <li>- *Replenish Life +-15*</li>
 </ul></li>
-<li>#### Full Set Bonus
+<li><strong>Full Set Bonus</strong>
 <ul>
 <li>- *Replenish Life +-45*</li>
 <li>- *+-90% to Experience Gained*</li>
@@ -8405,7 +8495,7 @@
 <li>- *+10 to All Skills*</li>
 </ul></li>
 </ul>
-### Set Items
+<strong>Set Items</strong>
 <ul>
 <li><details><summary>Ring</summary>
 <ul>
@@ -8461,3 +8551,5 @@
 </ul>
 
 </details>
+
+
