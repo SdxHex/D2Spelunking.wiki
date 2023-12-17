@@ -98,23 +98,54 @@
 </details>
 
 
-<center>**Act 3: The Infernal Gate**</center>
 
-| Location            | Normal | Nightmare | Hell |
-|---------------------|-------:|----------:|-----:|
-| Spider Forest        |     35 |        79 |   94 |
-| Great Marsh          |     35 |        80 |   94 |
-| Flayer Jungle        |     37 |        80 |   94 |
-| Lower Kurast         |     38 |        85 |   94 |
-| Kurast Bazaar        |     38 |        81 |   94 |
-| Kurast Causeway      |     42 |        81 |   94 |
-| Travincal            |     42 |        82 |   94 |
-| Arachnid Lair        |     35 |        85 |   94 |
-| Swampy Pit           |     42 |        85 |   94 |
-| Sewers               |     35 |        85 |   94 |
-| Ruined Temple        |     42 |        85 |   94 |
-| Durance of Hate      |     51 |        83 |   94 |
-| ____________________|________|___________|_____|
+
+<details>
+<summary><center>**Act 3: The Infernal Gate**</center></summary>
+
+| Location                   | Normal | Nightmare | Hell  |
+|----------------------------|-------:|----------:|-------:|
+| Act 3 - Jungle 1           |       |           |        |
+| Spider Forest               |      35 |        79 |   79   |
+| Great Marsh                 |      35 |        80 |   80   |
+| Flayer Jungle               |      37 |        80 |   80   |
+| Act 3 - Kurast 1           |       |           |        |
+| Lower Kurast                |      38 |        80 |   80   |
+| Kurast Bazaar               |      38 |        81 |   81   |
+| Upper Kurast                |      38 |        81 |   81   |
+| Kurast Causeway             |      42 |        81 |   81   |
+| Act 3 - Travincal           |       |           |        |
+| Travincal                   |      42 |        82 |   82   |
+| Act 3 - Spider 1           |       |           |        |
+| Arachnid Lair               |      35 |        85 |   85   |
+| Spider Cavern               |      35 |        79 |   79   |
+| Act 3 - Dungeon 1 A        |       |           |        |
+| Swampy Pit Level 1         |      42 |        85 |   85   |
+| Swampy Pit Level 2         |      42 |        85 |   85   |
+| Act 3 - Dungeon 2 A        |       |           |        |
+| Flayer Dungeon Level 1     |      35 |        81 |   81   |
+| Flayer Dungeon Level 2     |      35 |        82 |   82   |
+| Act 3 - Dungeon 1 Treasure |       |           |        |
+| Swampy Pit Level 3         |      42 |        85 |   85   |
+| Act 3 - Dungeon 2 Treasure |       |           |        |
+| Flayer Dungeon Level 3     |      35 |        83 |   83   |
+| Act 3 - Sewer 1            |       |           |        |
+| Sewers Level 1             |      35 |        85 |   85   |
+| Sewers Level 2             |      35 |        85 |   85   |
+| Act 3 - Temple 1           |       |           |        |
+| Ruined Temple               |      42 |        85 |   85   |
+| Disused Fane                |      42 |        85 |   85   |
+| Forgotten Reliquary         |      42 |        85 |   85   |
+| Forgotten Temple            |      42 |        85 |   85   |
+| Ruined Fane                |      42 |        85 |   85   |
+| Disused Reliquary           |      42 |        85 |   85   |
+| Act 3 - Mephisto 1         |       |           |        |
+| Durance of Hate Level 1    |      51 |        83 |  101   |
+| Durance of Hate Level 2    |      51 |        83 |  101   |
+| Durance of Hate Level 3    |      51 |        83 |  101   |
+| ____________________       | ______ | _________ | ______ |
+
+</details>
 
 <center>**Act 4: The Harrowing**</center>
 
