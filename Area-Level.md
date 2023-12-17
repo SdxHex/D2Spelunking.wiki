@@ -147,45 +147,23 @@
 
 </details>
 
-<center>**Act 4: The Harrowing**</center>
 
-| Location            | Normal | Nightmare | Hell  |
-|---------------------|-------:|----------:|------:|
-| Outer Steppes       |     54 |        82 |   125 |
-| Plains of Despair   |     54 |        83 |   125 |
-| City of the Damned  |     54 |        84 |   125 |
-| River of Flame      |     54 |        85 |   125 |
-| The Chaos Sanctuary |     54 |        85 |   125 |
-| ____________________|________|___________|______|
+<details>
+<summary><center>**Act 4: The Harrowing**</center></summary>
+
+| Location                   | Normal | Nightmare | Hell  |
+|----------------------------|-------:|----------:|-------:|
+| Act 4 - Mesa 1             |       |           |        |
+| Outer Steppes               |      54 |        82 |   82   |
+| Plains of Despair           |      54 |        83 |  102   |
+| City of the Damned         |      54 |        84 |  104   |
+| Act 4 - Lava 1             |       |           |        |
+| River of Flame              |      54 |        85 |  105   |
+| Act 4 - Diablo 1           |       |           |        |
+| The Chaos Sanctuary         |      54 |        85 |  110   |
+| ____________________       | ______ | _________ | ______ |
+
+</details>
 
 
 <center>**Act 5: Lord of Destruction**</center>
-
-| Location            | Normal | Nightmare | Hell  |
-|---------------------|-------:|----------:|------:|
-| Bloody Foothills    |     55 |        80 |   135 |
-| Frigid Highlands    |     55 |        81 |   135 |
-| Arreat Plateau      |     55 |        81 |   135 |
-| Crystalline Passage |     55 |        82 |   135 |
-| Frozen River        |     51 |        83 |   135 |
-| Glacial Trail       |     51 |        83 |   135 |
-| Drifter Cavern      |     51 |        85 |   135 |
-| Frozen Tundra       |     51 |        81 |   135 |
-| The Ancients' Way   |     51 |        82 |   135 |
-| Icy Cellar          |     51 |        85 |   135 |
-| Arreat Summit       |     51 |        87 |   135 |
-| Nihlathak's Temple  |     65 |        83 |   135 |
-| Halls of Anguish    |     65 |        83 |   135 |
-| Halls of Pain       |     65 |        84 |   135 |
-| Halls of Vaught     |     65 |        84 |   135 |
-| Abaddon             |     65 |        85 |   135 |
-| Pit of Acheron      |     65 |        85 |   135 |
-| Infernal Pit        |     65 |        85 |   135 |
-| Worldstone Keep     |     65 |        85 |   150 |
-| Throne of Destruction|    65 |        85 |   150 |
-| Worldstone Chamber  |     65 |        85 |   135 |
-| Matron's Den        |     50 |        83 |   135 |
-| Forgotten Sands     |     50 |        83 |   135 |
-| Furnace of Pain     |     50 |        83 |   135 |
-| Tristram            |     50 |        83 |   135 |
-| ____________________|________|___________|______|
