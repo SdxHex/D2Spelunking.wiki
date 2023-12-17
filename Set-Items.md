@@ -1,4 +1,3 @@
-D:\conda\envs\d2\python.exe D:\Python\app\app.py 
 # Set Items
 
 ## Civerb's Vestments
@@ -6828,6 +6827,3 @@ D:\conda\envs\d2\python.exe D:\Python\app\app.py
 
 </details>
 
-
-
-Process finished with exit code 0
