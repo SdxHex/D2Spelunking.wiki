@@ -10,11 +10,11 @@
 <ul>
 <li>Full Set Bonus
 <ul>
-<li>- 15 +# to Strength</li>
+<li>- 15 + to Strength</li>
 <li>- 200 +% Damage to Undead</li>
 <li>- 25 Lightning Resist +%</li>
 <li>- 25 % Bonus to Attack Rating</li>
-<li>- 50 +# Defense</li>
+<li>- 50 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -30,13 +30,13 @@
 <li>- LvlReq: 9.0</li>
 <li>- Properties:
 <ul>
-<li>15 +# Defense</li>
+<li>15 + Defense</li>
 <li>15 % Increased Chance of Blocking</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>21 - 22 +# to Mana</li>
+<li>21 - 22 + to Mana</li>
 <li>25 - 26 Poison Resist +%</li>
 </ul>
 </li>
@@ -50,13 +50,13 @@
 <li>- Properties:
 <ul>
 <li>40 Regenerate Mana %</li>
-<li>4 Replenish Life +#</li>
+<li>4 Replenish Life +</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>25 Cold Resist +%</li>
-<li>25 +# Defense</li>
+<li>25 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -68,13 +68,13 @@
 <li>- LvlReq: 9.0</li>
 <li>- Properties:
 <ul>
-<li>75 +# to Attack Rating</li>
-<li>17 - 23 +# to Maximum Damage</li>
+<li>75 + to Attack Rating</li>
+<li>17 - 23 + to Maximum Damage</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+<li>nan - nan + to Maximum Damage (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -99,7 +99,7 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 5 +# to Maximum Damage</li>
+<li>- 5 + to Maximum Damage</li>
 <li>- 1 Cannot Be Frozen</li>
 <li>- 25 Lightning Resist +%</li>
 </ul>
@@ -123,7 +123,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>nan - nan + to Attack Rating (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -136,12 +136,12 @@
 <li>- Properties:
 <ul>
 <li>2 Damage Reduced by #</li>
-<li>10 +# to Strength</li>
+<li>10 + to Strength</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -154,12 +154,12 @@
 <li>- Properties:
 <ul>
 <li>20 Cold Resist +%</li>
-<li>20 +# to Life</li>
+<li>20 + to Life</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -179,12 +179,12 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 50 +# Defense</li>
+<li>- 50 + Defense</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 +# Defense</li>
+<li>- 50 + Defense</li>
 <li>- 6 % Mana stolen per hit</li>
 <li>- 35 % Chance of Crushing Blow</li>
 <li>- 20 +% Increased Attack Speed</li>
@@ -209,7 +209,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+<li>nan - nan + to Maximum Damage (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -221,13 +221,13 @@
 <li>- LvlReq: 4.0</li>
 <li>- Properties:
 <ul>
-<li>17 +# Defense</li>
+<li>17 + Defense</li>
 <li>75 Poison Length Reduced by %</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 All Resistances +#</li>
+<li>15 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -245,7 +245,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>nan - nan + to Attack Rating (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -265,7 +265,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 50 +# Defense</li>
+<li>- 50 + Defense</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -276,12 +276,12 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 20 All Resistances +#</li>
+<li>- 20 All Resistances +</li>
 <li>- 10 +% to Maximum Fire Resist</li>
 <li>- 10 +% to Maximum Cold Resist</li>
 <li>- 10 +% to Maximum Lightning Resist</li>
 <li>- 10 +% to Maximum Poison Resist</li>
-<li>- 15 +# to Dexterity</li>
+<li>- 15 + to Dexterity</li>
 </ul>
 </li>
 </ul>
@@ -303,7 +303,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 All Resistances +#</li>
+<li>15 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -339,7 +339,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -351,13 +351,13 @@
 <li>- LvlReq: 15.0</li>
 <li>- Properties:
 <ul>
-<li>25 +# Defense</li>
-<li>5 +# to Minimum Damage</li>
+<li>25 + Defense</li>
+<li>5 + to Minimum Damage</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 +# to Dexterity</li>
+<li>10 + to Dexterity</li>
 </ul>
 </li>
 </ul>
@@ -377,18 +377,18 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 10 +# to Strength</li>
+<li>- 10 + to Strength</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 10 +# to Dexterity</li>
+<li>- 10 + to Dexterity</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
 <li>- 5 % Life stolen per hit</li>
-<li>- 10 All Resistances +#</li>
+<li>- 10 All Resistances +</li>
 <li>- 35 % Bonus to Attack Rating</li>
 <li>- 30 % Increased Chance of Blocking</li>
 <li>- 20 +% Faster Run/Walk</li>
@@ -407,13 +407,13 @@
 <li>- LvlReq: 8.0</li>
 <li>- Properties:
 <ul>
-<li>10 +# to Minimum Damage</li>
+<li>10 + to Minimum Damage</li>
 <li>20 +% Increased Attack Speed</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>nan - nan + to Attack Rating (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -425,13 +425,13 @@
 <li>- LvlReq: 8.0</li>
 <li>- Properties:
 <ul>
-<li>40 +# Defense</li>
+<li>40 + Defense</li>
 <li>4 Attacker Takes Lightning Damage of #</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>8 All Resistances +#</li>
+<li>8 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -443,13 +443,13 @@
 <li>- LvlReq: 8.0</li>
 <li>- Properties:
 <ul>
-<li>40 +# Defense</li>
+<li>40 + Defense</li>
 <li>2 Magic Damage Reduced by #</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -461,13 +461,13 @@
 <li>- LvlReq: 8.0</li>
 <li>- Properties:
 <ul>
-<li>6 +# to Dexterity</li>
+<li>6 + to Dexterity</li>
 <li>2 Damage Reduced by #</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>8 All Resistances +#</li>
+<li>8 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -487,21 +487,21 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 75 +# to Attack Rating</li>
+<li>- 75 + to Attack Rating</li>
 <li>- 7 % Mana stolen per hit</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 15 +# to Dexterity</li>
+<li>- 15 + to Dexterity</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- nan - nan +# to Maximum Cold Damage (Based on Character Level)</li>
-<li>- 1 Freezes Target +#</li>
+<li>- nan - nan + to Maximum Cold Damage (Based on Character Level)</li>
+<li>- 1 Freezes Target +</li>
 <li>- 50 Piercing Attack</li>
-<li>- 10 +# to Strength</li>
+<li>- 10 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -517,13 +517,13 @@
 <li>- LvlReq: 14.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to Minimum Lightning Damage</li>
-<li>20 +# to Maximum Lightning Damage</li>
+<li>1 + to Minimum Lightning Damage</li>
+<li>20 + to Maximum Lightning Damage</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>nan - nan + to Attack Rating (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -535,13 +535,13 @@
 <li>- LvlReq: 14.0</li>
 <li>- Properties:
 <ul>
-<li>150 +# Maximum Stamina</li>
+<li>150 + Maximum Stamina</li>
 <li>30 +% Faster Run/Walk</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>8 All Resistances +#</li>
+<li>8 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -553,14 +553,14 @@
 <li>- LvlReq: 14.0</li>
 <li>- Properties:
 <ul>
-<li>50 +# Defense</li>
-<li>11 +# to Dexterity</li>
+<li>50 + Defense</li>
+<li>11 + to Dexterity</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>24 Fire Resist +%</li>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -572,7 +572,7 @@
 <li>- LvlReq: 14.0</li>
 <li>- Properties:
 <ul>
-<li>15 +# to Life</li>
+<li>15 + to Life</li>
 <li>20 Cold Resist +%</li>
 </ul>
 </li>
@@ -598,20 +598,20 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 75 +# to Attack Rating</li>
-<li>- nan - nan +# to Maximum Lightning Damage (Based on Character Level)</li>
+<li>- 75 + to Attack Rating</li>
+<li>- nan - nan + to Maximum Lightning Damage (Based on Character Level)</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 125 +# to Attack Rating</li>
+<li>- 125 + to Attack Rating</li>
 <li>- 1 Cannot Be Frozen</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
 <li>- 8 % Life stolen per hit</li>
-<li>- 2 +# to Paladin Skill Levels</li>
+<li>- 2 + to Paladin Skill Levels</li>
 <li>- 10 % Mana stolen per hit</li>
 <li>- 15 Poison Resist +%</li>
 </ul>
@@ -630,12 +630,12 @@
 <li>- Properties:
 <ul>
 <li>20 % Better Chance of Getting Magic Items</li>
-<li>25 +# Defense</li>
+<li>25 + Defense</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Life</li>
+<li>50 + to Life</li>
 <li>50 +% Enhanced Defense</li>
 </ul>
 </li>
@@ -648,9 +648,9 @@
 <li>- LvlReq: 17.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to Paladin Skill Levels</li>
+<li>1 + to Paladin Skill Levels</li>
 <li>50 +% Enhanced Damage</li>
-<li>2 +# to Light Radius</li>
+<li>2 + to Light Radius</li>
 </ul>
 </li>
 </ul>
@@ -662,8 +662,8 @@
 <li>- LvlReq: 17.0</li>
 <li>- Properties:
 <ul>
-<li>15 +# to Life</li>
-<li>15 +# to Mana</li>
+<li>15 + to Life</li>
+<li>15 + to Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -717,11 +717,11 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 60 +# to Attack Rating</li>
+<li>- 60 + to Attack Rating</li>
 <li>- 3 Magic Damage Reduced by #</li>
-<li>- 25 All Resistances +#</li>
+<li>- 25 All Resistances +</li>
 <li>- 10 +% Faster Cast Rate</li>
-<li>- 20 +# to Mana</li>
+<li>- 20 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -737,14 +737,14 @@
 <li>- LvlReq: 11.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to Fire Skills</li>
-<li>10 +# to Maximum Fire Damage</li>
+<li>1 + to Fire Skills</li>
+<li>10 + to Maximum Fire Damage</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Mana</li>
-<li>10 All Resistances +#</li>
+<li>50 + to Mana</li>
+<li>10 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -756,7 +756,7 @@
 <li>- LvlReq: 11.0</li>
 <li>- Properties:
 <ul>
-<li>15 +# Defense</li>
+<li>15 + Defense</li>
 <li>-50 Requirements -%</li>
 </ul>
 </li>
@@ -775,13 +775,13 @@
 <li>- LvlReq: 11.0</li>
 <li>- Properties:
 <ul>
-<li>20 +# to Mana</li>
+<li>20 + to Mana</li>
 <li>25 Cold Resist +%</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -799,7 +799,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Attack Rating</li>
+<li>50 + to Attack Rating</li>
 <li>25 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -818,7 +818,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 +# to Strength</li>
+<li>10 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -849,7 +849,7 @@
 <li>Full Set Bonus
 <ul>
 <li>- 75 % Extra Gold from Monsters</li>
-<li>- 10 All Resistances +#</li>
+<li>- 10 All Resistances +</li>
 <li>- 35 Slows Target by %</li>
 <li>- 5 % Mana stolen per hit</li>
 </ul>
@@ -867,13 +867,13 @@
 <li>- LvlReq: 20.0</li>
 <li>- Properties:
 <ul>
-<li>75 +# to Attack Rating</li>
+<li>75 + to Attack Rating</li>
 <li>80 +% Enhanced Damage</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>20 +# to Mana</li>
+<li>20 + to Mana</li>
 <li>20 +% Increased Attack Speed</li>
 </ul>
 </li>
@@ -886,13 +886,13 @@
 <li>- LvlReq: 20.0</li>
 <li>- Properties:
 <ul>
-<li>40 +# to Life</li>
-<li>15 +# to Strength</li>
+<li>40 + to Life</li>
+<li>15 + to Strength</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -905,13 +905,13 @@
 <li>- Properties:
 <ul>
 <li>25 Heal Stamina Plus %</li>
-<li>10 +# to Dexterity</li>
+<li>10 + to Dexterity</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>30 +% Faster Run/Walk</li>
-<li>10 +# to Strength</li>
+<li>10 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -930,7 +930,7 @@
 <li>- Additional Properties:
 <ul>
 <li>78 % Better Chance of Getting Magic Items</li>
-<li>60 +# to Attack Rating</li>
+<li>60 + to Attack Rating</li>
 </ul>
 </li>
 </ul>
@@ -943,12 +943,12 @@
 <li>- Properties:
 <ul>
 <li>10 +% Enhanced Damage</li>
-<li>40 +# to Attack Rating</li>
+<li>40 + to Attack Rating</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 All Resistances +#</li>
+<li>10 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -973,7 +973,7 @@
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 100 +# Defense</li>
+<li>- 100 + Defense</li>
 </ul>
 </li>
 <li>Full Set Bonus
@@ -981,8 +981,8 @@
 <li>- 12 Fire Resist +%</li>
 <li>- 12 Attacker Takes Damage of #</li>
 <li>- 7 Damage Reduced by #</li>
-<li>- 24 +# to Maximum Fire Damage</li>
-<li>- 20 +# to Mana</li>
+<li>- 24 + to Maximum Fire Damage</li>
+<li>- 20 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -998,8 +998,8 @@
 <li>- LvlReq: 6.0</li>
 <li>- Properties:
 <ul>
-<li>10 +# to Strength</li>
-<li>20 +# to Attack Rating</li>
+<li>10 + to Strength</li>
+<li>20 + to Attack Rating</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -1016,13 +1016,13 @@
 <li>- LvlReq: 6.0</li>
 <li>- Properties:
 <ul>
-<li>30 +# to Mana</li>
-<li>25 +# Defense</li>
+<li>30 + to Mana</li>
+<li>25 + Defense</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>nan - nan + to Attack Rating (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -1058,7 +1058,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Attack Rating</li>
+<li>50 + to Attack Rating</li>
 <li>50 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -1072,12 +1072,12 @@
 <li>- Properties:
 <ul>
 <li>20 Fire Resist +%</li>
-<li>20 +# to Life</li>
+<li>20 + to Life</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -1089,7 +1089,7 @@
 <li>- LvlReq: 6.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>20 % Increased Chance of Blocking</li>
 </ul>
 </li>
@@ -1115,13 +1115,13 @@
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 10 +# to Mana</li>
+<li>- 10 + to Mana</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
 <li>- 20 % Bonus to Attack Rating</li>
-<li>- 1 +# to Necromancer Skill Levels</li>
+<li>- 1 + to Necromancer Skill Levels</li>
 <li>- 20 % Chance of Open Wounds</li>
 <li>- 6 % Mana stolen per hit</li>
 <li>- 20 Increase Maximum Mana %</li>
@@ -1141,13 +1141,13 @@
 <li>- LvlReq: 5.0</li>
 <li>- Properties:
 <ul>
-<li>10 All Resistances +#</li>
+<li>10 All Resistances +</li>
 <li>20 % Damage Taken Goes To Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -1159,13 +1159,13 @@
 <li>- LvlReq: 5.0</li>
 <li>- Properties:
 <ul>
-<li>8 +# to Minimum Damage</li>
-<li>1 +# to Necromancer Skill Levels</li>
+<li>8 + to Minimum Damage</li>
+<li>1 + to Necromancer Skill Levels</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>nan - nan + to Attack Rating (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -1177,8 +1177,8 @@
 <li>- LvlReq: 5.0</li>
 <li>- Properties:
 <ul>
-<li>25 +# Defense</li>
-<li>20 +# to Life</li>
+<li>25 + Defense</li>
+<li>20 + to Life</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -1204,15 +1204,15 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 50 +# to Life</li>
+<li>- 50 + to Life</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
 <li>- 75 Poison Length Reduced by %</li>
-<li>- 16 +# to Minimum Poison Damage</li>
-<li>- 32 +# to Maximum Poison Damage</li>
-<li>- 75 +# Defense</li>
+<li>- 16 + to Minimum Poison Damage</li>
+<li>- 32 + to Maximum Poison Damage</li>
+<li>- 75 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -1228,13 +1228,13 @@
 <li>- LvlReq: 3.0</li>
 <li>- Properties:
 <ul>
-<li>15 +# Defense</li>
+<li>15 + Defense</li>
 <li>25 Fire Resist +%</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>nan - nan + to Attack Rating (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -1247,12 +1247,12 @@
 <li>- Properties:
 <ul>
 <li>2 Magic Damage Reduced by #</li>
-<li>1 +#  to Barbarian Skill Levels</li>
+<li>1 +  to Barbarian Skill Levels</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -1296,8 +1296,8 @@
 <li>Full Set Bonus
 <ul>
 <li>- 40 % Bonus to Attack Rating</li>
-<li>- 10 +# to Minimum Damage</li>
-<li>- 25 All Resistances +#</li>
+<li>- 10 + to Minimum Damage</li>
+<li>- 25 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -1331,13 +1331,13 @@
 <li>- LvlReq: 6.0</li>
 <li>- Properties:
 <ul>
-<li>20 +# Defense</li>
+<li>20 + Defense</li>
 <li>1 Cannot Be Frozen</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 All Resistances +#</li>
+<li>15 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -1375,17 +1375,17 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 10 +# to Dexterity</li>
+<li>- 10 + to Dexterity</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 50 +# to Mana</li>
+<li>- 50 + to Mana</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 25 All Resistances +#</li>
+<li>- 25 All Resistances +</li>
 <li>- 1 Half Freeze Duration</li>
 <li>- 40 % Better Chance of Getting Magic Items</li>
 <li>- 8 Regenerate Mana %</li>
@@ -1404,7 +1404,7 @@
 <li>- LvlReq: 12.0</li>
 <li>- Properties:
 <ul>
-<li>75 +# to Attack Rating</li>
+<li>75 + to Attack Rating</li>
 <li>250 +% Damage to Undead</li>
 </ul>
 </li>
@@ -1429,7 +1429,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>150 +# Defense</li>
+<li>150 + Defense</li>
 <li>50 Fire Resist +%</li>
 </ul>
 </li>
@@ -1442,13 +1442,13 @@
 <li>- LvlReq: 12.0</li>
 <li>- Properties:
 <ul>
-<li>6 Replenish Life +#</li>
-<li>20 +# to Life</li>
+<li>6 Replenish Life +</li>
+<li>20 + to Life</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>nan - nan + to Attack Rating (Based on Character Level)</li>
 <li>50 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -1461,14 +1461,14 @@
 <li>- LvlReq: 12.0</li>
 <li>- Properties:
 <ul>
-<li>3 +# to Light Radius</li>
+<li>3 + to Light Radius</li>
 <li>20 % Damage Taken Goes To Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>75 +# to Life</li>
-<li>1 +# to All Skills</li>
+<li>75 + to Life</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -1488,17 +1488,17 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 5 +# to Strength</li>
+<li>- 5 + to Strength</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 50 +# to Life</li>
+<li>- 50 + to Life</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- nan - nan +# to Maximum Cold Damage (Based on Character Level)</li>
+<li>- nan - nan + to Maximum Cold Damage (Based on Character Level)</li>
 <li>- 1 Cannot Be Frozen</li>
 </ul>
 </li>
@@ -1521,7 +1521,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>nan - nan + to Attack Rating (Based on Character Level)</li>
 <li>20 - 30 Adds #-# Cold Damage</li>
 </ul>
 </li>
@@ -1535,12 +1535,12 @@
 <li>- Properties:
 <ul>
 <li>275 - 325 +% Enhanced Defense</li>
-<li>10 All Resistances +#</li>
+<li>10 All Resistances +</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>15 Cold Resist +%</li>
 </ul>
 </li>
@@ -1554,7 +1554,7 @@
 <li>- Properties:
 <ul>
 <li>40 Cold Resist +%</li>
-<li>30 +# Defense</li>
+<li>30 + Defense</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -1572,14 +1572,14 @@
 <li>- LvlReq: 2.0</li>
 <li>- Properties:
 <ul>
-<li>20 +# to Life</li>
+<li>20 + to Life</li>
 <li>10 +% Increased Attack Speed</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Attack Rating</li>
-<li>10 +# to Dexterity</li>
+<li>50 + to Attack Rating</li>
+<li>10 + to Dexterity</li>
 </ul>
 </li>
 </ul>
@@ -1599,12 +1599,12 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 50 +# to Mana</li>
+<li>- 50 + to Mana</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 50 +# to Life</li>
+<li>- 50 + to Life</li>
 <li>- 12 Regenerate Mana %</li>
 </ul>
 </li>
@@ -1612,8 +1612,8 @@
 <ul>
 <li>- 20 +% Faster Cast Rate</li>
 <li>- 5 % Mana stolen per hit</li>
-<li>- 25 +# to Mana</li>
-<li>- 1 +# to All Skills</li>
+<li>- 25 + to Mana</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -1629,7 +1629,7 @@
 <li>- LvlReq: 15.0</li>
 <li>- Properties:
 <ul>
-<li>15 +# to Mana</li>
+<li>15 + to Mana</li>
 <li>20 Regenerate Mana %</li>
 </ul>
 </li>
@@ -1648,13 +1648,13 @@
 <li>- LvlReq: 15.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to Sorceress Skill Levels</li>
+<li>1 + to Sorceress Skill Levels</li>
 <li>25 % Deadly Strike</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Mana</li>
+<li>50 + to Mana</li>
 <li>5 Regenerate Mana %</li>
 </ul>
 </li>
@@ -1667,13 +1667,13 @@
 <li>- LvlReq: 15.0</li>
 <li>- Properties:
 <ul>
-<li>4 Replenish Life +#</li>
+<li>4 Replenish Life +</li>
 <li>2 Attacker Takes Damage of #</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>15 Lightning Resist +%</li>
 </ul>
 </li>
@@ -1686,14 +1686,14 @@
 <li>- LvlReq: 15.0</li>
 <li>- Properties:
 <ul>
-<li>2 +# to Light Radius</li>
+<li>2 + to Light Radius</li>
 <li>3 Damage Reduced by #</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>100 +# Defense</li>
-<li>10 +# to Energy</li>
+<li>100 + Defense</li>
+<li>10 + to Energy</li>
 </ul>
 </li>
 </ul>
@@ -1744,7 +1744,7 @@
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 200 +# Defense</li>
+<li>- 200 + Defense</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
@@ -1754,9 +1754,9 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 All Resistances +#</li>
-<li>- 3 +# to Assassin Skill Levels</li>
-<li>- 150 +# Defense</li>
+<li>- 50 All Resistances +</li>
+<li>- 3 + to Assassin Skill Levels</li>
+<li>- 150 + Defense</li>
 <li>- 14 % Life stolen per hit</li>
 <li>- 14 % Mana stolen per hit</li>
 <li>- 30 Damage Reduced by %</li>
@@ -1775,10 +1775,10 @@
 <li>- LvlReq: 59.0</li>
 <li>- Properties:
 <ul>
-<li>135 - 175 +# Defense</li>
-<li>20 - 30 +# to Dexterity</li>
-<li>10 - 20 +# to Strength</li>
-<li>10 - 20 All Resistances +#</li>
+<li>135 - 175 + Defense</li>
+<li>20 - 30 + to Dexterity</li>
+<li>10 - 20 + to Strength</li>
+<li>10 - 20 All Resistances +</li>
 <li>3 Magic Damage Reduced by #</li>
 </ul>
 </li>
@@ -1809,9 +1809,9 @@
 <li>- LvlReq: 73.0</li>
 <li>- Properties:
 <ul>
-<li>150 - 225 +# Defense</li>
-<li>nan - nan +# to Life (Based on Character Level)</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>150 - 225 + Defense</li>
+<li>nan - nan + to Life (Based on Character Level)</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 <li>75 Poison Length Reduced by %</li>
 <li>25 Poison Resist +%</li>
 <li>1 - 3 Socketed (#)</li>
@@ -1826,7 +1826,7 @@
 <li>- LvlReq: 25.0</li>
 <li>- Properties:
 <ul>
-<li>75 - 125 +# Defense</li>
+<li>75 - 125 + Defense</li>
 <li>40 +% Faster Run/Walk</li>
 <li>nan - nan Heal Stamina Plus % (Based on Character Level)</li>
 <li>50 Durability: # of #</li>
@@ -1866,11 +1866,11 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 All Resistances +#</li>
-<li>- 3 +# to Druid Skill Levels</li>
-<li>- 150 +# Defense</li>
+<li>- 50 All Resistances +</li>
+<li>- 3 + to Druid Skill Levels</li>
+<li>- 150 + Defense</li>
 <li>- 10 % Mana stolen per hit</li>
-<li>- 150 +# to Mana</li>
+<li>- 150 + to Mana</li>
 <li>- 350 +% Enhanced Damage</li>
 </ul>
 </li>
@@ -1887,9 +1887,9 @@
 <li>- LvlReq: 36.0</li>
 <li>- Properties:
 <ul>
-<li>90 +# Defense</li>
+<li>90 + Defense</li>
 <li>17 Regenerate Mana %</li>
-<li>5 +# to Light Radius</li>
+<li>5 + to Light Radius</li>
 <li>25 +% Faster Hit Recovery</li>
 <li>40 - 50 Cold Resist +%</li>
 <li>2 Socketed (#)</li>
@@ -1897,9 +1897,9 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 +# to Energy</li>
-<li>15 +# to Energy</li>
-<li>15 +# to Energy</li>
+<li>15 + to Energy</li>
+<li>15 + to Energy</li>
+<li>15 + to Energy</li>
 </ul>
 </li>
 </ul>
@@ -1911,20 +1911,20 @@
 <li>- LvlReq: 76.0</li>
 <li>- Properties:
 <ul>
-<li>300 +# Defense</li>
-<li>1 +# to [Class Skill Tab] Skills</li>
-<li>20 +# to Strength</li>
-<li>15 +# to Dexterity</li>
+<li>300 + Defense</li>
+<li>1 + to [Class Skill Tab] Skills</li>
+<li>20 + to Strength</li>
+<li>15 + to Dexterity</li>
 <li>40 - 50 Lightning Resist +%</li>
 <li>-50 Requirements -%</li>
-<li>1 +# to [Class Skill Tab] Skills</li>
+<li>1 + to [Class Skill Tab] Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 +# to Vitality</li>
-<li>15 +# to Vitality</li>
-<li>15 +# to Vitality</li>
+<li>15 + to Vitality</li>
+<li>15 + to Vitality</li>
+<li>15 + to Vitality</li>
 </ul>
 </li>
 </ul>
@@ -1947,9 +1947,9 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 +# to Strength</li>
-<li>15 +# to Strength</li>
-<li>15 +# to Strength</li>
+<li>15 + to Strength</li>
+<li>15 + to Strength</li>
+<li>15 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -1963,18 +1963,18 @@
 <ul>
 <li>1 Indestructible</li>
 <li>32 Heal Stamina Plus %</li>
-<li>50 +# to Life</li>
+<li>50 + to Life</li>
 <li>10 % Damage Taken Goes To Mana</li>
 <li>40 +% Faster Run/Walk</li>
-<li>180 +# Maximum Stamina</li>
+<li>180 + Maximum Stamina</li>
 <li>40 - 50 Fire Resist +%</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 +# to Dexterity</li>
-<li>15 +# to Dexterity</li>
-<li>15 +# to Dexterity</li>
+<li>15 + to Dexterity</li>
+<li>15 + to Dexterity</li>
+<li>15 + to Dexterity</li>
 </ul>
 </li>
 </ul>
@@ -1994,32 +1994,32 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 50 +# to Attack Rating</li>
+<li>- 50 + to Attack Rating</li>
 <li>- 50 % Chance of Crushing Blow</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 75 +# to Attack Rating</li>
+<li>- 75 + to Attack Rating</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 125 +# to Attack Rating</li>
+<li>- 125 + to Attack Rating</li>
 <li>- 1 Cannot Be Frozen</li>
 </ul>
 </li>
 <li>5 Partial Set Bonus
 <ul>
-<li>- 200 +# to Attack Rating</li>
-<li>- 3 +# to Vitality (Based on Character Level)</li>
+<li>- 200 + to Attack Rating</li>
+<li>- 3 + to Vitality (Based on Character Level)</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 All Resistances +#</li>
-<li>- 3 +#  to Barbarian Skill Levels</li>
-<li>- 150 +# to Life</li>
+<li>- 50 All Resistances +</li>
+<li>- 3 +  to Barbarian Skill Levels</li>
+<li>- 150 + to Life</li>
 <li>- 10 Magic Damage Reduced by #</li>
 <li>- 350 +% Enhanced Damage</li>
 <li>- 50 % Chance of Crushing Blow</li>
@@ -2038,10 +2038,10 @@
 <li>- LvlReq: 47.0</li>
 <li>- Properties:
 <ul>
-<li>125 +# Defense</li>
+<li>125 + Defense</li>
 <li>37 % Extra Gold from Monsters</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
-<li>4 +# to Light Radius</li>
+<li>2 + to [Class Skill Tab] Skills</li>
+<li>4 + to Light Radius</li>
 <li>25 - 40 % Better Chance of Getting Magic Items</li>
 <li>2 Socketed (#)</li>
 </ul>
@@ -2055,9 +2055,9 @@
 <li>- LvlReq: 76.0</li>
 <li>- Properties:
 <ul>
-<li>400 +# Defense</li>
+<li>400 + Defense</li>
 <li>5 % Chance to cast level # [Skill] when struck</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 <li>50 Poison Resist +%</li>
 </ul>
 </li>
@@ -2079,18 +2079,18 @@
 <li>- LvlReq: 29.0</li>
 <li>- Properties:
 <ul>
-<li>36 +# Defense</li>
+<li>36 + Defense</li>
 <li>28 Fire Resist +%</li>
-<li>25 +# to Strength</li>
+<li>25 + to Strength</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>105 +# Defense</li>
+<li>105 + Defense</li>
 <li>25 +% Faster Hit Recovery</li>
 <li>100 +% Enhanced Defense</li>
 <li>20 Damage Reduced by %</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 </ul>
 </li>
 </ul>
@@ -2102,19 +2102,19 @@
 <li>- LvlReq: 30.0</li>
 <li>- Properties:
 <ul>
-<li>65 +# Defense</li>
-<li>20 +# to Strength</li>
-<li>20 +# to Dexterity</li>
+<li>65 + Defense</li>
+<li>20 + to Strength</li>
+<li>20 + to Dexterity</li>
 <li>3 % Chance to cast level # [Skill] on striking</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>25 +% Increased Attack Speed</li>
-<li>120 +# Defense</li>
+<li>120 + Defense</li>
 <li>10 % Life stolen per hit</li>
 <li>10 % Mana stolen per hit</li>
-<li>2 Freezes Target +#</li>
+<li>2 Freezes Target +</li>
 </ul>
 </li>
 </ul>
@@ -2126,17 +2126,17 @@
 <li>- LvlReq: 31.0</li>
 <li>- Properties:
 <ul>
-<li>75 +# Defense</li>
+<li>75 + Defense</li>
 <li>40 +% Faster Run/Walk</li>
-<li>110 +# to Attack Rating</li>
-<li>44 +# to Life</li>
+<li>110 + to Attack Rating</li>
+<li>44 + to Life</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>25 % Better Chance of Getting Magic Items</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
-<li>160 +# Defense</li>
+<li>2 + to [Class Skill Tab] Skills</li>
+<li>160 + Defense</li>
 <li>1 Half Freeze Duration</li>
 </ul>
 </li>
@@ -2184,7 +2184,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 10 Replenish Life +#</li>
+<li>- 10 Replenish Life +</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -2199,11 +2199,11 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 All Resistances +#</li>
-<li>- 3 +# to Sorceress Skill Levels</li>
-<li>- 150 +# Defense</li>
-<li>- 150 +# to Life</li>
-<li>- 50 +# Defense vs. Missile</li>
+<li>- 50 All Resistances +</li>
+<li>- 3 + to Sorceress Skill Levels</li>
+<li>- 150 + Defense</li>
+<li>- 150 + to Life</li>
+<li>- 50 + Defense vs. Missile</li>
 </ul>
 </li>
 </ul>
@@ -2220,15 +2220,15 @@
 <li>- Properties:
 <ul>
 <li>-20 Requirements -%</li>
-<li>30 +# to Mana</li>
-<li>20 +# to Dexterity</li>
+<li>30 + to Mana</li>
+<li>20 + to Dexterity</li>
 <li>37 % Damage Taken Goes To Mana</li>
 <li>10 - 15 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>60 +# Defense</li>
+<li>60 + Defense</li>
 <li>10 +% Faster Cast Rate</li>
 </ul>
 </li>
@@ -2242,10 +2242,10 @@
 <li>- Properties:
 <ul>
 <li>33 Lightning Resist +%</li>
-<li>2 +# to Sorceress Skill Levels</li>
-<li>50 +# to Life</li>
+<li>2 + to Sorceress Skill Levels</li>
+<li>50 + to Life</li>
 <li>3 - 32 Adds #-# Lightning Damage</li>
-<li>42 +# to Mana</li>
+<li>42 + to Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -2262,18 +2262,18 @@
 <li>- LvlReq: 65.0</li>
 <li>- Properties:
 <ul>
-<li>57 +# to Life</li>
-<li>77 +# to Mana</li>
-<li>10 +# to Energy</li>
+<li>57 + to Life</li>
+<li>77 + to Mana</li>
+<li>10 + to Energy</li>
 <li>20 +% Faster Cast Rate</li>
-<li>1 - 2 +# to [Skill] ([Class] only)</li>
-<li>1 - 2 +# to [Skill] ([Class] only)</li>
-<li>1 - 2 +# to [Skill] ([Class] only)</li>
+<li>1 - 2 + to [Skill] ([Class] only)</li>
+<li>1 - 2 + to [Skill] ([Class] only)</li>
+<li>1 - 2 + to [Skill] ([Class] only)</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>1 +# to Sorceress Skill Levels</li>
+<li>1 + to Sorceress Skill Levels</li>
 <li>15 -% to Enemy Fire Resistance</li>
 <li>15 -% to Enemy Lightning Resistance</li>
 <li>15 +% to Cold Skill Damage</li>
@@ -2294,7 +2294,7 @@
 <li>40 Cold Resist +%</li>
 <li>40 Fire Resist +%</li>
 <li>40 Lightning Resist +%</li>
-<li>400 +# Defense</li>
+<li>400 + Defense</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -2311,10 +2311,10 @@
 <li>- LvlReq: 66.0</li>
 <li>- Properties:
 <ul>
-<li>30 +# to Mana</li>
-<li>60 +# to Life</li>
-<li>45 +# Defense</li>
-<li>15 All Resistances +#</li>
+<li>30 + to Mana</li>
+<li>60 + to Life</li>
+<li>45 + Defense</li>
+<li>15 All Resistances +</li>
 <li>10 % Life stolen per hit</li>
 <li>10 % Mana stolen per hit</li>
 </ul>
@@ -2336,20 +2336,20 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 20 +# to Strength</li>
+<li>- 20 + to Strength</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 30 +# to Dexterity</li>
+<li>- 30 + to Dexterity</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 All Resistances +#</li>
-<li>- 3 +# to Paladin Skill Levels</li>
-<li>- 200 +# to Attack Rating</li>
-<li>- 150 +# to Life</li>
+<li>- 50 All Resistances +</li>
+<li>- 3 + to Paladin Skill Levels</li>
+<li>- 200 + to Attack Rating</li>
+<li>- 150 + to Life</li>
 <li>- 30 +% Faster Hit Recovery</li>
 </ul>
 </li>
@@ -2371,12 +2371,12 @@
 <li>2 Socketed (#)</li>
 <li>-40 Requirements -%</li>
 <li>20 - 30 % Better Chance of Getting Magic Items</li>
-<li>5 All Resistances +#</li>
+<li>5 All Resistances +</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 </ul>
 </li>
 </ul>
@@ -2388,10 +2388,10 @@
 <li>- LvlReq: 45.0</li>
 <li>- Properties:
 <ul>
-<li>500 +# Defense</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>500 + Defense</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 <li>3 Socketed (#)</li>
-<li>20 +# to Strength</li>
+<li>20 + to Strength</li>
 <li>-40 Requirements -%</li>
 </ul>
 </li>
@@ -2413,7 +2413,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 <li>10 - 20 Adds #-# Damage</li>
 <li>10 - 20 Adds #-# Damage</li>
 </ul>
@@ -2427,11 +2427,11 @@
 <li>- LvlReq: 68.0</li>
 <li>- Properties:
 <ul>
-<li>108 +# Defense</li>
+<li>108 + Defense</li>
 <li>nan - nan Socketed (#)</li>
 <li>65 +% Faster Block Rate</li>
 <li>20 % Increased Chance of Blocking</li>
-<li>45 All Resistances +#</li>
+<li>45 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -2452,7 +2452,7 @@
 <li>2 Partial Set Bonus
 <ul>
 <li>- 15 Regenerate Mana %</li>
-<li>- 1 +# to Necromancer Skill Levels</li>
+<li>- 1 + to Necromancer Skill Levels</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -2462,12 +2462,12 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 All Resistances +#</li>
-<li>- 3 +# to Necromancer Skill Levels</li>
-<li>- 100 +# to Mana</li>
-<li>- 200 +# Defense</li>
+<li>- 50 All Resistances +</li>
+<li>- 3 + to Necromancer Skill Levels</li>
+<li>- 100 + to Mana</li>
+<li>- 200 + Defense</li>
 <li>- 15 Regenerate Mana %</li>
-<li>- 2 - mag%/lvl +# to All Skills</li>
+<li>- 2 - mag%/lvl + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -2483,11 +2483,11 @@
 <li>- LvlReq: 65.0</li>
 <li>- Properties:
 <ul>
-<li>80 - 100 +# Defense</li>
+<li>80 - 100 + Defense</li>
 <li>25 +% Faster Hit Recovery</li>
 <li>20 Attacker Takes Damage of #</li>
-<li>150 +# to Mana</li>
-<li>5 Replenish Life +#</li>
+<li>150 + to Mana</li>
+<li>5 Replenish Life +</li>
 </ul>
 </li>
 </ul>
@@ -2500,9 +2500,9 @@
 <li>- Properties:
 <ul>
 <li>-40 Requirements -%</li>
-<li>100 +# Defense vs. Missile</li>
+<li>100 + Defense vs. Missile</li>
 <li>40 Poison Resist +%</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 <li>40 +% Faster Run/Walk</li>
 <li>150 +% Enhanced Defense</li>
 </ul>
@@ -2522,19 +2522,19 @@
 <li>- LvlReq: 54.0</li>
 <li>- Properties:
 <ul>
-<li>125 +# Defense</li>
-<li>25 +# to Strength</li>
-<li>15 +# to Dexterity</li>
+<li>125 + Defense</li>
+<li>25 + to Strength</li>
+<li>15 + to Dexterity</li>
 <li>38 - 45 Fire Resist +%</li>
 <li>30 % Increased Chance of Blocking</li>
 <li>40 Poison Resist +%</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>25 -% to Enemy Poison Resistance</li>
-<li>15 Replenish Life +#</li>
+<li>15 Replenish Life +</li>
 </ul>
 </li>
 </ul>
@@ -2546,10 +2546,10 @@
 <li>- LvlReq: 45.0</li>
 <li>- Properties:
 <ul>
-<li>30 +# Defense</li>
+<li>30 + Defense</li>
 <li>20 +% Faster Cast Rate</li>
 <li>30 Cold Resist +%</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -2566,13 +2566,13 @@
 <li>- LvlReq: 47.0</li>
 <li>- Properties:
 <ul>
-<li>75 - 100 +# Defense</li>
-<li>30 +# Maximum Stamina</li>
-<li>5 Replenish Life +#</li>
-<li>66 +# to Life</li>
+<li>75 - 100 + Defense</li>
+<li>30 + Maximum Stamina</li>
+<li>5 Replenish Life +</li>
+<li>66 + to Life</li>
 <li>1 Cannot Be Frozen</li>
 <li>-40 Requirements -%</li>
-<li>25 - 50 +# to Mana</li>
+<li>25 - 50 + to Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -2597,13 +2597,13 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 20 +# to Strength</li>
+<li>- 20 + to Strength</li>
 <li>- 25 % Chance of Crushing Blow</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 30 +# to Dexterity</li>
+<li>- 30 + to Dexterity</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
@@ -2613,10 +2613,10 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 All Resistances +#</li>
-<li>- 3 +# to Amazon Skill Levels</li>
-<li>- 100 +# Defense</li>
-<li>- 100 +# to Attack Rating</li>
+<li>- 50 All Resistances +</li>
+<li>- 3 + to Amazon Skill Levels</li>
+<li>- 100 + Defense</li>
+<li>- 100 + to Attack Rating</li>
 <li>- 100 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -2633,17 +2633,17 @@
 <li>- LvlReq: 59.0</li>
 <li>- Properties:
 <ul>
-<li>150 +# Defense</li>
-<li>10 Replenish Life +#</li>
+<li>150 + Defense</li>
+<li>10 Replenish Life +</li>
 <li>30 +% Increased Attack Speed</li>
-<li>25 +# to Mana</li>
+<li>25 + to Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>50 % Bonus to Attack Rating</li>
-<li>25 All Resistances +#</li>
+<li>25 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -2658,9 +2658,9 @@
 <li>10 - 3 % Chance to cast level # [Skill] when struck</li>
 <li>-30 Requirements -%</li>
 <li>5 - 12 Magic Damage Reduced by #</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
-<li>nan - nan +# Defense (Based on Character Level)</li>
-<li>350 +# Defense</li>
+<li>2 + to [Class Skill Tab] Skills</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
+<li>350 + Defense</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -2677,12 +2677,12 @@
 <li>- LvlReq: 32.0</li>
 <li>- Properties:
 <ul>
-<li>45 - 50 +# Defense</li>
+<li>45 - 50 + Defense</li>
 <li>6 - 18 Adds #-# Cold Damage</li>
 <li>1 Half Freeze Duration</li>
 <li>56 % Extra Gold from Monsters</li>
-<li>10 +# to Strength</li>
-<li>15 +# to Dexterity</li>
+<li>10 + to Strength</li>
+<li>15 + to Dexterity</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -2700,15 +2700,15 @@
 <li>- LvlReq: 45.0</li>
 <li>- Properties:
 <ul>
-<li>50 +# Defense</li>
+<li>50 + Defense</li>
 <li>20 +% Faster Run/Walk</li>
 <li>5 % Mana stolen per hit</li>
-<li>5 +# to Light Radius</li>
+<li>5 + to Light Radius</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>25 All Resistances +#</li>
+<li>25 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -2723,14 +2723,14 @@
 <li>188 +% Enhanced Damage</li>
 <li>40 +% Increased Attack Speed</li>
 <li>1 Fires Magic Arrows</li>
-<li>50 +# to Attack Rating</li>
+<li>50 + to Attack Rating</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>114 - 377 Adds #-# Magic Damage</li>
 <li>10 - 15 % Chance to cast level # [Skill] on striking</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 </ul>
 </li>
 </ul>
@@ -2750,7 +2750,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 150 +# Defense</li>
+<li>- 150 + Defense</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -2760,20 +2760,20 @@
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 10 +# to Strength</li>
+<li>- 10 + to Strength</li>
 </ul>
 </li>
 <li>5 Partial Set Bonus
 <ul>
-<li>- 10 +# to Dexterity</li>
+<li>- 10 + to Dexterity</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 All Resistances +#</li>
-<li>- 3 +# to All Skills</li>
-<li>- 100 +# to Mana</li>
-<li>- 1 +# to Druid Skill Levels</li>
+<li>- 50 All Resistances +</li>
+<li>- 3 + to All Skills</li>
+<li>- 100 + to Mana</li>
+<li>- 1 + to Druid Skill Levels</li>
 <li>- 25 - 10 % Chance to cast level # [Skill] on striking</li>
 </ul>
 </li>
@@ -2791,7 +2791,7 @@
 <li>- Properties:
 <ul>
 <li>35 - 50 Poison Resist +%</li>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>18 Cold Resist +%</li>
 <li>8 - 10 Attacker Takes Damage of #</li>
 </ul>
@@ -2805,7 +2805,7 @@
 <li>- LvlReq: 63.0</li>
 <li>- Properties:
 <ul>
-<li>25 +# Defense</li>
+<li>25 + Defense</li>
 <li>20 +% Increased Attack Speed</li>
 <li>50 Fire Resist +%</li>
 <li>350 +% Damage to Demons</li>
@@ -2820,10 +2820,10 @@
 <li>- LvlReq: 29.0</li>
 <li>- Properties:
 <ul>
-<li>25 +# Defense</li>
+<li>25 + Defense</li>
 <li>30 +% Faster Run/Walk</li>
 <li>1 Half Freeze Duration</li>
-<li>15 - 25 +# Maximum Stamina</li>
+<li>15 - 25 + Maximum Stamina</li>
 </ul>
 </li>
 </ul>
@@ -2835,7 +2835,7 @@
 <li>- LvlReq: 43.0</li>
 <li>- Properties:
 <ul>
-<li>305 - 415 +# Defense</li>
+<li>305 - 415 + Defense</li>
 <li>24 Fire Resist +%</li>
 <li>25 - 3 % Chance to cast level # [Skill] when struck</li>
 <li>125 - 175 Adds #-# Poison Damage Over # Seconds</li>
@@ -2850,10 +2850,10 @@
 <li>- LvlReq: 65.0</li>
 <li>- Properties:
 <ul>
-<li>50 +# Defense</li>
-<li>10 +# to Strength</li>
-<li>10 +# to Dexterity</li>
-<li>15 All Resistances +#</li>
+<li>50 + Defense</li>
+<li>10 + to Strength</li>
+<li>10 + to Dexterity</li>
+<li>15 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -2865,11 +2865,11 @@
 <li>- LvlReq: 19.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to Druid Skill Levels</li>
+<li>1 + to Druid Skill Levels</li>
 <li>10 - 20 +% Enhanced Damage</li>
-<li>5 - 10 +# to Minimum Fire Damage</li>
-<li>5 - 10 +# to Maximum Fire Damage</li>
-<li>50 +# to Mana</li>
+<li>5 - 10 + to Minimum Fire Damage</li>
+<li>5 - 10 + to Maximum Fire Damage</li>
+<li>50 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -2894,16 +2894,16 @@
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 30 Replenish Life +#</li>
-<li>- nan - nan +# to Maximum Fire Damage (Based on Character Level)</li>
+<li>- 30 Replenish Life +</li>
+<li>- nan - nan + to Maximum Fire Damage (Based on Character Level)</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 All Resistances +#</li>
-<li>- 2 +# to All Skills</li>
+<li>- 50 All Resistances +</li>
+<li>- 2 + to All Skills</li>
 <li>- 1 Cannot Be Frozen</li>
-<li>- 5 +# to Light Radius</li>
+<li>- 5 + to Light Radius</li>
 <li>- 24 Damage Reduced by %</li>
 </ul>
 </li>
@@ -2920,7 +2920,7 @@
 <li>- LvlReq: 68.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+<li>nan - nan + to Maximum Damage (Based on Character Level)</li>
 <li>40 +% Increased Attack Speed</li>
 <li>10 - 3 % Chance to cast level # [Skill] on striking</li>
 <li>20 - 30 Adds #-# Fire Damage</li>
@@ -2935,8 +2935,8 @@
 <li>- LvlReq: 81.0</li>
 <li>- Properties:
 <ul>
-<li>50 +# Defense</li>
-<li>100 +# to Mana</li>
+<li>50 + Defense</li>
+<li>100 + to Mana</li>
 <li>30 Lightning Resist +%</li>
 <li>30 Attacker Takes Damage of #</li>
 <li>1 Indestructible</li>
@@ -2953,10 +2953,10 @@
 <li>- LvlReq: 44.0</li>
 <li>- Properties:
 <ul>
-<li>500 +# Defense</li>
-<li>35 +# Defense vs. Missile</li>
-<li>75 +# to Life</li>
-<li>40 +# Defense vs. Melee</li>
+<li>500 + Defense</li>
+<li>35 + Defense vs. Missile</li>
+<li>75 + to Life</li>
+<li>40 + Defense vs. Melee</li>
 <li>-20 Requirements -%</li>
 </ul>
 </li>
@@ -2969,11 +2969,11 @@
 <li>- LvlReq: 69.0</li>
 <li>- Properties:
 <ul>
-<li>50 +# Defense</li>
+<li>50 + Defense</li>
 <li>-40 Requirements -%</li>
 <li>10 - 3 % Chance to cast level # [Skill] on striking</li>
-<li>10 +# to Strength</li>
-<li>15 +# to Dexterity</li>
+<li>10 + to Strength</li>
+<li>15 + to Dexterity</li>
 <li>24 +% Faster Hit Recovery</li>
 </ul>
 </li>
@@ -2994,7 +2994,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 35 +# to Life</li>
+<li>- 35 + to Life</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -3004,16 +3004,16 @@
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 100 +# Defense</li>
+<li>- 100 + Defense</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 +# to Life</li>
-<li>- 10 +# to Dexterity</li>
-<li>- 20 +# to Strength</li>
-<li>- 100 +# Defense</li>
-<li>- 15 All Resistances +#</li>
+<li>- 50 + to Life</li>
+<li>- 10 + to Dexterity</li>
+<li>- 20 + to Strength</li>
+<li>- 100 + Defense</li>
+<li>- 15 All Resistances +</li>
 <li>- 80 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -3034,7 +3034,7 @@
 <li>30 +% Faster Hit Recovery</li>
 <li>35 % Chance of Crushing Blow</li>
 <li>15 % Deadly Strike</li>
-<li>15 +# to Strength</li>
+<li>15 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -3064,8 +3064,8 @@
 <li>50 +% Enhanced Defense</li>
 <li>15 Fire Resist +%</li>
 <li>20 +% Increased Attack Speed</li>
-<li>3 +# to Light Radius</li>
-<li>100 +# to Attack Rating</li>
+<li>3 + to Light Radius</li>
+<li>100 + to Attack Rating</li>
 </ul>
 </li>
 </ul>
@@ -3081,7 +3081,7 @@
 <li>40 +% Faster Block Rate</li>
 <li>55 % Increased Chance of Blocking</li>
 <li>1 Half Freeze Duration</li>
-<li>5 +# to Light Radius</li>
+<li>5 + to Light Radius</li>
 </ul>
 </li>
 </ul>
@@ -3101,20 +3101,20 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 100 +# Defense</li>
+<li>- 100 + Defense</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 200 +# Defense</li>
+<li>- 200 + Defense</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
+<li>- 2 + to All Skills</li>
 <li>- 20 % Life stolen per hit</li>
 <li>- 30 +% Faster Run/Walk</li>
-<li>- 30 All Resistances +#</li>
+<li>- 30 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -3130,7 +3130,7 @@
 <li>- LvlReq: 45.0</li>
 <li>- Properties:
 <ul>
-<li>20 Replenish Life +#</li>
+<li>20 Replenish Life +</li>
 <li>10 Magic Damage Reduced by #</li>
 <li>37 Cold Resist +%</li>
 <li>100 +% Enhanced Defense</li>
@@ -3145,9 +3145,9 @@
 <li>- LvlReq: 30.0</li>
 <li>- Properties:
 <ul>
-<li>200 +# Defense</li>
+<li>200 + Defense</li>
 <li>27 Poison Resist +%</li>
-<li>100 +# to Life</li>
+<li>100 + to Life</li>
 <li>10 - 3 % Chance to cast level # [Skill] when struck</li>
 </ul>
 </li>
@@ -3162,7 +3162,7 @@
 <ul>
 <li>3 - 33 Adds #-# Lightning Damage</li>
 <li>1 Prevent Monster Heal</li>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>12 % Damage Taken Goes To Mana</li>
 </ul>
 </li>
@@ -3175,7 +3175,7 @@
 <li>- LvlReq: 28.0</li>
 <li>- Properties:
 <ul>
-<li>330 +# to Attack Rating</li>
+<li>330 + to Attack Rating</li>
 <li>1 Indestructible</li>
 <li>10 - 3 % Chance to cast level # [Skill] on striking</li>
 <li>40 +% Increased Attack Speed</li>
@@ -3206,10 +3206,10 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 30 All Resistances +#</li>
+<li>- 30 All Resistances +</li>
 <li>- 15 % Life stolen per hit</li>
 <li>- 27 Increase Maximum Life %</li>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 <li>- 16 Damage Reduced by %</li>
 </ul>
 </li>
@@ -3231,8 +3231,8 @@
 <li>40 +% Increased Attack Speed</li>
 <li>318 +% Damage to Demons</li>
 <li>1 Indestructible</li>
-<li>15 +# to Dexterity</li>
-<li>5 +# to Strength</li>
+<li>15 + to Dexterity</li>
+<li>5 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -3244,11 +3244,11 @@
 <li>- LvlReq: 67.0</li>
 <li>- Properties:
 <ul>
-<li>400 +# Defense</li>
+<li>400 + Defense</li>
 <li>30 +% Faster Hit Recovery</li>
-<li>25 +# to Strength</li>
-<li>300 +# to Attack Rating against Demons</li>
-<li>50 - 75 +# to Life</li>
+<li>25 + to Strength</li>
+<li>300 + to Attack Rating against Demons</li>
+<li>50 - 75 + to Life</li>
 </ul>
 </li>
 </ul>
@@ -3260,8 +3260,8 @@
 <li>- LvlReq: 43.0</li>
 <li>- Properties:
 <ul>
-<li>100 +# Defense</li>
-<li>1 +# to All Skills</li>
+<li>100 + Defense</li>
+<li>1 + to All Skills</li>
 <li>15 - 20 Fire Resist +%</li>
 <li>15 - 20 Lightning Resist +%</li>
 </ul>
@@ -3284,9 +3284,9 @@
 <li>Full Set Bonus
 <ul>
 <li>- 200 Adds #-# Fire Damage</li>
-<li>- 2 +# to All Skills</li>
-<li>- 200 +# to Attack Rating</li>
-<li>- 200 +# Defense</li>
+<li>- 2 + to All Skills</li>
+<li>- 200 + to Attack Rating</li>
+<li>- 200 + Defense</li>
 <li>- 200 +% Damage to Undead</li>
 <li>- 200 +% Damage to Demons</li>
 <li>- 10 % Life stolen per hit</li>
@@ -3307,7 +3307,7 @@
 <li>- Properties:
 <ul>
 <li>35 % Chance of Crushing Blow</li>
-<li>20 All Resistances +#</li>
+<li>20 All Resistances +</li>
 <li>20 +% Increased Attack Speed</li>
 <li>200 +% Enhanced Damage</li>
 </ul>
@@ -3324,7 +3324,7 @@
 <li>50 Fire Resist +%</li>
 <li>255 Adds #-# Poison Damage Over # Seconds</li>
 <li>20 +% Increased Attack Speed</li>
-<li>20 +# to Strength</li>
+<li>20 + to Strength</li>
 <li>200 +% Enhanced Damage</li>
 </ul>
 </li>
@@ -3346,18 +3346,18 @@
 <li>2 Partial Set Bonus
 <ul>
 <li>- 25 Poison Resist +%</li>
-<li>- 100 +# Defense</li>
+<li>- 100 + Defense</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 100 +# Maximum Stamina</li>
-<li>- 20 +# to Strength</li>
+<li>- 100 + Maximum Stamina</li>
+<li>- 20 + to Strength</li>
 <li>- 100 % Better Chance of Getting Magic Items</li>
 <li>- 25 - 5 % Chance to cast level # [Skill] when struck</li>
 <li>- 30 +% Increased Attack Speed</li>
-<li>- 100 +# to Life</li>
-<li>- 1 +# to All Skills</li>
+<li>- 100 + to Life</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -3373,7 +3373,7 @@
 <li>- LvlReq: 25.0</li>
 <li>- Properties:
 <ul>
-<li>75 +# Defense</li>
+<li>75 + Defense</li>
 <li>1 Half Freeze Duration</li>
 <li>35 % Damage Taken Goes To Mana</li>
 <li>10 Attacker Takes Damage of #</li>
@@ -3388,9 +3388,9 @@
 <li>- LvlReq: 18.0</li>
 <li>- Properties:
 <ul>
-<li>18 All Resistances +#</li>
+<li>18 All Resistances +</li>
 <li>60 +% Enhanced Defense</li>
-<li>30 +# to Life</li>
+<li>30 + to Life</li>
 <li>18 - 5 % Chance to cast level # [Skill] when struck</li>
 </ul>
 </li>
@@ -3403,10 +3403,10 @@
 <li>- LvlReq: 13.0</li>
 <li>- Properties:
 <ul>
-<li>25 - 35 +# Defense</li>
+<li>25 - 35 + Defense</li>
 <li>30 +% Faster Run/Walk</li>
 <li>25 % Better Chance of Getting Magic Items</li>
-<li>20 +# to Dexterity</li>
+<li>20 + to Dexterity</li>
 <li>25 - 35 Adds #-# Fire Damage</li>
 </ul>
 </li>
@@ -3450,7 +3450,7 @@
 <li>30 +% Faster Hit Recovery</li>
 <li>35 % Chance of Crushing Blow</li>
 <li>15 % Deadly Strike</li>
-<li>15 +# to Strength</li>
+<li>15 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -3470,19 +3470,19 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 175 +# Defense</li>
+<li>- 175 + Defense</li>
 <li>- nan - nan % Better Chance of Getting Magic Items (Based on Character Level)</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
-<li>- 20 Replenish Life +#</li>
-<li>- 15 +# to Dexterity</li>
-<li>- 50 All Resistances +#</li>
-<li>- 20 +# to Strength</li>
-<li>- 100 +# to Mana</li>
-<li>- 2 +# to Fire Skills</li>
+<li>- 1 + to All Skills</li>
+<li>- 20 Replenish Life +</li>
+<li>- 15 + to Dexterity</li>
+<li>- 50 All Resistances +</li>
+<li>- 20 + to Strength</li>
+<li>- 100 + to Mana</li>
+<li>- 2 + to Fire Skills</li>
 <li>- 12 Increase Maximum Life %</li>
 </ul>
 </li>
@@ -3499,13 +3499,13 @@
 <li>- LvlReq: 78.0</li>
 <li>- Properties:
 <ul>
-<li>35 +# to Energy</li>
+<li>35 + to Energy</li>
 <li>150 +% Enhanced Damage</li>
 <li>69 - 11 Level # [Skill] (#/# Charges)</li>
 <li>30 +% Faster Cast Rate</li>
 <li>6 - 45 Adds #-# Lightning Damage</li>
-<li>70 +# to Mana</li>
-<li>1 +# to All Skills</li>
+<li>70 + to Mana</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -3518,11 +3518,11 @@
 <li>- Properties:
 <ul>
 <li>-60 Requirements -%</li>
-<li>65 +# to Life</li>
-<li>25 All Resistances +#</li>
+<li>65 + to Life</li>
+<li>25 All Resistances +</li>
 <li>45 % Damage Taken Goes To Mana</li>
-<li>1 +# to All Skills</li>
-<li>300 +# Defense</li>
+<li>1 + to All Skills</li>
+<li>300 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -3534,10 +3534,10 @@
 <li>- LvlReq: 28.0</li>
 <li>- Properties:
 <ul>
-<li>75 +# Defense</li>
+<li>75 + Defense</li>
 <li>25 - 35 Adds #-# Fire Damage</li>
-<li>5 +# to Light Radius</li>
-<li>15 +# to Strength</li>
+<li>5 + to Light Radius</li>
+<li>15 + to Strength</li>
 <li>12 - 5 % Chance to cast level # [Skill] when struck</li>
 </ul>
 </li>
@@ -3558,19 +3558,19 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 50 +# Defense</li>
+<li>- 50 + Defense</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 75 +# to Attack Rating</li>
+<li>- 75 + to Attack Rating</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
-<li>- 50 +# to Mana</li>
+<li>- 50 + to Mana</li>
 <li>- 4 % Life stolen per hit</li>
 </ul>
 </li>
@@ -3589,7 +3589,7 @@
 <ul>
 <li>35 % Better Chance of Getting Magic Items</li>
 <li>8 Attacker Takes Damage of #</li>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -3602,9 +3602,9 @@
 <li>- Properties:
 <ul>
 <li>40 +% Faster Run/Walk</li>
-<li>100 +# to Attack Rating</li>
-<li>5 +# to Strength</li>
-<li>10 +# to Dexterity</li>
+<li>100 + to Attack Rating</li>
+<li>5 + to Strength</li>
+<li>10 + to Dexterity</li>
 </ul>
 </li>
 </ul>
@@ -3616,9 +3616,9 @@
 <li>- LvlReq: 28.0</li>
 <li>- Properties:
 <ul>
-<li>20 - 25 +# Defense</li>
+<li>20 - 25 + Defense</li>
 <li>20 +% Increased Attack Speed</li>
-<li>40 +# to Life</li>
+<li>40 + to Life</li>
 <li>30 - 36 Adds #-# Poison Damage Over # Seconds</li>
 </ul>
 </li>
@@ -3632,7 +3632,7 @@
 <li>- Properties:
 <ul>
 <li>75 +% Enhanced Damage</li>
-<li>25 +# to Mana</li>
+<li>25 + to Mana</li>
 <li>8 % Mana stolen per hit</li>
 <li>20 +% Faster Cast Rate</li>
 <li>25 - 75 Adds #-# Cold Damage</li>
@@ -3655,13 +3655,13 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 175 +# Defense</li>
+<li>- 175 + Defense</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
 <li>- nan - nan % Better Chance of Getting Magic Items (Based on Character Level)</li>
-<li>- 3 +# to Amazon Skill Levels</li>
+<li>- 3 + to Amazon Skill Levels</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
@@ -3671,11 +3671,11 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
-<li>- 20 Replenish Life +#</li>
-<li>- 15 +# to Dexterity</li>
-<li>- 50 All Resistances +#</li>
-<li>- 20 +# to Strength</li>
+<li>- 1 + to All Skills</li>
+<li>- 20 Replenish Life +</li>
+<li>- 15 + to Dexterity</li>
+<li>- 50 All Resistances +</li>
+<li>- 20 + to Strength</li>
 <li>- 12 Increase Maximum Life %</li>
 </ul>
 </li>
@@ -3692,8 +3692,8 @@
 <li>- LvlReq: 6.0</li>
 <li>- Properties:
 <ul>
-<li>10 +# to Dexterity</li>
-<li>20 +# to Attack Rating</li>
+<li>10 + to Dexterity</li>
+<li>20 + to Attack Rating</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -3710,18 +3710,18 @@
 <li>- LvlReq: 6.0</li>
 <li>- Properties:
 <ul>
-<li>35 +# to Energy</li>
+<li>35 + to Energy</li>
 <li>150 +% Enhanced Damage</li>
 <li>69 - 11 Level # [Skill] (#/# Charges)</li>
 <li>30 +% Faster Cast Rate</li>
 <li>6 - 45 Adds #-# Lightning Damage</li>
-<li>70 +# to Mana</li>
-<li>1 +# to All Skills</li>
+<li>70 + to Mana</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>nan - nan + to Attack Rating (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -3734,8 +3734,8 @@
 <li>- Properties:
 <ul>
 <li>25 +% Enhanced Defense</li>
-<li>25 All Resistances +#</li>
-<li>1 +# to All Skills</li>
+<li>25 All Resistances +</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -3758,7 +3758,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Attack Rating</li>
+<li>50 + to Attack Rating</li>
 <li>50 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -3772,13 +3772,13 @@
 <li>- Properties:
 <ul>
 <li>20 Fire Resist +%</li>
-<li>20 +# to Life</li>
-<li>1 +# to Amazon Skill Levels</li>
+<li>20 + to Life</li>
+<li>1 + to Amazon Skill Levels</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -3790,9 +3790,9 @@
 <li>- LvlReq: 25.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to Amazon Skill Levels</li>
+<li>1 + to Amazon Skill Levels</li>
 <li>20 % Increased Chance of Blocking</li>
-<li>10 +# to all Attributes</li>
+<li>10 + to all Attributes</li>
 </ul>
 </li>
 </ul>
@@ -3812,12 +3812,12 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 20 +# to Strength</li>
+<li>- 20 + to Strength</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 30 +# to Dexterity</li>
+<li>- 30 + to Dexterity</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
@@ -3827,12 +3827,12 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 All Resistances +#</li>
-<li>- 3 +# to Amazon Skill Levels</li>
-<li>- 2 +# to Fire Skills</li>
-<li>- 100 +# to Attack Rating</li>
+<li>- 50 All Resistances +</li>
+<li>- 3 + to Amazon Skill Levels</li>
+<li>- 2 + to Fire Skills</li>
+<li>- 100 + to Attack Rating</li>
 <li>- 100 % Better Chance of Getting Magic Items</li>
-<li>- 15 +# to Dexterity</li>
+<li>- 15 + to Dexterity</li>
 <li>- 45 +% to Fire Skill Damage</li>
 </ul>
 </li>
@@ -3849,16 +3849,16 @@
 <li>- LvlReq: 59.0</li>
 <li>- Properties:
 <ul>
-<li>150 +# Defense</li>
-<li>10 Replenish Life +#</li>
+<li>150 + Defense</li>
+<li>10 Replenish Life +</li>
 <li>30 +% Increased Attack Speed</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>50 % Bonus to Attack Rating</li>
-<li>25 All Resistances +#</li>
+<li>25 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -3873,9 +3873,9 @@
 <li>10 - 3 % Chance to cast level # [Skill] when struck</li>
 <li>-30 Requirements -%</li>
 <li>5 - 12 Magic Damage Reduced by #</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
-<li>nan - nan +# Defense (Based on Character Level)</li>
-<li>350 +# Defense</li>
+<li>2 + to [Class Skill Tab] Skills</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
+<li>350 + Defense</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -3892,11 +3892,11 @@
 <li>- LvlReq: 32.0</li>
 <li>- Properties:
 <ul>
-<li>45 - 50 +# Defense</li>
+<li>45 - 50 + Defense</li>
 <li>6 - 18 Adds #-# Fire Damage</li>
 <li>1 Half Freeze Duration</li>
 <li>25 % Better Chance of Getting Magic Items</li>
-<li>15 +# to Dexterity</li>
+<li>15 + to Dexterity</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -3914,15 +3914,15 @@
 <li>- LvlReq: 45.0</li>
 <li>- Properties:
 <ul>
-<li>50 +# Defense</li>
+<li>50 + Defense</li>
 <li>20 +% Faster Run/Walk</li>
 <li>5 % Mana stolen per hit</li>
-<li>5 +# to Light Radius</li>
+<li>5 + to Light Radius</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>25 All Resistances +#</li>
+<li>25 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -3936,14 +3936,14 @@
 <ul>
 <li>205 +% Enhanced Damage</li>
 <li>40 +% Increased Attack Speed</li>
-<li>50 +# to Attack Rating</li>
+<li>50 + to Attack Rating</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>114 - 377 Adds #-# Fire Damage</li>
 <li>10 - 15 % Chance to cast level # [Skill] on striking</li>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 </ul>
 </li>
 </ul>
@@ -3968,7 +3968,7 @@
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 <li>- 25 Monster Magic Immunity is Sundered</li>
 </ul>
 </li>
@@ -3980,9 +3980,9 @@
 <li>Full Set Bonus
 <ul>
 <li>- 15 Monster Magic Immunity is Sundered</li>
-<li>- 2 +# to Paladin Skill Levels</li>
+<li>- 2 + to Paladin Skill Levels</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
-<li>- 2 +# to All Skills</li>
+<li>- 2 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -3998,7 +3998,7 @@
 <li>- LvlReq: 0.0</li>
 <li>- Properties:
 <ul>
-<li>1 - 2 +# to [Class Skill Tab] Skills</li>
+<li>1 - 2 + to [Class Skill Tab] Skills</li>
 <li>10 Damage Reduced by %</li>
 </ul>
 </li>
@@ -4013,7 +4013,7 @@
 <ul>
 <li>20 +% Increased Attack Speed</li>
 <li>10 - 15 % Chance of Crushing Blow</li>
-<li>10 +# to Dexterity</li>
+<li>10 + to Dexterity</li>
 </ul>
 </li>
 </ul>
@@ -4025,7 +4025,7 @@
 <li>- LvlReq: 2.0</li>
 <li>- Properties:
 <ul>
-<li>5 - 10 +# to all Attributes</li>
+<li>5 - 10 + to all Attributes</li>
 <li>5 +% to Maximum Poison Resist</li>
 <li>10 - 15 +% Faster Hit Recovery</li>
 </ul>
@@ -4040,7 +4040,7 @@
 <li>- Properties:
 <ul>
 <li>25 +% Faster Run/Walk</li>
-<li>5 +# to [Skill] ([Class] only)</li>
+<li>5 + to [Skill] ([Class] only)</li>
 </ul>
 </li>
 </ul>
@@ -4052,9 +4052,9 @@
 <li>- LvlReq: 19.0</li>
 <li>- Properties:
 <ul>
-<li>5 - 10 +# Lightning Absorb</li>
-<li>2 +# to Paladin Skill Levels</li>
-<li>1 - 3 +# to [Skill] ([Class] only)</li>
+<li>5 - 10 + Lightning Absorb</li>
+<li>2 + to Paladin Skill Levels</li>
+<li>1 - 3 + to [Skill] ([Class] only)</li>
 </ul>
 </li>
 </ul>
@@ -4068,7 +4068,7 @@
 <ul>
 <li>20 +% Faster Cast Rate</li>
 <li>25 +% Faster Block Rate</li>
-<li>1 - 2 +# to Paladin Skill Levels</li>
+<li>1 - 2 + to Paladin Skill Levels</li>
 </ul>
 </li>
 </ul>
@@ -4088,20 +4088,20 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 10 +# to Dexterity</li>
+<li>- 10 + to Dexterity</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 10 +# to Strength</li>
+<li>- 10 + to Strength</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to Assassin Skill Levels</li>
+<li>- 1 + to Assassin Skill Levels</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
 <li>- 15 +% Increased Attack Speed</li>
-<li>- 20 All Resistances +#</li>
+<li>- 20 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -4123,7 +4123,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 +# to Minimum Damage</li>
+<li>15 + to Minimum Damage</li>
 </ul>
 </li>
 </ul>
@@ -4137,12 +4137,12 @@
 <ul>
 <li>10 +% Increased Attack Speed</li>
 <li>75 +% Enhanced Defense</li>
-<li>25 - 35 +# to Life</li>
+<li>25 - 35 + to Life</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>2 +# to [Class Skill Tab] Skills</li>
+<li>2 + to [Class Skill Tab] Skills</li>
 </ul>
 </li>
 </ul>
@@ -4154,9 +4154,9 @@
 <li>- LvlReq: 5.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to Assassin Skill Levels</li>
-<li>15 - 25 +# Defense</li>
-<li>20 - 30 +# to Mana</li>
+<li>1 + to Assassin Skill Levels</li>
+<li>15 - 25 + Defense</li>
+<li>20 - 30 + to Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -4173,9 +4173,9 @@
 <li>- LvlReq: 9.0</li>
 <li>- Properties:
 <ul>
-<li>35 - 50 +# Defense</li>
-<li>15 +# to Dexterity</li>
-<li>15 +# to Strength</li>
+<li>35 - 50 + Defense</li>
+<li>15 + to Dexterity</li>
+<li>15 + to Strength</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -4200,20 +4200,20 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 10 +# to Vitality</li>
+<li>- 10 + to Vitality</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 10 +# to Energy</li>
+<li>- 10 + to Energy</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to Druid Skill Levels</li>
+<li>- 1 + to Druid Skill Levels</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
-<li>- 1 +# to [Class Skill Tab] Skills</li>
-<li>- 30 All Resistances +#</li>
+<li>- 1 + to [Class Skill Tab] Skills</li>
+<li>- 30 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -4229,8 +4229,8 @@
 <li>- LvlReq: 12.0</li>
 <li>- Properties:
 <ul>
-<li>40 - 50 +# to Mana</li>
-<li>40 - 50 +# to Life</li>
+<li>40 - 50 + to Mana</li>
+<li>40 - 50 + to Life</li>
 </ul>
 </li>
 </ul>
@@ -4261,12 +4261,12 @@
 <li>- Properties:
 <ul>
 <li>80 - 120 +% Enhanced Defense</li>
-<li>1 - 3 +# to [Class Skill Tab] Skills</li>
+<li>1 - 3 + to [Class Skill Tab] Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>3 Replenish Life +#</li>
+<li>3 Replenish Life +</li>
 <li>75 Regenerate Mana %</li>
 </ul>
 </li>
@@ -4279,13 +4279,13 @@
 <li>- LvlReq: 15.0</li>
 <li>- Properties:
 <ul>
-<li>30 - 40 +# Defense</li>
-<li>1 +# to Druid Skill Levels</li>
+<li>30 - 40 + Defense</li>
+<li>1 + to Druid Skill Levels</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>4 +# to [Skill] ([Class] only)</li>
+<li>4 + to [Skill] ([Class] only)</li>
 </ul>
 </li>
 </ul>
@@ -4305,20 +4305,20 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 10 +# to Energy</li>
+<li>- 10 + to Energy</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 10 +# to Dexterity</li>
+<li>- 10 + to Dexterity</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to Necromancer Skill Levels</li>
+<li>- 1 + to Necromancer Skill Levels</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
 <li>- 10 -% to Enemy Poison Resistance</li>
-<li>- 25 All Resistances +#</li>
+<li>- 25 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -4352,8 +4352,8 @@
 <li>- LvlReq: 15.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to Necromancer Skill Levels</li>
-<li>33 +# to Mana</li>
+<li>1 + to Necromancer Skill Levels</li>
+<li>33 + to Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -4376,7 +4376,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>77 +# Defense</li>
+<li>77 + Defense</li>
 <li>40 Regenerate Mana %</li>
 </ul>
 </li>
@@ -4389,13 +4389,13 @@
 <li>- LvlReq: 9.0</li>
 <li>- Properties:
 <ul>
-<li>20 - 25 +# to Life</li>
+<li>20 - 25 + to Life</li>
 <li>15 +% Faster Hit Recovery</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>20 +# Defense</li>
+<li>20 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -4415,7 +4415,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 60 +# to Mana</li>
+<li>- 60 + to Mana</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -4425,7 +4425,7 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to Sorceress Skill Levels</li>
+<li>- 1 + to Sorceress Skill Levels</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
 <li>- 10 +% to Fire Skill Damage</li>
 <li>- 10 +% to Cold Skill Damage</li>
@@ -4445,15 +4445,15 @@
 <li>- LvlReq: 15.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to Sorceress Skill Levels</li>
-<li>2 - 4 +# to Mana after each Kill</li>
+<li>1 + to Sorceress Skill Levels</li>
+<li>2 - 4 + to Mana after each Kill</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>1 +# to [Class Skill Tab] Skills</li>
-<li>1 +# to [Class Skill Tab] Skills</li>
-<li>1 +# to [Class Skill Tab] Skills</li>
+<li>1 + to [Class Skill Tab] Skills</li>
+<li>1 + to [Class Skill Tab] Skills</li>
+<li>1 + to [Class Skill Tab] Skills</li>
 </ul>
 </li>
 </ul>
@@ -4466,13 +4466,13 @@
 <li>- Properties:
 <ul>
 <li>75 - 105 +% Enhanced Defense</li>
-<li>20 All Resistances +#</li>
+<li>20 All Resistances +</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>10 % Damage Taken Goes To Mana</li>
-<li>nan - nan +# to Mana (Based on Character Level)</li>
+<li>nan - nan + to Mana (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -4484,7 +4484,7 @@
 <li>- LvlReq: 14.0</li>
 <li>- Properties:
 <ul>
-<li>20 - 30 +# Defense</li>
+<li>20 - 30 + Defense</li>
 <li>15 - 25 % Increased Chance of Blocking</li>
 </ul>
 </li>
@@ -4536,15 +4536,15 @@
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 30 +# to Life</li>
+<li>- 30 + to Life</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to Amazon Skill Levels</li>
+<li>- 1 + to Amazon Skill Levels</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
-<li>- 20 +# to Maximum Damage</li>
-<li>- 35 All Resistances +#</li>
+<li>- 20 + to Maximum Damage</li>
+<li>- 35 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -4578,12 +4578,12 @@
 <li>- LvlReq: 12.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>12 All Resistances +#</li>
+<li>12 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -4595,8 +4595,8 @@
 <li>- LvlReq: 14.0</li>
 <li>- Properties:
 <ul>
-<li>30 - 40 +# Defense</li>
-<li>15 +# to Dexterity</li>
+<li>30 - 40 + Defense</li>
+<li>15 + to Dexterity</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -4616,12 +4616,12 @@
 <li>- Properties:
 <ul>
 <li>5 - 10 Increase Maximum Life %</li>
-<li>5 - 10 +# to Mana</li>
+<li>5 - 10 + to Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 +# to Vitality</li>
+<li>10 + to Vitality</li>
 </ul>
 </li>
 </ul>
@@ -4641,20 +4641,20 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 8 +# Life after each Kill</li>
+<li>- 8 + Life after each Kill</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 4 +# to Mana after each Kill</li>
+<li>- 4 + to Mana after each Kill</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to Paladin Skill Levels</li>
+<li>- 1 + to Paladin Skill Levels</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
 <li>- 60 Poison Length Reduced by %</li>
-<li>- 30 All Resistances +#</li>
+<li>- 30 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -4670,13 +4670,13 @@
 <li>- LvlReq: 19.0</li>
 <li>- Properties:
 <ul>
-<li>75 - 100 +# Defense</li>
+<li>75 - 100 + Defense</li>
 <li>15 - 20 Lightning Resist +%</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>3 Replenish Life +#</li>
+<li>3 Replenish Life +</li>
 </ul>
 </li>
 </ul>
@@ -4724,13 +4724,13 @@
 <li>- LvlReq: 13.0</li>
 <li>- Properties:
 <ul>
-<li>20 - 30 +# Defense</li>
+<li>20 - 30 + Defense</li>
 <li>3 - 5 % Mana stolen per hit</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>20 +# to Life</li>
+<li>20 + to Life</li>
 </ul>
 </li>
 </ul>
@@ -4755,8 +4755,8 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
-<li>- 30 All Resistances +#</li>
+<li>- 1 + to All Skills</li>
+<li>- 30 All Resistances +</li>
 <li>- 75 % Better Chance of Getting Magic Items</li>
 <li>- 3 +% to Experience Gained</li>
 <li>- 150 % Extra Gold from Monsters</li>
@@ -4829,13 +4829,13 @@
 <li>- LvlReq: 14.0</li>
 <li>- Properties:
 <ul>
-<li>35 - 50 +# to Life</li>
-<li>10 - 15 All Resistances +#</li>
+<li>35 - 50 + to Life</li>
+<li>10 - 15 All Resistances +</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>20 +# Defense</li>
+<li>20 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -4873,12 +4873,12 @@
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 15 All Resistances +#</li>
+<li>- 15 All Resistances +</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 <li>- 5 % Mana stolen per hit</li>
 <li>- 5 % Life stolen per hit</li>
 <li>- 20 +% Faster Run/Walk</li>
@@ -4897,13 +4897,13 @@
 <li>- LvlReq: 22.0</li>
 <li>- Properties:
 <ul>
-<li>15 +# to Strength</li>
-<li>15 +# to Vitality</li>
+<li>15 + to Strength</li>
+<li>15 + to Vitality</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>20 +# to Life</li>
+<li>20 + to Life</li>
 <li>15 +% Faster Hit Recovery</li>
 </ul>
 </li>
@@ -4917,7 +4917,7 @@
 <li>- Properties:
 <ul>
 <li>100 - 125 +% Enhanced Defense</li>
-<li>10 - 15 All Resistances +#</li>
+<li>10 - 15 All Resistances +</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -4934,13 +4934,13 @@
 <li>- LvlReq: 22.0</li>
 <li>- Properties:
 <ul>
-<li>10 - 15 All Resistances +#</li>
+<li>10 - 15 All Resistances +</li>
 <li>6 - 8 Magic Damage Reduced by #</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>30 +# to Life</li>
+<li>30 + to Life</li>
 <li>15 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -4953,13 +4953,13 @@
 <li>- LvlReq: 22.0</li>
 <li>- Properties:
 <ul>
-<li>15 - 20 All Resistances +#</li>
+<li>15 - 20 All Resistances +</li>
 <li>20 - 30 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -4979,18 +4979,18 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 10 +# to all Attributes</li>
+<li>- 10 + to all Attributes</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 25 All Resistances +#</li>
+<li>- 25 All Resistances +</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
-<li>- 30 All Resistances +#</li>
+<li>- 1 + to All Skills</li>
+<li>- 30 All Resistances +</li>
 <li>- 15 - 6 % Chance to cast level # [Skill] when struck</li>
 <li>- 15 - 6 % Chance to cast level # [Skill] when struck</li>
 </ul>
@@ -5014,7 +5014,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 +# Cold Absorb</li>
+<li>10 + Cold Absorb</li>
 <li>10 +% to Maximum Cold Resist</li>
 <li>1 Cannot Be Frozen</li>
 </ul>
@@ -5034,7 +5034,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 +# Lightning Absorb</li>
+<li>10 + Lightning Absorb</li>
 <li>10 +% to Maximum Lightning Resist</li>
 </ul>
 </li>
@@ -5053,7 +5053,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 +# Fire Absorb</li>
+<li>10 + Fire Absorb</li>
 <li>10 +% to Maximum Fire Resist</li>
 </ul>
 </li>
@@ -5094,28 +5094,28 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 15 +# to Strength</li>
+<li>- 15 + to Strength</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 15 +# to Dexterity</li>
+<li>- 15 + to Dexterity</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 15 +# to Energy</li>
+<li>- 15 + to Energy</li>
 </ul>
 </li>
 <li>5 Partial Set Bonus
 <ul>
-<li>- 15 +# to Vitality</li>
+<li>- 15 + to Vitality</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
-<li>- 40 All Resistances +#</li>
+<li>- 2 + to All Skills</li>
+<li>- 40 All Resistances +</li>
 <li>- 100 % Better Chance of Getting Magic Items</li>
 <li>- 4 +% to Experience Gained</li>
 <li>- 200 % Extra Gold from Monsters</li>
@@ -5160,7 +5160,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>30 +# to Mana</li>
+<li>30 + to Mana</li>
 <li>50 Regenerate Mana %</li>
 </ul>
 </li>
@@ -5173,13 +5173,13 @@
 <li>- LvlReq: 10.0</li>
 <li>- Properties:
 <ul>
-<li>20 - 30 +# Defense</li>
-<li>2 - 5 Replenish Life +#</li>
+<li>20 - 30 + Defense</li>
+<li>2 - 5 Replenish Life +</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Life</li>
+<li>50 + to Life</li>
 <li>5 % Mana stolen per hit</li>
 </ul>
 </li>
@@ -5192,14 +5192,14 @@
 <li>- LvlReq: 10.0</li>
 <li>- Properties:
 <ul>
-<li>20 - 30 +# Defense</li>
+<li>20 - 30 + Defense</li>
 <li>20 +% Increased Attack Speed</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>5 % Life stolen per hit</li>
-<li>10 +# to Strength</li>
+<li>10 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -5218,7 +5218,7 @@
 <li>- Additional Properties:
 <ul>
 <li>20 +% Faster Hit Recovery</li>
-<li>10 +# to Dexterity</li>
+<li>10 + to Dexterity</li>
 </ul>
 </li>
 </ul>
@@ -5262,21 +5262,21 @@
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 20 +# to Strength</li>
+<li>- 20 + to Strength</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 20 +# to Dexterity</li>
+<li>- 20 + to Dexterity</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to Paladin Skill Levels</li>
-<li>- 60 All Resistances +#</li>
+<li>- 2 + to Paladin Skill Levels</li>
+<li>- 60 All Resistances +</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
-<li>- 100 +# to Life</li>
-<li>- 50 +# to Mana</li>
+<li>- 100 + to Life</li>
+<li>- 50 + to Mana</li>
 <li>- nan - nan Half Freeze Duration</li>
 </ul>
 </li>
@@ -5301,7 +5301,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 +# to Strength</li>
+<li>15 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -5316,7 +5316,7 @@
 <li>20 - 30 % Increased Chance of Blocking</li>
 <li>20 +% Faster Block Rate</li>
 <li>20 +% Faster Hit Recovery</li>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -5328,15 +5328,15 @@
 <li>- LvlReq: 40.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to Paladin Skill Levels</li>
-<li>25 - 50 +# to Life</li>
+<li>1 + to Paladin Skill Levels</li>
+<li>25 - 50 + to Life</li>
 <li>25 - 50 Lightning Resist +%</li>
 <li>60 - 80 Poison Length Reduced by %</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>25 +# to Mana</li>
+<li>25 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -5350,13 +5350,13 @@
 <ul>
 <li>160 - 190 +% Enhanced Damage</li>
 <li>20 - 40 Adds #-# Damage</li>
-<li>1 +# to Paladin Skill Levels</li>
+<li>1 + to Paladin Skill Levels</li>
 <li>1 Ignore Target's Defense</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+<li>nan - nan + to Maximum Damage (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -5376,7 +5376,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>3 Replenish Life +#</li>
+<li>3 Replenish Life +</li>
 </ul>
 </li>
 </ul>
@@ -5396,20 +5396,20 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 2 +# to [Skill] ([Class] only)</li>
+<li>- 2 + to [Skill] ([Class] only)</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 3 +# to [Skill] ([Class] only)</li>
+<li>- 3 + to [Skill] ([Class] only)</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to Necromancer Skill Levels</li>
-<li>- 20 +# Fire Absorb</li>
-<li>- 20 +# Cold Absorb</li>
-<li>- 20 +# Lightning Absorb</li>
+<li>- 2 + to Necromancer Skill Levels</li>
+<li>- 20 + Fire Absorb</li>
+<li>- 20 + Cold Absorb</li>
+<li>- 20 + Lightning Absorb</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -5426,14 +5426,14 @@
 <li>- LvlReq: 34.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
-<li>1 - 3 +# to [Class Skill Tab] Skills</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
+<li>1 - 3 + to [Class Skill Tab] Skills</li>
 <li>25 - 40 Lightning Resist +%</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Mana</li>
+<li>50 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -5446,7 +5446,7 @@
 <li>- Properties:
 <ul>
 <li>20 - 30 % Increased Chance of Blocking</li>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>25 - 40 Fire Resist +%</li>
 </ul>
 </li>
@@ -5466,8 +5466,8 @@
 <ul>
 <li>50 - 75 Regenerate Mana %</li>
 <li>10 +% Faster Cast Rate</li>
-<li>nan - nan +# to Mana (Based on Character Level)</li>
-<li>8 - 15 All Resistances +#</li>
+<li>nan - nan + to Mana (Based on Character Level)</li>
+<li>8 - 15 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -5479,7 +5479,7 @@
 <li>- LvlReq: 32.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>30 +% Faster Run/Walk</li>
 <li>25 - 40 Cold Resist +%</li>
 </ul>
@@ -5536,9 +5536,9 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +#  to Barbarian Skill Levels</li>
-<li>- 40 All Resistances +#</li>
-<li>- 25 +# to all Attributes</li>
+<li>- 2 +  to Barbarian Skill Levels</li>
+<li>- 40 All Resistances +</li>
+<li>- 25 + to all Attributes</li>
 <li>- 3 +% to Experience Gained</li>
 <li>- 125 % Better Chance of Getting Magic Items</li>
 </ul>
@@ -5556,14 +5556,14 @@
 <li>- LvlReq: 40.0</li>
 <li>- Properties:
 <ul>
-<li>1 +#  to Barbarian Skill Levels</li>
-<li>50 - 70 +# to Life</li>
+<li>1 +  to Barbarian Skill Levels</li>
+<li>50 - 70 + to Life</li>
 <li>100 +% Enhanced Defense</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 +# to Maximum Damage</li>
+<li>15 + to Maximum Damage</li>
 <li>15 +% Increased Attack Speed</li>
 </ul>
 </li>
@@ -5577,7 +5577,7 @@
 <li>- Properties:
 <ul>
 <li>180 - 220 +% Enhanced Defense</li>
-<li>20 - 30 All Resistances +#</li>
+<li>20 - 30 All Resistances +</li>
 <li>1 Socketed (#)</li>
 </ul>
 </li>
@@ -5642,19 +5642,19 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 3 +# to [Skill] ([Class] only)</li>
-<li>- 3 +# to [Skill] ([Class] only)</li>
+<li>- 3 + to [Skill] ([Class] only)</li>
+<li>- 3 + to [Skill] ([Class] only)</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 3 +# to [Skill] ([Class] only)</li>
+<li>- 3 + to [Skill] ([Class] only)</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to Druid Skill Levels</li>
-<li>- 50 All Resistances +#</li>
+<li>- 2 + to Druid Skill Levels</li>
+<li>- 50 All Resistances +</li>
 <li>- 30 % Bonus to Attack Rating</li>
 <li>- 3 +% to Experience Gained</li>
 <li>- 60 % Better Chance of Getting Magic Items</li>
@@ -5680,7 +5680,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+<li>nan - nan + to Maximum Damage (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -5693,7 +5693,7 @@
 <li>- Properties:
 <ul>
 <li>180 +% Enhanced Defense</li>
-<li>2 - 3 +# to [Class Skill Tab] Skills</li>
+<li>2 - 3 + to [Class Skill Tab] Skills</li>
 <li>2 Socketed (#)</li>
 <li>10 Increase Maximum Life %</li>
 </ul>
@@ -5720,7 +5720,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>35 All Resistances +#</li>
+<li>35 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -5733,14 +5733,14 @@
 <li>- Properties:
 <ul>
 <li>90 - 110 +% Enhanced Defense</li>
-<li>30 - 40 +# to Life</li>
-<li>10 - 15 All Resistances +#</li>
+<li>30 - 40 + to Life</li>
+<li>10 - 15 All Resistances +</li>
 <li>20 +% Faster Cast Rate</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Mana</li>
+<li>50 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -5760,7 +5760,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 150 +# to Attack Rating</li>
+<li>- 150 + to Attack Rating</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -5770,20 +5770,20 @@
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 10 +# to Dexterity</li>
+<li>- 10 + to Dexterity</li>
 </ul>
 </li>
 <li>5 Partial Set Bonus
 <ul>
-<li>- 10 +# to Dexterity</li>
+<li>- 10 + to Dexterity</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to Amazon Skill Levels</li>
-<li>- 50 All Resistances +#</li>
+<li>- 2 + to Amazon Skill Levels</li>
+<li>- 50 All Resistances +</li>
 <li>- 3 +% to Experience Gained</li>
-<li>- 75 +# to Life</li>
+<li>- 75 + to Life</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -5801,9 +5801,9 @@
 <li>- Properties:
 <ul>
 <li>120 - 150 +% Enhanced Defense</li>
-<li>15 +# to Dexterity</li>
+<li>15 + to Dexterity</li>
 <li>20 - 30 Cold Resist +%</li>
-<li>5 - 10 +# to Maximum Damage</li>
+<li>5 - 10 + to Maximum Damage</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -5822,14 +5822,14 @@
 <ul>
 <li>100 - 120 +% Enhanced Defense</li>
 <li>2 Socketed (#)</li>
-<li>nan - nan +# to Life (Based on Character Level)</li>
+<li>nan - nan + to Life (Based on Character Level)</li>
 <li>80 Poison Length Reduced by %</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>15 +% Increased Attack Speed</li>
-<li>25 +# to Life</li>
+<li>25 + to Life</li>
 </ul>
 </li>
 </ul>
@@ -5841,7 +5841,7 @@
 <li>- LvlReq: 40.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>20 +% Faster Cast Rate</li>
 <li>22 % Damage Taken Goes To Mana</li>
 <li>5 % Mana stolen per hit</li>
@@ -5856,9 +5856,9 @@
 <li>- LvlReq: 38.0</li>
 <li>- Properties:
 <ul>
-<li>10 +# to Strength</li>
+<li>10 + to Strength</li>
 <li>6 % Life stolen per hit</li>
-<li>40 - 50 +# to Mana</li>
+<li>40 - 50 + to Mana</li>
 <li>2 Knockback</li>
 </ul>
 </li>
@@ -5918,7 +5918,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 50 +# to Mana</li>
+<li>- 50 + to Mana</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -5928,11 +5928,11 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to Sorceress Skill Levels</li>
-<li>- 50 All Resistances +#</li>
+<li>- 2 + to Sorceress Skill Levels</li>
+<li>- 50 All Resistances +</li>
 <li>- 3 +% to Experience Gained</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
-<li>- 7 +# to Mana after each Kill</li>
+<li>- 7 + to Mana after each Kill</li>
 </ul>
 </li>
 </ul>
@@ -5948,7 +5948,7 @@
 <li>- LvlReq: 33.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>20 +% Faster Cast Rate</li>
 <li>20 Increase Maximum Mana %</li>
 </ul>
@@ -5965,13 +5965,13 @@
 <li>100 - 120 +% Enhanced Defense</li>
 <li>10 - 20 +% to Fire Skill Damage</li>
 <li>10 - 20 -% to Enemy Fire Resistance</li>
-<li>10 - 20 +# Fire Absorb</li>
+<li>10 - 20 + Fire Absorb</li>
 <li>35 - 50 Fire Resist +%</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>5 Replenish Life +#</li>
+<li>5 Replenish Life +</li>
 </ul>
 </li>
 </ul>
@@ -5986,7 +5986,7 @@
 <li>100 - 120 +% Enhanced Defense</li>
 <li>10 - 20 +% to Cold Skill Damage</li>
 <li>10 - 20 -% to Enemy Cold Resistance</li>
-<li>10 - 20 +# Cold Absorb</li>
+<li>10 - 20 + Cold Absorb</li>
 <li>35 - 50 Cold Resist +%</li>
 </ul>
 </li>
@@ -6007,7 +6007,7 @@
 <li>100 - 120 +% Enhanced Defense</li>
 <li>10 - 20 +% to Lightning Skill Damage</li>
 <li>10 - 20 -% to Enemy Lightning Resistance</li>
-<li>10 - 20 +# Lightning Absorb</li>
+<li>10 - 20 + Lightning Absorb</li>
 <li>35 - 50 Lightning Resist +%</li>
 </ul>
 </li>
@@ -6043,8 +6043,8 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
-<li>- 25 All Resistances +#</li>
+<li>- 2 + to All Skills</li>
+<li>- 25 All Resistances +</li>
 <li>- -7 +% to Experience Gained</li>
 <li>- 200 +% Enhanced Damage</li>
 <li>- 50 +% Increased Attack Speed</li>
@@ -6065,8 +6065,8 @@
 <ul>
 <li>6 - 9 % Life stolen per hit</li>
 <li>4 - 7 % Mana stolen per hit</li>
-<li>35 - 50 +# to Life</li>
-<li>60 - 80 +# to Mana</li>
+<li>35 - 50 + to Life</li>
+<li>60 - 80 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -6078,7 +6078,7 @@
 <li>- LvlReq: 45.0</li>
 <li>- Properties:
 <ul>
-<li>3 - 5 Replenish Life +#</li>
+<li>3 - 5 Replenish Life +</li>
 <li>45 - 70 Regenerate Mana %</li>
 <li>20 +% Faster Cast Rate</li>
 <li>25 - 35 % Better Chance of Getting Magic Items</li>
@@ -6093,10 +6093,10 @@
 <li>- LvlReq: 45.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>40 - 50 % Better Chance of Getting Magic Items</li>
-<li>10 +# to all Attributes</li>
-<li>15 - 25 All Resistances +#</li>
+<li>10 + to all Attributes</li>
+<li>15 - 25 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -6116,7 +6116,7 @@
 <ul>
 <li>100 % Extra Gold from Monsters</li>
 <li>50 % Better Chance of Getting Magic Items</li>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -6136,19 +6136,19 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- -1 Replenish Life +#</li>
+<li>- -1 Replenish Life +</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- -2 Replenish Life +#</li>
+<li>- -2 Replenish Life +</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
-<li>- 35 All Resistances +#</li>
-<li>- -2 Replenish Life +#</li>
+<li>- 2 + to All Skills</li>
+<li>- 35 All Resistances +</li>
+<li>- -2 Replenish Life +</li>
 <li>- 300 +% Damage to Undead</li>
 <li>- 1 Slain Monsters Rest in Peace</li>
 </ul>
@@ -6168,8 +6168,8 @@
 <ul>
 <li>125 - 155 +% Enhanced Defense</li>
 <li>15 Damage Reduced by %</li>
-<li>20 - 30 All Resistances +#</li>
-<li>-10 +# to Life</li>
+<li>20 - 30 All Resistances +</li>
+<li>-10 + to Life</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -6206,15 +6206,15 @@
 <li>- LvlReq: 39.0</li>
 <li>- Properties:
 <ul>
-<li>60 - 80 +# to Mana</li>
+<li>60 - 80 + to Mana</li>
 <li>25 +% Faster Cast Rate</li>
 <li>1 Socketed (#)</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 +# to Strength</li>
-<li>1 +# to Sorceress Skill Levels</li>
+<li>15 + to Strength</li>
+<li>1 + to Sorceress Skill Levels</li>
 </ul>
 </li>
 </ul>
@@ -6227,7 +6227,7 @@
 <li>- Properties:
 <ul>
 <li>80 - 120 +% Enhanced Defense</li>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>25 +% Faster Hit Recovery</li>
 </ul>
 </li>
@@ -6258,11 +6258,11 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 <li>- 25 - 50 Adds #-# Damage</li>
-<li>- 25 All Resistances +#</li>
+<li>- 25 All Resistances +</li>
 <li>- 30 +% Faster Hit Recovery</li>
-<li>- 20 +# Life after each Kill</li>
+<li>- 20 + Life after each Kill</li>
 </ul>
 </li>
 </ul>
@@ -6300,12 +6300,12 @@
 <li>120 - 150 +% Enhanced Defense</li>
 <li>1 Socketed (#)</li>
 <li>25 +% Faster Hit Recovery</li>
-<li>15 All Resistances +#</li>
+<li>15 All Resistances +</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>35 +# to Life</li>
+<li>35 + to Life</li>
 </ul>
 </li>
 </ul>
@@ -6319,12 +6319,12 @@
 <ul>
 <li>75 - 120 +% Enhanced Defense</li>
 <li>10 % Damage Taken Goes To Mana</li>
-<li>3 +# to Mana after each Kill</li>
+<li>3 + to Mana after each Kill</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>35 +# to Mana</li>
+<li>35 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -6344,13 +6344,13 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 15 All Resistances +#</li>
+<li>- 15 All Resistances +</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
-<li>- 25 All Resistances +#</li>
+<li>- 1 + to All Skills</li>
+<li>- 25 All Resistances +</li>
 <li>- 2 +% to Experience Gained</li>
 <li>- -15 +% Faster Run/Walk</li>
 </ul>
@@ -6368,8 +6368,8 @@
 <li>- LvlReq: 37.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
-<li>35 +# Fire Absorb</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
+<li>35 + Fire Absorb</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -6386,7 +6386,7 @@
 <li>- LvlReq: 37.0</li>
 <li>- Properties:
 <ul>
-<li>60 All Resistances +#</li>
+<li>60 All Resistances +</li>
 <li>100 +% Enhanced Defense</li>
 </ul>
 </li>
@@ -6433,7 +6433,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 25 All Resistances +#</li>
+<li>- 25 All Resistances +</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -6443,13 +6443,13 @@
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 3 +# to All Skills</li>
-<li>- 50 All Resistances +#</li>
+<li>- 3 + to All Skills</li>
+<li>- 50 All Resistances +</li>
 <li>- 3 +% to Experience Gained</li>
 <li>- 100 % Better Chance of Getting Magic Items</li>
 </ul>
@@ -6477,7 +6477,7 @@
 <ul>
 <li>15 Damage Reduced by #</li>
 <li>15 Magic Damage Reduced by #</li>
-<li>30 +# to Strength</li>
+<li>30 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -6512,14 +6512,14 @@
 <li>- Properties:
 <ul>
 <li>200 - 300 +% Enhanced Damage</li>
-<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+<li>nan - nan + to Maximum Damage (Based on Character Level)</li>
 <li>30 +% Increased Attack Speed</li>
 <li>2 Socketed (#)</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Life</li>
+<li>50 + to Life</li>
 </ul>
 </li>
 </ul>
@@ -6539,7 +6539,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>1 +#  to Barbarian Skill Levels</li>
+<li>1 +  to Barbarian Skill Levels</li>
 </ul>
 </li>
 </ul>
@@ -6551,16 +6551,16 @@
 <li>- LvlReq: 79.0</li>
 <li>- Properties:
 <ul>
-<li>2 +#  to Barbarian Skill Levels</li>
+<li>2 +  to Barbarian Skill Levels</li>
 <li>15 - 20 Damage Reduced by %</li>
-<li>15 - 25 +# to all Attributes</li>
+<li>15 - 25 + to all Attributes</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>3 +% to Experience Gained</li>
 <li>20 +% Increased Attack Speed</li>
-<li>nan - nan +# to Attack Rating (Based on Character Level)</li>
+<li>nan - nan + to Attack Rating (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -6595,8 +6595,8 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 4 +# to All Skills</li>
-<li>- 50 All Resistances +#</li>
+<li>- 4 + to All Skills</li>
+<li>- 50 All Resistances +</li>
 <li>- 5 +% to Experience Gained</li>
 </ul>
 </li>
@@ -6613,18 +6613,18 @@
 <li>- LvlReq: 59.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>15 All Resistances +#</li>
-<li>15 All Resistances +#</li>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>15 All Resistances +</li>
+<li>15 All Resistances +</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>100 % Extra Gold from Monsters</li>
 <li>25 % Better Chance of Getting Magic Items</li>
-<li>nan - nan +# to Mana (Based on Character Level)</li>
-<li>nan - nan +# to Life (Based on Character Level)</li>
+<li>nan - nan + to Mana (Based on Character Level)</li>
+<li>nan - nan + to Life (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -6636,14 +6636,14 @@
 <li>- LvlReq: 68.0</li>
 <li>- Properties:
 <ul>
-<li>2 +# to All Skills</li>
+<li>2 + to All Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>15 Damage Reduced by %</li>
 <li>120 +% Enhanced Defense</li>
-<li>15 All Resistances +#</li>
+<li>15 All Resistances +</li>
 <li>15 Magic Resist +%</li>
 <li>20 +% Faster Hit Recovery</li>
 <li>20 +% Faster Cast Rate</li>
@@ -6658,17 +6658,17 @@
 <li>- LvlReq: 63.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 +# Cold Absorb</li>
-<li>10 +# Lightning Absorb</li>
-<li>10 +# Fire Absorb</li>
+<li>10 + Cold Absorb</li>
+<li>10 + Lightning Absorb</li>
+<li>10 + Fire Absorb</li>
 <li>25 % Better Chance of Getting Magic Items</li>
 <li>50 Poison Length Reduced by %</li>
-<li>10 All Resistances +#</li>
+<li>10 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -6687,7 +6687,7 @@
 <ul>
 <li>40 % Increased Chance of Blocking</li>
 <li>40 +% Faster Block Rate</li>
-<li>15 Replenish Life +#</li>
+<li>15 Replenish Life +</li>
 <li>75 Regenerate Mana %</li>
 <li>15 Damage Reduced by %</li>
 <li>110 +% Enhanced Defense</li>
@@ -6702,7 +6702,7 @@
 <li>- LvlReq: 70.0</li>
 <li>- Properties:
 <ul>
-<li>2 +# to All Skills</li>
+<li>2 + to All Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -6732,23 +6732,23 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 10 +# to all Attributes</li>
+<li>- 10 + to all Attributes</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 20 +# to all Attributes</li>
+<li>- 20 + to all Attributes</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 20 +# to all Attributes</li>
+<li>- 20 + to all Attributes</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 4 +# to All Skills</li>
-<li>- 50 All Resistances +#</li>
+<li>- 4 + to All Skills</li>
+<li>- 50 All Resistances +</li>
 <li>- 4 +% to Experience Gained</li>
 <li>- 100 % Better Chance of Getting Magic Items</li>
 </ul>
@@ -6775,7 +6775,7 @@
 <li>- Additional Properties:
 <ul>
 <li>15 Damage Reduced by %</li>
-<li>15 All Resistances +#</li>
+<li>15 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -6795,8 +6795,8 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>25 +# to Dexterity</li>
-<li>25 +# to Strength</li>
+<li>25 + to Dexterity</li>
+<li>25 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -6838,7 +6838,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>25 % Chance of Crushing Blow</li>
 </ul>
 </li>
@@ -6859,9 +6859,9 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>2 +# to Druid Skill Levels</li>
-<li>135 +# to Life</li>
-<li>75 +# to Mana</li>
+<li>2 + to Druid Skill Levels</li>
+<li>135 + to Life</li>
+<li>75 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -6881,26 +6881,26 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 25 +# to Energy</li>
+<li>- 25 + to Energy</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 25 +# to Vitality</li>
+<li>- 25 + to Vitality</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 25 +# to Dexterity</li>
+<li>- 25 + to Dexterity</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 4 +# to All Skills</li>
-<li>- 50 All Resistances +#</li>
+<li>- 4 + to All Skills</li>
+<li>- 50 All Resistances +</li>
 <li>- 5 +% to Experience Gained</li>
 <li>- 100 % Better Chance of Getting Magic Items</li>
-<li>- 25 +# to Strength</li>
+<li>- 25 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -6916,7 +6916,7 @@
 <li>- LvlReq: 72.0</li>
 <li>- Properties:
 <ul>
-<li>2 +# to All Skills</li>
+<li>2 + to All Skills</li>
 <li>35 +% Faster Cast Rate</li>
 <li>75 Regenerate Mana %</li>
 <li>10 Damage Reduced by %</li>
@@ -6924,7 +6924,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>23 All Resistances +#</li>
+<li>23 All Resistances +</li>
 <li>35 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -6939,13 +6939,13 @@
 <ul>
 <li>120 - 165 +% Enhanced Defense</li>
 <li>20 +% Faster Hit Recovery</li>
-<li>1 +# to All Skills</li>
-<li>4 - 8 +# to Mana after each Kill</li>
+<li>1 + to All Skills</li>
+<li>4 - 8 + to Mana after each Kill</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>50 +# to Mana</li>
+<li>50 + to Mana</li>
 <li>22 % Damage Taken Goes To Mana</li>
 </ul>
 </li>
@@ -6958,7 +6958,7 @@
 <li>- LvlReq: 83.0</li>
 <li>- Properties:
 <ul>
-<li>3 +# to Necromancer Skill Levels</li>
+<li>3 + to Necromancer Skill Levels</li>
 <li>44 - 17 % Chance to cast level # [Skill] when struck</li>
 <li>20 - 40 % Increased Chance of Blocking</li>
 <li>30 +% Faster Block Rate</li>
@@ -6966,8 +6966,8 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>22 All Resistances +#</li>
-<li>55 +# to Mana</li>
+<li>22 All Resistances +</li>
+<li>55 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -6980,7 +6980,7 @@
 <li>- Properties:
 <ul>
 <li>100 +% Enhanced Defense</li>
-<li>nan - nan +# to Energy (Based on Character Level)</li>
+<li>nan - nan + to Energy (Based on Character Level)</li>
 <li>3 - 6 % Mana stolen per hit</li>
 <li>122 Adds #-# Magic Damage</li>
 </ul>
@@ -7002,15 +7002,15 @@
 <li>- Properties:
 <ul>
 <li>40 +% Faster Cast Rate</li>
-<li>1 +# to All Skills</li>
-<li>7 - 9 Replenish Life +#</li>
+<li>1 + to All Skills</li>
+<li>7 - 9 Replenish Life +</li>
 <li>20 Increase Maximum Life %</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>85 +# to Life</li>
-<li>77 +# to Mana</li>
+<li>85 + to Life</li>
+<li>77 + to Mana</li>
 <li>20 Magic Resist +%</li>
 </ul>
 </li>
@@ -7036,7 +7036,7 @@
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
@@ -7046,8 +7046,8 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 3 +# to All Skills</li>
-<li>- 50 All Resistances +#</li>
+<li>- 3 + to All Skills</li>
+<li>- 50 All Resistances +</li>
 <li>- 4 +% to Experience Gained</li>
 <li>- 100 % Better Chance of Getting Magic Items</li>
 <li>- 100 +% Enhanced Damage</li>
@@ -7068,14 +7068,14 @@
 <ul>
 <li>220 - 250 +% Enhanced Damage</li>
 <li>35 - 70 Adds #-# Damage</li>
-<li>1 - 3 +# to [Class Skill Tab] Skills</li>
+<li>1 - 3 + to [Class Skill Tab] Skills</li>
 <li>33 Piercing Attack</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>20 +% Increased Attack Speed</li>
-<li>2 +# to Amazon Skill Levels</li>
+<li>2 + to Amazon Skill Levels</li>
 </ul>
 </li>
 </ul>
@@ -7096,7 +7096,7 @@
 <li>- Additional Properties:
 <ul>
 <li>20 Damage Reduced by %</li>
-<li>25 All Resistances +#</li>
+<li>25 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -7110,13 +7110,13 @@
 <ul>
 <li>175 - 200 +% Enhanced Defense</li>
 <li>-35 Requirements -%</li>
-<li>35 +# to Dexterity</li>
+<li>35 + to Dexterity</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>75 +# to Life</li>
-<li>75 +# to Mana</li>
+<li>75 + to Life</li>
+<li>75 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -7136,7 +7136,7 @@
 <li>- Additional Properties:
 <ul>
 <li>20 % Better Chance of Getting Magic Items</li>
-<li>35 +# to Life</li>
+<li>35 + to Life</li>
 </ul>
 </li>
 </ul>
@@ -7149,14 +7149,14 @@
 <li>- Properties:
 <ul>
 <li>160 - 200 +% Enhanced Defense</li>
-<li>15 +# to all Attributes</li>
+<li>15 + to all Attributes</li>
 <li>15 -% to Enemy Lightning Resistance</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>25 +% to Lightning Skill Damage</li>
-<li>15 +# Life after each Kill</li>
+<li>15 + Life after each Kill</li>
 </ul>
 </li>
 </ul>
@@ -7176,7 +7176,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- -3 Replenish Life +#</li>
+<li>- -3 Replenish Life +</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -7186,8 +7186,8 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 5 +# to All Skills</li>
-<li>- 100 All Resistances +#</li>
+<li>- 5 + to All Skills</li>
+<li>- 100 All Resistances +</li>
 <li>- 50 % Deadly Strike</li>
 <li>- 50 % Chance of Crushing Blow</li>
 <li>- 1 Slain Monsters Rest in Peace</li>
@@ -7241,10 +7241,10 @@
 <li>- LvlReq: 76.0</li>
 <li>- Properties:
 <ul>
-<li>200 - 250 +# Defense</li>
+<li>200 - 250 + Defense</li>
 <li>50 +% Faster Run/Walk</li>
 <li>7 % Life stolen per hit</li>
-<li>15 - 25 +# to Dexterity</li>
+<li>15 - 25 + to Dexterity</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -7261,15 +7261,15 @@
 <li>- LvlReq: 70.0</li>
 <li>- Properties:
 <ul>
-<li>150 - 200 +# to Life</li>
-<li>75 - 100 +# to Mana</li>
-<li>1 - 2 +# to All Skills</li>
-<li>15 - 25 +# Life after each Kill</li>
+<li>150 - 200 + to Life</li>
+<li>75 - 100 + to Mana</li>
+<li>1 - 2 + to All Skills</li>
+<li>15 - 25 + Life after each Kill</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>7 +# to Mana after each Kill</li>
+<li>7 + to Mana after each Kill</li>
 </ul>
 </li>
 </ul>
@@ -7289,13 +7289,13 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 20 +# to all Attributes</li>
+<li>- 20 + to all Attributes</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
-<li>- 25 All Resistances +#</li>
+<li>- 2 + to All Skills</li>
+<li>- 25 All Resistances +</li>
 <li>- 50 +% Faster Run/Walk</li>
 <li>- 75 Regenerate Mana %</li>
 <li>- 300 - 500 Adds #-# Fire Damage</li>
@@ -7338,7 +7338,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+<li>nan - nan + to Maximum Damage (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -7377,18 +7377,18 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 50 +# to Life</li>
+<li>- 50 + to Life</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 50 +# to Mana</li>
+<li>- 50 + to Mana</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 25 All Resistances +#</li>
-<li>- 1 +# to All Skills</li>
+<li>- 25 All Resistances +</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -7405,8 +7405,8 @@
 <li>- Properties:
 <ul>
 <li>30 % Better Chance of Getting Magic Items</li>
-<li>2 +# to Light Radius</li>
-<li>25 - 35 +# Defense</li>
+<li>2 + to Light Radius</li>
+<li>25 - 35 + Defense</li>
 <li>10 +% Increased Attack Speed</li>
 <li>40 - 60 +% Enhanced Defense</li>
 <li>50 - 80 % Extra Gold from Monsters</li>
@@ -7421,8 +7421,8 @@
 <li>- LvlReq: 42.0</li>
 <li>- Properties:
 <ul>
-<li>10 +# to Vitality</li>
-<li>10 +# to Strength</li>
+<li>10 + to Vitality</li>
+<li>10 + to Strength</li>
 <li>30 - 50 % Better Chance of Getting Magic Items</li>
 <li>30 Durability: # of #</li>
 <li>25 +% Faster Run/Walk</li>
@@ -7441,7 +7441,7 @@
 <li>- LvlReq: 42.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>nan - nan % Better Chance of Getting Magic Items (Based on Character Level)</li>
 <li>160 - 200 +% Enhanced Defense</li>
 <li>60 Durability: # of #</li>
@@ -7451,8 +7451,8 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 +# to Vitality</li>
-<li>10 +# to Energy</li>
+<li>10 + to Vitality</li>
+<li>10 + to Energy</li>
 </ul>
 </li>
 </ul>
@@ -7466,14 +7466,14 @@
 <ul>
 <li>3 Magic Damage Reduced by #</li>
 <li>3 - 7 Attacker Takes Damage of #</li>
-<li>50 - 80 +# to Attack Rating</li>
+<li>50 - 80 + to Attack Rating</li>
 <li>10 - 15 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>15 % Better Chance of Getting Magic Items</li>
-<li>44 +# to Life</li>
+<li>44 + to Life</li>
 </ul>
 </li>
 </ul>
@@ -7485,10 +7485,10 @@
 <li>- LvlReq: 61.0</li>
 <li>- Properties:
 <ul>
-<li>2 +# to all Attributes</li>
-<li>nan - nan +# to Mana (Based on Character Level)</li>
-<li>nan - nan +# to Life (Based on Character Level)</li>
-<li>2 +# to All Skills</li>
+<li>2 + to all Attributes</li>
+<li>nan - nan + to Mana (Based on Character Level)</li>
+<li>nan - nan + to Life (Based on Character Level)</li>
+<li>2 + to All Skills</li>
 <li>50 % Better Chance of Getting Magic Items</li>
 <li>10 Damage Reduced by %</li>
 </ul>
@@ -7505,9 +7505,9 @@
 <li>2 Socketed (#)</li>
 <li>nan - nan % Extra Gold from Monsters (Based on Character Level)</li>
 <li>nan - nan % Better Chance of Getting Magic Items (Based on Character Level)</li>
-<li>15 +# to Mana</li>
+<li>15 + to Mana</li>
 <li>60 - 120 +% Enhanced Damage</li>
-<li>5 - 15 +# to Dexterity</li>
+<li>5 - 15 + to Dexterity</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -7553,8 +7553,8 @@
 <li>Full Set Bonus
 <ul>
 <li>- 200 % Better Chance of Getting Magic Items</li>
-<li>- 1 +# to All Skills</li>
-<li>- 35 All Resistances +#</li>
+<li>- 1 + to All Skills</li>
+<li>- 35 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -7572,13 +7572,13 @@
 <ul>
 <li>65 - 110 +% Enhanced Defense</li>
 <li>1 Socketed (#)</li>
-<li>15 - 25 All Resistances +#</li>
+<li>15 - 25 All Resistances +</li>
 <li>10 - 15 Damage Reduced by %</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -7598,7 +7598,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 5 Replenish Life +#</li>
+<li>- 5 Replenish Life +</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -7608,10 +7608,10 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 3 +# to All Skills</li>
+<li>- 3 + to All Skills</li>
 <li>- 30 Damage Reduced by %</li>
 <li>- 25 Magic Resist +%</li>
-<li>- 50 All Resistances +#</li>
+<li>- 50 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -7627,7 +7627,7 @@
 <li>- LvlReq: 31.0</li>
 <li>- Properties:
 <ul>
-<li>35 - 50 +# to Mana</li>
+<li>35 - 50 + to Mana</li>
 <li>15 +% Faster Cast Rate</li>
 <li>12 - 15 % Damage Taken Goes To Mana</li>
 </ul>
@@ -7635,7 +7635,7 @@
 <li>- Additional Properties:
 <ul>
 <li>25 - 35 Adds #-# Cold Damage</li>
-<li>25 +# to Mana</li>
+<li>25 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -7669,7 +7669,7 @@
 <ul>
 <li>30 +% Faster Hit Recovery</li>
 <li>1 - 5 +% to Experience Gained</li>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>175 - 195 +% Enhanced Defense</li>
 </ul>
 </li>
@@ -7688,15 +7688,15 @@
 <li>- LvlReq: 50.0</li>
 <li>- Properties:
 <ul>
-<li>35 - 50 +# to Life</li>
+<li>35 - 50 + to Life</li>
 <li>10 +% Faster Cast Rate</li>
-<li>80 - 120 +# Defense</li>
+<li>80 - 120 + Defense</li>
 <li>10 - 20 % Bonus to Attack Rating</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>2 Freezes Target +#</li>
+<li>2 Freezes Target +</li>
 </ul>
 </li>
 </ul>
@@ -7716,7 +7716,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -7726,7 +7726,7 @@
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 20 All Resistances +#</li>
+<li>- 20 All Resistances +</li>
 </ul>
 </li>
 <li>5 Partial Set Bonus
@@ -7736,7 +7736,7 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
+<li>- 2 + to All Skills</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
 <li>- 1 Slain Monsters Rest in Peace</li>
 <li>- 200 % Extra Gold from Monsters</li>
@@ -7765,7 +7765,7 @@
 <li>15 % Chance of Crushing Blow</li>
 <li>20 % Bonus to Attack Rating</li>
 <li>10 Damage Reduced by %</li>
-<li>250 +# Defense</li>
+<li>250 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -7783,11 +7783,11 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 All Resistances +#</li>
+<li>10 All Resistances +</li>
 <li>10 - 20 Adds #-# Damage</li>
 <li>10 Magic Resist +%</li>
 <li>nan - nan Attacker Takes Damage of # (Based on Character Level)</li>
-<li>313 +# Defense</li>
+<li>313 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -7799,8 +7799,8 @@
 <li>- LvlReq: 45.0</li>
 <li>- Properties:
 <ul>
-<li>70 - 100 +# to Life</li>
-<li>33 - 45 +# to Mana</li>
+<li>70 - 100 + to Life</li>
+<li>33 - 45 + to Mana</li>
 <li>2 Knockback</li>
 <li>120 - 170 +% Enhanced Defense</li>
 </ul>
@@ -7823,7 +7823,7 @@
 <ul>
 <li>2 Socketed (#)</li>
 <li>180 - 200 +% Enhanced Defense</li>
-<li>50 - 75 +# to Life</li>
+<li>50 - 75 + to Life</li>
 <li>22 - 40 Damage Reduced by #</li>
 <li>20 - 40 Magic Damage Reduced by #</li>
 </ul>
@@ -7847,7 +7847,7 @@
 <li>20 - 40 % Increased Chance of Blocking</li>
 <li>40 +% Faster Block Rate</li>
 <li>15 - 20 Damage Reduced by %</li>
-<li>35 - 50 All Resistances +#</li>
+<li>35 - 50 All Resistances +</li>
 <li>160 - 200 +% Enhanced Defense</li>
 <li>15 -% to Enemy Cold Resistance</li>
 <li>100 - 150 Adds #-# Cold Damage</li>
@@ -7863,16 +7863,16 @@
 <li>- Properties:
 <ul>
 <li>180 - 220 +% Enhanced Defense</li>
-<li>75 - 100 +# to Life</li>
-<li>35 - 50 +# to Mana</li>
-<li>15 - 20 +# to Dexterity</li>
-<li>15 - 25 +# to Strength</li>
+<li>75 - 100 + to Life</li>
+<li>35 - 50 + to Mana</li>
+<li>15 - 20 + to Dexterity</li>
+<li>15 - 25 + to Strength</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>1 Prevent Monster Heal</li>
-<li>2 +# to All Skills</li>
+<li>2 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -7892,26 +7892,26 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 1 +# to Necromancer Skill Levels</li>
+<li>- 1 + to Necromancer Skill Levels</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 1 +# to Necromancer Skill Levels</li>
+<li>- 1 + to Necromancer Skill Levels</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 1 +# to Necromancer Skill Levels</li>
+<li>- 1 + to Necromancer Skill Levels</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 30 All Resistances +#</li>
+<li>- 30 All Resistances +</li>
 <li>- 5 - 10 % Chance to cast level # [Skill] when struck</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
 <li>- 300 +% Damage to Undead</li>
-<li>- 3 +# to [Skill] ([Class] only)</li>
+<li>- 3 + to [Skill] ([Class] only)</li>
 </ul>
 </li>
 </ul>
@@ -7928,13 +7928,13 @@
 <li>- Properties:
 <ul>
 <li>100 - 120 +% Enhanced Defense</li>
-<li>1 +# to [Class Skill Tab] Skills</li>
+<li>1 + to [Class Skill Tab] Skills</li>
 <li>100 - 40 % Chance to cast level # [Skill] when you Level-Up</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Mana (Based on Character Level)</li>
+<li>nan - nan + to Mana (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -7966,9 +7966,9 @@
 <li>- LvlReq: 29.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>25 +% Faster Cast Rate</li>
-<li>1 - 5 Replenish Life +#</li>
+<li>1 - 5 Replenish Life +</li>
 <li>1 - 7 Level # [Skill] Aura When Equipped</li>
 </ul>
 </li>
@@ -7981,7 +7981,7 @@
 <li>- LvlReq: 50.0</li>
 <li>- Properties:
 <ul>
-<li>300 - 400 +# Defense</li>
+<li>300 - 400 + Defense</li>
 <li>10 - 15 Damage Reduced by %</li>
 <li>30 +% Faster Hit Recovery</li>
 </ul>
@@ -8003,7 +8003,7 @@
 <li>- LvlReq: 35.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>10 +% Increased Attack Speed</li>
 <li>50 - 75 % Better Chance of Getting Magic Items</li>
 </ul>
@@ -8030,19 +8030,19 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
 <li>- 100 - 2 % Chance to cast level # [Skill] when struck</li>
 <li>- 8 - 12 % Chance to cast level # [Skill] on striking</li>
-<li>- 30 All Resistances +#</li>
+<li>- 30 All Resistances +</li>
 <li>- 8 % Life stolen per hit</li>
 <li>- 8 % Mana stolen per hit</li>
 </ul>
@@ -8065,7 +8065,7 @@
 <li>15 +% Faster Cast Rate</li>
 <li>60 - 80 Poison Resist +%</li>
 <li>60 - 90 Poison Length Reduced by %</li>
-<li>40 - 70 +# to Mana</li>
+<li>40 - 70 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -8079,8 +8079,8 @@
 <ul>
 <li>80 - 120 +% Enhanced Defense</li>
 <li>25 +% Faster Run/Walk</li>
-<li>20 - 30 +# to Dexterity</li>
-<li>10 - 20 All Resistances +#</li>
+<li>20 - 30 + to Dexterity</li>
+<li>10 - 20 All Resistances +</li>
 <li>1222 Adds #-# Poison Damage Over # Seconds</li>
 </ul>
 </li>
@@ -8093,11 +8093,11 @@
 <li>- LvlReq: 36.0</li>
 <li>- Properties:
 <ul>
-<li>75 - 100 +# Defense</li>
-<li>15 - 20 +# Life after each Kill</li>
-<li>3 - 6 +# to Mana after each Kill</li>
-<li>20 - 30 +# to Energy</li>
-<li>20 - 30 +# to Vitality</li>
+<li>75 - 100 + Defense</li>
+<li>15 - 20 + Life after each Kill</li>
+<li>3 - 6 + to Mana after each Kill</li>
+<li>20 - 30 + to Energy</li>
+<li>20 - 30 + to Vitality</li>
 </ul>
 </li>
 </ul>
@@ -8139,7 +8139,7 @@
 <ul>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>Full Set Bonus
@@ -8147,7 +8147,7 @@
 <li>- 100 +% Enhanced Damage</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
 <li>- 25 - 2 % Chance to cast level # [Skill] when struck</li>
-<li>- 1 +# to [Skill] ([Class] only)</li>
+<li>- 1 + to [Skill] ([Class] only)</li>
 <li>- 15 Slows Target by %</li>
 </ul>
 </li>
@@ -8186,7 +8186,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>8 - 12 +# Life after each Kill</li>
+<li>8 - 12 + Life after each Kill</li>
 <li>45 - 135 Adds #-# Damage</li>
 </ul>
 </li>
@@ -8199,7 +8199,7 @@
 <li>- LvlReq: 62.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>20 - 30 % Increased Chance of Blocking</li>
 <li>20 +% Faster Block Rate</li>
 <li>1 Prevent Monster Heal</li>
@@ -8217,13 +8217,13 @@
 <ul>
 <li>100 - 125 +% Enhanced Defense</li>
 <li>20 +% Faster Run/Walk</li>
-<li>8 - 15 +# Kick Damage</li>
+<li>8 - 15 + Kick Damage</li>
 <li>3 - 6 % Mana stolen per hit</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>25 +# to Dexterity</li>
+<li>25 + to Dexterity</li>
 </ul>
 </li>
 </ul>
@@ -8243,7 +8243,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 20 +# to Dexterity</li>
+<li>- 20 + to Dexterity</li>
 </ul>
 </li>
 <li>Full Set Bonus
@@ -8251,8 +8251,8 @@
 <li>- 200 % Extra Gold from Monsters</li>
 <li>- 100 % Better Chance of Getting Magic Items</li>
 <li>- 3 +% to Experience Gained</li>
-<li>- 75 +# to Life</li>
-<li>- 350 +# Defense</li>
+<li>- 75 + to Life</li>
+<li>- 350 + Defense</li>
 <li>- 15 % Increased Chance of Blocking</li>
 </ul>
 </li>
@@ -8269,9 +8269,9 @@
 <li>- LvlReq: 34.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>1 Cannot Be Frozen</li>
-<li>250 - 350 +# Defense</li>
+<li>250 - 350 + Defense</li>
 <li>10 - 20 -% to Enemy Cold Resistance</li>
 </ul>
 </li>
@@ -8284,9 +8284,9 @@
 <li>- LvlReq: 31.0</li>
 <li>- Properties:
 <ul>
-<li>2 +# to All Skills</li>
+<li>2 + to All Skills</li>
 <li>20 +% Faster Cast Rate</li>
-<li>35 - 50 +# to Mana</li>
+<li>35 - 50 + to Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -8303,11 +8303,11 @@
 <li>- LvlReq: 64.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>40 - 75 % Better Chance of Getting Magic Items</li>
 <li>35 +% Faster Block Rate</li>
 <li>30 +% Faster Hit Recovery</li>
-<li>15 - 25 +# to Strength</li>
+<li>15 - 25 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -8327,7 +8327,7 @@
 <ul>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
+<li>- 2 + to All Skills</li>
 <li>- 1 Slain Monsters Rest in Peace</li>
 <li>- 25 - 12 % Chance to cast level # [Skill] when struck</li>
 <li>- 200 - 250 Adds #-# Cold Damage</li>
@@ -8348,13 +8348,13 @@
 <ul>
 <li>120 - 200 +% Enhanced Defense</li>
 <li>15 - 25 Damage Reduced by %</li>
-<li>15 - 25 All Resistances +#</li>
+<li>15 - 25 All Resistances +</li>
 <li>1 - 2 +% to Experience Gained</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -8386,7 +8386,7 @@
 <li>- LvlReq: 43.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>10 - 20 % Increased Chance of Blocking</li>
 <li>1 Ignore Target's Defense</li>
 <li>35 - 50 +% Enhanced Damage</li>
@@ -8409,7 +8409,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -8424,15 +8424,15 @@
 </li>
 <li>5 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
 <li>- nan - nan % Extra Gold from Monsters (Based on Character Level)</li>
-<li>- 40 All Resistances +#</li>
+<li>- 40 All Resistances +</li>
 <li>- 30 +% Increased Attack Speed</li>
-<li>- 40 +# to Maximum Damage</li>
+<li>- 40 + to Maximum Damage</li>
 </ul>
 </li>
 </ul>
@@ -8455,8 +8455,8 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 +# Life after each Kill</li>
-<li>3 +# to Mana after each Kill</li>
+<li>10 + Life after each Kill</li>
+<li>3 + to Mana after each Kill</li>
 </ul>
 </li>
 </ul>
@@ -8468,8 +8468,8 @@
 <li>- LvlReq: 44.0</li>
 <li>- Properties:
 <ul>
-<li>35 - 50 +# to Minimum Damage</li>
-<li>100 - 140 +# to Maximum Damage</li>
+<li>35 - 50 + to Minimum Damage</li>
+<li>100 - 140 + to Maximum Damage</li>
 <li>4 - 20 % Chance to cast level # [Skill] when struck</li>
 <li>200 +% Damage to Demons</li>
 <li>10 - 15 Fire Absorb %</li>
@@ -8487,13 +8487,13 @@
 <ul>
 <li>5 +% Increased Attack Speed</li>
 <li>10 +% Faster Cast Rate</li>
-<li>8 - 15 +# to all Attributes</li>
-<li>1 +# to All Skills</li>
+<li>8 - 15 + to all Attributes</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>40 +# to Life</li>
+<li>40 + to Life</li>
 </ul>
 </li>
 </ul>
@@ -8512,7 +8512,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -8525,7 +8525,7 @@
 <li>- Properties:
 <ul>
 <li>130 - 150 +% Enhanced Defense</li>
-<li>5 - 8 Replenish Life +#</li>
+<li>5 - 8 Replenish Life +</li>
 <li>10 - 25 % Increased Chance of Blocking</li>
 <li>20 +% Faster Block Rate</li>
 <li>20 +% Faster Hit Recovery</li>
@@ -8540,17 +8540,17 @@
 <li>- LvlReq: 21.0</li>
 <li>- Properties:
 <ul>
-<li>25 - 35 +# Defense</li>
-<li>10 +# to Dexterity</li>
+<li>25 - 35 + Defense</li>
+<li>10 + to Dexterity</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>25 % Better Chance of Getting Magic Items</li>
 <li>30 +% Faster Run/Walk</li>
-<li>15 All Resistances +#</li>
-<li>nan - nan +# to Mana (Based on Character Level)</li>
-<li>nan - nan +# to Life (Based on Character Level)</li>
+<li>15 All Resistances +</li>
+<li>nan - nan + to Mana (Based on Character Level)</li>
+<li>nan - nan + to Life (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -8585,12 +8585,12 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 <li>- nan - nan % Better Chance of Getting Magic Items (Based on Character Level)</li>
 <li>- 10 % Chance to cast level # [Skill] on striking</li>
 <li>- 1 Prevent Monster Heal</li>
 <li>- 800 Adds #-# Poison Damage Over # Seconds</li>
-<li>- 35 All Resistances +#</li>
+<li>- 35 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -8608,8 +8608,8 @@
 <ul>
 <li>170 - 210 +% Enhanced Defense</li>
 <li>30 +% Faster Hit Recovery</li>
-<li>nan - nan +# to Life (Based on Character Level)</li>
-<li>nan - nan +# to Mana (Based on Character Level)</li>
+<li>nan - nan + to Life (Based on Character Level)</li>
+<li>nan - nan + to Mana (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -8639,7 +8639,7 @@
 <ul>
 <li>125 +% Enhanced Defense</li>
 <li>15 Damage Reduced by %</li>
-<li>15 - 20 All Resistances +#</li>
+<li>15 - 20 All Resistances +</li>
 <li>1 Socketed (#)</li>
 </ul>
 </li>
@@ -8658,14 +8658,14 @@
 <li>- LvlReq: 70.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>25 Increase Maximum Life %</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>10 +% Faster Cast Rate</li>
-<li>30 +# to Mana</li>
+<li>30 + to Mana</li>
 <li>50 Regenerate Mana %</li>
 </ul>
 </li>
@@ -8678,9 +8678,9 @@
 <li>- LvlReq: 50.0</li>
 <li>- Properties:
 <ul>
-<li>1 - 2 +#  to Barbarian Skill Levels</li>
+<li>1 - 2 +  to Barbarian Skill Levels</li>
 <li>20 - 30 +% Enhanced Damage</li>
-<li>10 - 15 +# to Minimum Damage</li>
+<li>10 - 15 + to Minimum Damage</li>
 <li>10 +% Increased Attack Speed</li>
 </ul>
 </li>
@@ -8701,12 +8701,12 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
@@ -8742,7 +8742,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>200 +# Defense</li>
+<li>200 + Defense</li>
 <li>50 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -8756,7 +8756,7 @@
 <li>- Properties:
 <ul>
 <li>200 - 250 +% Enhanced Damage</li>
-<li>225 - 250 +# Defense</li>
+<li>225 - 250 + Defense</li>
 <li>10 - 15 +% to Cold Skill Damage</li>
 <li>15 - 20 -% to Enemy Cold Resistance</li>
 </ul>
@@ -8783,7 +8783,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>25 All Resistances +#</li>
+<li>25 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -8795,9 +8795,9 @@
 <li>- LvlReq: 65.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>75 - 100 +% Enhanced Defense</li>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>30 +% Faster Cast Rate</li>
 <li>75 Regenerate Mana %</li>
 <li>20 - 50 % Better Chance of Getting Magic Items</li>
@@ -8813,8 +8813,8 @@
 <li>- Properties:
 <ul>
 <li>180 - 220 +% Enhanced Defense</li>
-<li>1 - 3 +# to [Class Skill Tab] Skills</li>
-<li>30 - 50 +# to Life</li>
+<li>1 - 3 + to [Class Skill Tab] Skills</li>
+<li>30 - 50 + to Life</li>
 <li>5 % Life stolen per hit</li>
 </ul>
 </li>
@@ -8835,14 +8835,14 @@
 <ul>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
 <li>- 300 % Better Chance of Getting Magic Items</li>
 <li>- 25 - 50 Adds #-# Damage</li>
-<li>- 2 +# to All Skills</li>
+<li>- 2 + to All Skills</li>
 <li>- 30 Piercing Attack</li>
 </ul>
 </li>
@@ -8881,8 +8881,8 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
-<li>50 +# to Minimum Damage</li>
+<li>nan - nan + to Maximum Damage (Based on Character Level)</li>
+<li>50 + to Minimum Damage</li>
 </ul>
 </li>
 </ul>
@@ -8897,7 +8897,7 @@
 <li>160 - 200 +% Enhanced Defense</li>
 <li>5 - 10 Adds #-# Damage</li>
 <li>20 - 30 +% Enhanced Damage</li>
-<li>15 +# to Strength</li>
+<li>15 + to Strength</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -8922,17 +8922,17 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 15 +# to Energy</li>
+<li>- 15 + to Energy</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 15 +# to Vitality</li>
+<li>- 15 + to Vitality</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 3 +# to All Skills</li>
+<li>- 3 + to All Skills</li>
 <li>- 25 % Bonus to Attack Rating</li>
 <li>- 30 +% Faster Cast Rate</li>
 </ul>
@@ -8951,8 +8951,8 @@
 <li>- Properties:
 <ul>
 <li>150 - 190 +% Enhanced Defense</li>
-<li>75 - 100 +# to Life</li>
-<li>20 - 30 Replenish Life +#</li>
+<li>75 - 100 + to Life</li>
+<li>20 - 30 Replenish Life +</li>
 <li>100 - 150 Regenerate Mana %</li>
 </ul>
 </li>
@@ -8970,7 +8970,7 @@
 <li>10 - 20 +% to Poison Skill Damage</li>
 <li>10 - 20 -% to Enemy Poison Resistance</li>
 <li>20 +% Faster Cast Rate</li>
-<li>1 - 2 +# to Necromancer Skill Levels</li>
+<li>1 - 2 + to Necromancer Skill Levels</li>
 </ul>
 </li>
 </ul>
@@ -8988,7 +8988,7 @@
 <li>- Additional Properties:
 <ul>
 <li>22 % Increased Chance of Blocking</li>
-<li>15 +# to Dexterity</li>
+<li>15 + to Dexterity</li>
 <li>25 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -9002,8 +9002,8 @@
 <li>- Properties:
 <ul>
 <li>120 - 130 +% Enhanced Defense</li>
-<li>55 - 75 +# to Mana</li>
-<li>2 - 4 +# to Mana after each Kill</li>
+<li>55 - 75 + to Mana</li>
+<li>2 - 4 + to Mana after each Kill</li>
 <li>1 - 2 +% to Experience Gained</li>
 </ul>
 </li>
@@ -9024,19 +9024,19 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
 <li>- 150 % Better Chance of Getting Magic Items</li>
-<li>- 100 +# to Life</li>
-<li>- 50 +# to Mana</li>
+<li>- 100 + to Life</li>
+<li>- 50 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -9053,7 +9053,7 @@
 <li>- Properties:
 <ul>
 <li>130 - 160 +% Enhanced Defense</li>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>15 Damage Reduced by %</li>
 <li>35 - 50 % Chance of Open Wounds</li>
 <li>50 Piercing Attack</li>
@@ -9090,7 +9090,7 @@
 <li>- Properties:
 <ul>
 <li>170 - 200 +% Enhanced Defense</li>
-<li>10 - 20 +# to all Attributes</li>
+<li>10 - 20 + to all Attributes</li>
 <li>1 - 2 +% to Experience Gained</li>
 <li>25 - 35 Fire Resist +%</li>
 </ul>
@@ -9110,14 +9110,14 @@
 <li>- Properties:
 <ul>
 <li>100 - 120 +% Enhanced Defense</li>
-<li>15 +# to Dexterity</li>
+<li>15 + to Dexterity</li>
 <li>300 % Extra Gold from Monsters</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>20 +% Faster Run/Walk</li>
-<li>100 +# to Attack Rating</li>
+<li>100 + to Attack Rating</li>
 </ul>
 </li>
 </ul>
@@ -9137,7 +9137,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
@@ -9147,12 +9147,12 @@
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 50 All Resistances +#</li>
+<li>- 50 All Resistances +</li>
 <li>- 50 Damage Reduced by %</li>
 </ul>
 </li>
@@ -9172,12 +9172,12 @@
 <li>180 - 220 +% Enhanced Defense</li>
 <li>20 +% Increased Attack Speed</li>
 <li>2 Socketed (#)</li>
-<li>55 +# to Life</li>
+<li>55 + to Life</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>8 Replenish Life +#</li>
+<li>8 Replenish Life +</li>
 </ul>
 </li>
 </ul>
@@ -9211,7 +9211,7 @@
 <li>130 - 150 +% Enhanced Defense</li>
 <li>25 +% Faster Run/Walk</li>
 <li>15 - 25 % Better Chance of Getting Magic Items</li>
-<li>15 - 25 +# Life after each Kill</li>
+<li>15 - 25 + Life after each Kill</li>
 </ul>
 </li>
 </ul>
@@ -9224,7 +9224,7 @@
 <li>- Properties:
 <ul>
 <li>20 +% Faster Cast Rate</li>
-<li>nan - nan +# to Mana (Based on Character Level)</li>
+<li>nan - nan + to Mana (Based on Character Level)</li>
 <li>25 Regenerate Mana %</li>
 </ul>
 </li>
@@ -9250,7 +9250,7 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -9270,10 +9270,10 @@
 <ul>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
-<li>- 350 +# to Attack Rating</li>
+<li>- 2 + to All Skills</li>
+<li>- 350 + to Attack Rating</li>
 <li>- 15 Slows Target by %</li>
-<li>- 5 +# to [Skill] ([Class] only)</li>
+<li>- 5 + to [Skill] ([Class] only)</li>
 </ul>
 </li>
 </ul>
@@ -9289,11 +9289,11 @@
 <li>- LvlReq: 51.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
-<li>300 - 400 +# Defense</li>
-<li>3 Hit Blinds Target +#</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
+<li>300 - 400 + Defense</li>
+<li>3 Hit Blinds Target +</li>
 <li>15 - 20 Magic Damage Reduced by #</li>
-<li>20 All Resistances +#</li>
+<li>20 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -9320,15 +9320,15 @@
 <li>- LvlReq: 43.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>20 - 25 % Better Chance of Getting Magic Items</li>
-<li>15 - 20 +# to Vitality</li>
-<li>15 - 20 +# to Energy</li>
+<li>15 - 20 + to Vitality</li>
+<li>15 - 20 + to Energy</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>3 - 5 Replenish Life +#</li>
+<li>3 - 5 Replenish Life +</li>
 </ul>
 </li>
 </ul>
@@ -9348,23 +9348,23 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 5 +# to All Skills</li>
-<li>- 25 +# to all Attributes</li>
+<li>- 5 + to All Skills</li>
+<li>- 25 + to all Attributes</li>
 <li>- 4 +% to Experience Gained</li>
 <li>- 125 % Better Chance of Getting Magic Items</li>
 <li>- 125 % Extra Gold from Monsters</li>
@@ -9384,7 +9384,7 @@
 <li>- Properties:
 <ul>
 <li>150 - 180 +% Enhanced Defense</li>
-<li>75 - 100 All Resistances +#</li>
+<li>75 - 100 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -9397,7 +9397,7 @@
 <li>- Properties:
 <ul>
 <li>220 - 270 +% Enhanced Damage</li>
-<li>200 - 300 +# to Maximum Damage</li>
+<li>200 - 300 + to Maximum Damage</li>
 <li>20 +% Increased Attack Speed</li>
 <li>1 - 3 Socketed (#)</li>
 </ul>
@@ -9437,8 +9437,8 @@
 <li>- LvlReq: 58.0</li>
 <li>- Properties:
 <ul>
-<li>175 - 200 +# to Life</li>
-<li>75 - 100 +# to Mana</li>
+<li>175 - 200 + to Life</li>
+<li>75 - 100 + to Mana</li>
 </ul>
 </li>
 </ul>
@@ -9458,12 +9458,12 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 25 All Resistances +#</li>
+<li>- 25 All Resistances +</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 25 All Resistances +#</li>
+<li>- 25 All Resistances +</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
@@ -9473,11 +9473,11 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 4 +# to All Skills</li>
+<li>- 4 + to All Skills</li>
 <li>- 75 % Better Chance of Getting Magic Items</li>
-<li>- 50 All Resistances +#</li>
-<li>- 20 +# Life after each Kill</li>
-<li>- 5 +# to Mana after each Kill</li>
+<li>- 50 All Resistances +</li>
+<li>- 20 + Life after each Kill</li>
+<li>- 5 + to Mana after each Kill</li>
 </ul>
 </li>
 </ul>
@@ -9493,9 +9493,9 @@
 <li>- LvlReq: 59.0</li>
 <li>- Properties:
 <ul>
-<li>3 - 4 +# to All Skills</li>
+<li>3 - 4 + to All Skills</li>
 <li>2 Socketed (#)</li>
-<li>300 - 500 +# Defense</li>
+<li>300 - 500 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -9507,7 +9507,7 @@
 <li>- LvlReq: 36.0</li>
 <li>- Properties:
 <ul>
-<li>2 +# to All Skills</li>
+<li>2 + to All Skills</li>
 <li>35 Increase Maximum Mana %</li>
 </ul>
 </li>
@@ -9526,16 +9526,16 @@
 <li>- LvlReq: 38.0</li>
 <li>- Properties:
 <ul>
-<li>2 +# to All Skills</li>
+<li>2 + to All Skills</li>
 <li>75 - 100 +% Enhanced Defense</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>50 % Better Chance of Getting Magic Items</li>
-<li>2 +# to all Attributes</li>
+<li>2 + to all Attributes</li>
 <li>40 Increase Maximum Life %</li>
-<li>150 +# Defense</li>
+<li>150 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -9547,8 +9547,8 @@
 <li>- LvlReq: 71.0</li>
 <li>- Properties:
 <ul>
-<li>2 +# to All Skills</li>
-<li>150 - 200 +# Defense</li>
+<li>2 + to All Skills</li>
+<li>150 - 200 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -9560,8 +9560,8 @@
 <li>- LvlReq: 66.0</li>
 <li>- Properties:
 <ul>
-<li>2 +# to All Skills</li>
-<li>125 - 175 +# Defense</li>
+<li>2 + to All Skills</li>
+<li>125 - 175 + Defense</li>
 </ul>
 </li>
 </ul>
@@ -9601,9 +9601,9 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 3 +# to All Skills</li>
+<li>- 3 + to All Skills</li>
 <li>- 100 % Extra Gold from Monsters</li>
-<li>- 25 All Resistances +#</li>
+<li>- 25 All Resistances +</li>
 <li>- 50 +% Enhanced Damage</li>
 </ul>
 </li>
@@ -9659,8 +9659,8 @@
 <li>40 +% Faster Block Rate</li>
 <li>10 - 15 Damage Reduced by %</li>
 <li>15 - 20 Damage Reduced by #</li>
-<li>10 - 15 +# Magic Absorb</li>
-<li>8 - 12 +# Life after each Kill</li>
+<li>10 - 15 + Magic Absorb</li>
+<li>8 - 12 + Life after each Kill</li>
 </ul>
 </li>
 </ul>
@@ -9672,10 +9672,10 @@
 <li>- LvlReq: 33.0</li>
 <li>- Properties:
 <ul>
-<li>35 - 50 +# to Life</li>
-<li>25 - 30 +# to Dexterity</li>
-<li>15 - 20 +# to Strength</li>
-<li>125 - 200 +# to Attack Rating</li>
+<li>35 - 50 + to Life</li>
+<li>25 - 30 + to Dexterity</li>
+<li>15 - 20 + to Strength</li>
+<li>125 - 200 + to Attack Rating</li>
 <li>nan - nan Attacker Takes Damage of # (Based on Character Level)</li>
 </ul>
 </li>
@@ -9688,17 +9688,17 @@
 <li>- LvlReq: 22.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>20 +% Faster Run/Walk</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 - 15 +# to Dexterity</li>
+<li>10 - 15 + to Dexterity</li>
 <li>30 Lightning Resist +%</li>
 <li>33 % Better Chance of Getting Magic Items</li>
 <li>8 - 15 +% to Lightning Skill Damage</li>
-<li>20 +# to Maximum Damage</li>
+<li>20 + to Maximum Damage</li>
 </ul>
 </li>
 </ul>
@@ -9711,7 +9711,7 @@
 <li>- Properties:
 <ul>
 <li>190 - 230 +% Enhanced Defense</li>
-<li>15 - 20 +# to Vitality</li>
+<li>15 - 20 + to Vitality</li>
 <li>10 - 15 Magic Damage Reduced by #</li>
 </ul>
 </li>
@@ -9738,26 +9738,26 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 1 - 15 All Resistances +#</li>
+<li>- 1 - 15 All Resistances +</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 1 - 20 All Resistances +#</li>
+<li>- 1 - 20 All Resistances +</li>
 </ul>
 </li>
 <li>4 Partial Set Bonus
 <ul>
-<li>- 10 - 40 All Resistances +#</li>
+<li>- 10 - 40 All Resistances +</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
+<li>- 2 + to All Skills</li>
 <li>- 50 % Better Chance of Getting Magic Items</li>
 <li>- nan - nan % Better Chance of Getting Magic Items (Based on Character Level)</li>
 <li>- 100 Attacker Takes Lightning Damage of #</li>
-<li>- 20 +# Lightning Absorb</li>
+<li>- 20 + Lightning Absorb</li>
 </ul>
 </li>
 </ul>
@@ -9776,8 +9776,8 @@
 <li>30 +% Faster Cast Rate</li>
 <li>20 +% Faster Hit Recovery</li>
 <li>25 +% Increased Attack Speed</li>
-<li>40 - 60 +# to Life</li>
-<li>nan - nan +# to Dexterity (Based on Character Level)</li>
+<li>40 - 60 + to Life</li>
+<li>nan - nan + to Dexterity (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -9792,13 +9792,13 @@
 <li>290 - 350 +% Enhanced Damage</li>
 <li>30 +% Increased Attack Speed</li>
 <li>12 - 15 % Life stolen per hit</li>
-<li>3 - 7 +# to Mana after each Kill</li>
+<li>3 - 7 + to Mana after each Kill</li>
 <li>2 Socketed (#)</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>nan - nan +# to Maximum Damage (Based on Character Level)</li>
+<li>nan - nan + to Maximum Damage (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -9811,10 +9811,10 @@
 <li>- Properties:
 <ul>
 <li>120 - 150 +% Enhanced Defense</li>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>5 % Mana stolen per hit</li>
 <li>1 - 2 +% to Experience Gained</li>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -9833,7 +9833,7 @@
 <ul>
 <li>25 - 35 +% Enhanced Damage</li>
 <li>10 - 20 Damage Reduced by %</li>
-<li>35 +# to Strength</li>
+<li>35 + to Strength</li>
 <li>-20 Requirements -%</li>
 </ul>
 </li>
@@ -9849,12 +9849,12 @@
 <li>250 +% Enhanced Defense</li>
 <li>12 - 3 % Chance to cast level # [Skill] on striking</li>
 <li>15 +% Increased Attack Speed</li>
-<li>10 - 15 +# to Dexterity</li>
+<li>10 - 15 + to Dexterity</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>45 +# to Life</li>
+<li>45 + to Life</li>
 </ul>
 </li>
 </ul>
@@ -9884,8 +9884,8 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
-<li>- 40 All Resistances +#</li>
+<li>- 2 + to All Skills</li>
+<li>- 40 All Resistances +</li>
 <li>- 20 +% Increased Attack Speed</li>
 <li>- nan - nan % Deadly Strike (Based on Character Level)</li>
 </ul>
@@ -9906,7 +9906,7 @@
 <li>230 - 300 +% Enhanced Defense</li>
 <li>75 - 100 +% Enhanced Damage</li>
 <li>25 - 50 Adds #-# Damage</li>
-<li>5 - 20 +# to Strength</li>
+<li>5 - 20 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -9927,8 +9927,8 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>10 +# to [Skill]</li>
-<li>6 +# to [Skill]</li>
+<li>10 + to [Skill]</li>
+<li>6 + to [Skill]</li>
 <li>20 - 100 Adds #-# Damage</li>
 </ul>
 </li>
@@ -9941,10 +9941,10 @@
 <li>- LvlReq: 81.0</li>
 <li>- Properties:
 <ul>
-<li>200 - 300 +# Defense</li>
+<li>200 - 300 + Defense</li>
 <li>50 - 75 +% Enhanced Damage</li>
 <li>15 - 30 Adds #-# Damage</li>
-<li>5 - 20 +# to Dexterity</li>
+<li>5 - 20 + to Dexterity</li>
 </ul>
 </li>
 </ul>
@@ -9956,10 +9956,10 @@
 <li>- LvlReq: 44.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>35 - 50 +% Enhanced Damage</li>
-<li>15 - 20 +# to Minimum Damage</li>
-<li>30 - 40 +# to Maximum Damage</li>
+<li>15 - 20 + to Minimum Damage</li>
+<li>30 - 40 + to Maximum Damage</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -9976,9 +9976,9 @@
 <li>- LvlReq: 56.0</li>
 <li>- Properties:
 <ul>
-<li>nan - nan +# Defense (Based on Character Level)</li>
+<li>nan - nan + Defense (Based on Character Level)</li>
 <li>40 - 60 +% Enhanced Damage</li>
-<li>20 - 30 +# to Maximum Damage</li>
+<li>20 - 30 + to Maximum Damage</li>
 <li>10 +% Increased Attack Speed</li>
 </ul>
 </li>
@@ -10014,9 +10014,9 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
-<li>- nan - nan +# to Life (Based on Character Level)</li>
-<li>- nan - nan +# to Mana (Based on Character Level)</li>
+<li>- 2 + to All Skills</li>
+<li>- nan - nan + to Life (Based on Character Level)</li>
+<li>- nan - nan + to Mana (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -10034,7 +10034,7 @@
 <ul>
 <li>150 - 190 +% Enhanced Defense</li>
 <li>20 +% Faster Hit Recovery</li>
-<li>3 - 5 Replenish Life +#</li>
+<li>3 - 5 Replenish Life +</li>
 <li>35 - 45 Fire Resist +%</li>
 </ul>
 </li>
@@ -10066,7 +10066,7 @@
 <li>20 - 30 % Increased Chance of Blocking</li>
 <li>100 - 13 Level # [Skill] (#/# Charges)</li>
 <li>25 +% Faster Block Rate</li>
-<li>25 - 35 All Resistances +#</li>
+<li>25 - 35 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -10079,8 +10079,8 @@
 <li>- Properties:
 <ul>
 <li>120 - 140 +% Enhanced Defense</li>
-<li>10 - 15 +# to Dexterity</li>
-<li>10 - 15 +# to Strength</li>
+<li>10 - 15 + to Dexterity</li>
+<li>10 - 15 + to Strength</li>
 <li>100 - 4 % Chance to cast level # [Skill] when you Kill an Enemy</li>
 <li>35 - 45 Lightning Resist +%</li>
 </ul>
@@ -10100,8 +10100,8 @@
 </li>
 <li>- Additional Properties:
 <ul>
-<li>30 +# to Life</li>
-<li>30 +# to Mana</li>
+<li>30 + to Life</li>
+<li>30 + to Mana</li>
 <li>1 - 100 Adds #-# Lightning Damage</li>
 </ul>
 </li>
@@ -10122,21 +10122,21 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 1 +# to All Skills</li>
+<li>- 1 + to All Skills</li>
 </ul>
 </li>
 <li>3 Partial Set Bonus
 <ul>
-<li>- 50 +# to Life</li>
+<li>- 50 + to Life</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
 <li>- 75 % Better Chance of Getting Magic Items</li>
-<li>- 30 All Resistances +#</li>
+<li>- 30 All Resistances +</li>
 <li>- 30 +% Faster Hit Recovery</li>
-<li>- 5 +# to Mana after each Kill</li>
-<li>- 1 +# to All Skills</li>
+<li>- 5 + to Mana after each Kill</li>
+<li>- 1 + to All Skills</li>
 <li>- 100 - 9 % Chance to cast level # [Skill] when struck</li>
 </ul>
 </li>
@@ -10153,9 +10153,9 @@
 <li>- LvlReq: 76.0</li>
 <li>- Properties:
 <ul>
-<li>600 - 800 +# Defense</li>
+<li>600 - 800 + Defense</li>
 <li>-35 Requirements -%</li>
-<li>1 - 3 +# to [Class Skill Tab] Skills</li>
+<li>1 - 3 + to [Class Skill Tab] Skills</li>
 <li>30 +% Faster Hit Recovery</li>
 <li>12 - 30 Level # [Skill] (#/# Charges)</li>
 </ul>
@@ -10173,7 +10173,7 @@
 <li>15 Damage Reduced by %</li>
 <li>-50 Requirements -%</li>
 <li>4 - 6 % Life stolen per hit</li>
-<li>4 Freezes Target +#</li>
+<li>4 Freezes Target +</li>
 <li>1 Half Freeze Duration</li>
 </ul>
 </li>
@@ -10188,8 +10188,8 @@
 <ul>
 <li>135 - 175 +% Enhanced Defense</li>
 <li>-60 Requirements -%</li>
-<li>35 +# to Mana</li>
-<li>1 +# to All Skills</li>
+<li>35 + to Mana</li>
+<li>1 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -10201,9 +10201,9 @@
 <li>- LvlReq: 40.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>20 +% Faster Cast Rate</li>
-<li>nan - nan +# to Mana (Based on Character Level)</li>
+<li>nan - nan + to Mana (Based on Character Level)</li>
 <li>45 Regenerate Mana %</li>
 <li>1 +% to Experience Gained</li>
 </ul>
@@ -10240,10 +10240,10 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
-<li>- 25 +# Fire Absorb</li>
-<li>- 25 +# Cold Absorb</li>
-<li>- 25 +# Lightning Absorb</li>
+<li>- 2 + to All Skills</li>
+<li>- 25 + Fire Absorb</li>
+<li>- 25 + Cold Absorb</li>
+<li>- 25 + Lightning Absorb</li>
 <li>- 70 Poison Length Reduced by %</li>
 </ul>
 </li>
@@ -10299,8 +10299,8 @@
 <ul>
 <li>110 - 130 +% Enhanced Defense</li>
 <li>10 - 15 Damage Reduced by %</li>
-<li>10 - 15 All Resistances +#</li>
-<li>1 +# to All Skills</li>
+<li>10 - 15 All Resistances +</li>
+<li>1 + to All Skills</li>
 <li>20 +% Increased Attack Speed</li>
 </ul>
 </li>
@@ -10314,10 +10314,10 @@
 <li>- Properties:
 <ul>
 <li>125 - 150 +% Enhanced Defense</li>
-<li>25 - 35 +# to Minimum Damage</li>
+<li>25 - 35 + to Minimum Damage</li>
 <li>75 % Extra Gold from Monsters</li>
 <li>30 +% Faster Hit Recovery</li>
-<li>1 +# to Paladin Skill Levels</li>
+<li>1 + to Paladin Skill Levels</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -10376,11 +10376,11 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
+<li>- 2 + to All Skills</li>
 <li>- 15 % Increased Chance of Blocking</li>
 <li>- 2 +% to Experience Gained</li>
 <li>- 30 +% Faster Run/Walk</li>
-<li>- 50 All Resistances +#</li>
+<li>- 50 All Resistances +</li>
 </ul>
 </li>
 </ul>
@@ -10427,7 +10427,7 @@
 <li>- Properties:
 <ul>
 <li>125 - 150 +% Enhanced Defense</li>
-<li>35 - 40 All Resistances +#</li>
+<li>35 - 40 All Resistances +</li>
 <li>75 - 100 -% to Enemy Lightning Resistance</li>
 <li>-75 Lightning Resist +%</li>
 </ul>
@@ -10480,7 +10480,7 @@
 <li>20 +% Increased Attack Speed</li>
 <li>2 - 3 Socketed (#)</li>
 <li>6 - 8 % Life stolen per hit</li>
-<li>5 +# to Light Radius</li>
+<li>5 + to Light Radius</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -10515,7 +10515,7 @@
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
+<li>- 2 + to All Skills</li>
 <li>- 66 % Chance of Crushing Blow</li>
 <li>- 150 +% Enhanced Damage</li>
 <li>- 25 - 50 Adds #-# Damage</li>
@@ -10554,7 +10554,7 @@
 <li>-25 Requirements -%</li>
 <li>6 % Life stolen per hit</li>
 <li>6 % Mana stolen per hit</li>
-<li>3 +#  to Barbarian Skill Levels</li>
+<li>3 +  to Barbarian Skill Levels</li>
 </ul>
 </li>
 <li>- Additional Properties:
@@ -10575,7 +10575,7 @@
 <li>130 - 160 +% Enhanced Defense</li>
 <li>15 +% Faster Run/Walk</li>
 <li>15 +% Faster Hit Recovery</li>
-<li>25 +# to Dexterity</li>
+<li>25 + to Dexterity</li>
 </ul>
 </li>
 </ul>
@@ -10590,7 +10590,7 @@
 <li>100 +% Enhanced Defense</li>
 <li>10 Damage Reduced by %</li>
 <li>15 - 25 % Chance of Crushing Blow</li>
-<li>60 - 90 +# to Life</li>
+<li>60 - 90 + to Life</li>
 </ul>
 </li>
 </ul>
@@ -10625,13 +10625,13 @@
 </li>
 <li>5 Partial Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
+<li>- 2 + to All Skills</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- 40 All Resistances +#</li>
-<li>- 20 Replenish Life +#</li>
+<li>- 40 All Resistances +</li>
+<li>- 20 Replenish Life +</li>
 <li>- 1 Slain Monsters Rest in Peace</li>
 </ul>
 </li>
@@ -10668,7 +10668,7 @@
 <li>260 - 300 +% Enhanced Damage</li>
 <li>15 % Deadly Strike</li>
 <li>15 % Chance of Crushing Blow</li>
-<li>-1 - -5 Replenish Life +#</li>
+<li>-1 - -5 Replenish Life +</li>
 <li>20 +% Increased Attack Speed</li>
 </ul>
 </li>
@@ -10678,7 +10678,7 @@
 <li>100 - 200 Adds #-# Cold Damage</li>
 <li>100 - 200 Adds #-# Fire Damage</li>
 <li>100 - 200 Adds #-# Lightning Damage</li>
-<li>250 +# to Maximum Damage</li>
+<li>250 + to Maximum Damage</li>
 </ul>
 </li>
 </ul>
@@ -10691,15 +10691,15 @@
 <li>- Properties:
 <ul>
 <li>80 - 110 +% Enhanced Defense</li>
-<li>35 - 50 +# to Life</li>
-<li>7 +# to Mana after each Kill</li>
-<li>6 Replenish Life +#</li>
+<li>35 - 50 + to Life</li>
+<li>7 + to Mana after each Kill</li>
+<li>6 Replenish Life +</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>50 Regenerate Mana %</li>
-<li>10 All Resistances +#</li>
+<li>10 All Resistances +</li>
 <li>35 % Better Chance of Getting Magic Items</li>
 </ul>
 </li>
@@ -10715,13 +10715,13 @@
 <li>180 - 210 +% Enhanced Defense</li>
 <li>-20 Requirements -%</li>
 <li>50 +% Faster Run/Walk</li>
-<li>-20 +# to Dexterity</li>
+<li>-20 + to Dexterity</li>
 <li>-20 +% Faster Hit Recovery</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
-<li>35 +# to Strength</li>
+<li>35 + to Strength</li>
 </ul>
 </li>
 </ul>
@@ -10733,11 +10733,11 @@
 <li>- LvlReq: 61.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
-<li>150 - 200 +# Defense</li>
-<li>30 +# to Mana</li>
+<li>1 + to All Skills</li>
+<li>150 - 200 + Defense</li>
+<li>30 + to Mana</li>
 <li>25 Poison Resist +%</li>
-<li>nan - nan +# to Energy (Based on Character Level)</li>
+<li>nan - nan + to Energy (Based on Character Level)</li>
 </ul>
 </li>
 </ul>
@@ -10749,9 +10749,9 @@
 <li>- LvlReq: 49.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
+<li>1 + to All Skills</li>
 <li>25 +% Enhanced Damage</li>
-<li>10 +# Life after each Kill</li>
+<li>10 + Life after each Kill</li>
 <li>1 - 2 +% to Experience Gained</li>
 <li>5 - 10 Reduces all Vendor Prices %</li>
 </ul>
@@ -10773,7 +10773,7 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- 2 +# to All Skills</li>
+<li>- 2 + to All Skills</li>
 </ul>
 </li>
 <li>Full Set Bonus
@@ -10781,7 +10781,7 @@
 <li>- 75 Piercing Attack</li>
 <li>- 13 - 31 % Chance to cast level # [Skill] when struck</li>
 <li>- 20 Slows Target by %</li>
-<li>- 40 All Resistances +#</li>
+<li>- 40 All Resistances +</li>
 <li>- 1 Prevent Monster Heal</li>
 <li>- 55 % Chance of Open Wounds</li>
 </ul>
@@ -10799,7 +10799,7 @@
 <li>- LvlReq: 80.0</li>
 <li>- Properties:
 <ul>
-<li>-5 +# to Light Radius</li>
+<li>-5 + to Light Radius</li>
 <li>140 - 160 +% Enhanced Defense</li>
 </ul>
 </li>
@@ -10812,9 +10812,9 @@
 <li>- LvlReq: 77.0</li>
 <li>- Properties:
 <ul>
-<li>1 +# to All Skills</li>
-<li>50 +# to Life</li>
-<li>50 +# to Mana</li>
+<li>1 + to All Skills</li>
+<li>50 + to Life</li>
+<li>50 + to Mana</li>
 <li>10 Damage Reduced by %</li>
 <li>20 - 25 Magic Damage Reduced by #</li>
 </ul>
@@ -10833,9 +10833,9 @@
 <li>- LvlReq: 74.0</li>
 <li>- Properties:
 <ul>
-<li>2 +# to All Skills</li>
+<li>2 + to All Skills</li>
 <li>35 - 50 % Better Chance of Getting Magic Items</li>
-<li>25 Replenish Life +#</li>
+<li>25 Replenish Life +</li>
 <li>50 - 75 Regenerate Mana %</li>
 </ul>
 </li>
@@ -10857,7 +10857,7 @@
 <li>- Additional Properties:
 <ul>
 <li>25 +% Increased Attack Speed</li>
-<li>1 +#  to Barbarian Skill Levels</li>
+<li>1 +  to Barbarian Skill Levels</li>
 </ul>
 </li>
 </ul>
@@ -10877,16 +10877,16 @@
 <ul>
 <li>2 Partial Set Bonus
 <ul>
-<li>- -15 Replenish Life +#</li>
+<li>- -15 Replenish Life +</li>
 </ul>
 </li>
 <li>Full Set Bonus
 <ul>
-<li>- -45 Replenish Life +#</li>
+<li>- -45 Replenish Life +</li>
 <li>- -90 +% to Experience Gained</li>
 <li>- 100 +% to Poison Skill Damage</li>
 <li>- 100 % Better Chance of Getting Magic Items</li>
-<li>- 10 +# to All Skills</li>
+<li>- 10 + to All Skills</li>
 </ul>
 </li>
 </ul>
@@ -10902,15 +10902,15 @@
 <li>- LvlReq: 45.0</li>
 <li>- Properties:
 <ul>
-<li>35 - 50 +# to Life</li>
-<li>25 +# to Mana</li>
+<li>35 - 50 + to Life</li>
+<li>25 + to Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>200 % Better Chance of Getting Magic Items</li>
-<li>-20 Replenish Life +#</li>
-<li>-15 Replenish Life +#</li>
+<li>-20 Replenish Life +</li>
+<li>-15 Replenish Life +</li>
 <li>100 +% to Fire Skill Damage</li>
 </ul>
 </li>
@@ -10923,15 +10923,15 @@
 <li>- LvlReq: 45.0</li>
 <li>- Properties:
 <ul>
-<li>35 - 50 +# to Life</li>
-<li>25 +# to Mana</li>
+<li>35 - 50 + to Life</li>
+<li>25 + to Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>200 % Better Chance of Getting Magic Items</li>
-<li>-20 Replenish Life +#</li>
-<li>-15 Replenish Life +#</li>
+<li>-20 Replenish Life +</li>
+<li>-15 Replenish Life +</li>
 <li>100 +% to Lightning Skill Damage</li>
 </ul>
 </li>
@@ -10944,15 +10944,15 @@
 <li>- LvlReq: 45.0</li>
 <li>- Properties:
 <ul>
-<li>50 - 75 +# to Life</li>
-<li>40 +# to Mana</li>
+<li>50 - 75 + to Life</li>
+<li>40 + to Mana</li>
 </ul>
 </li>
 <li>- Additional Properties:
 <ul>
 <li>200 % Better Chance of Getting Magic Items</li>
-<li>-20 Replenish Life +#</li>
-<li>-15 Replenish Life +#</li>
+<li>-20 Replenish Life +</li>
+<li>-15 Replenish Life +</li>
 <li>100 +% to Cold Skill Damage</li>
 </ul>
 </li>
