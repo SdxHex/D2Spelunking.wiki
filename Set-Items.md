@@ -1,10 +1,10 @@
-<h1>Set Items</h1>
+<h1 style='color: blue;'>Set Items</h1>
 <ul>
 <li>
-<details><summary><b>Civerb's Vestments</b></summary>
+<details><summary style='color: green;'><b>Civerb's Vestments</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Civerb's Vestments Set Bonuses
 
 **Full Set Bonus**
@@ -17,7 +17,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Large Shield</b></summary>
+<details><summary style='color: brown;'><b>Large Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 13.0</li>
 <li><b>LvlReq:</b> 9.0</li>
@@ -37,7 +37,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 13.0</li>
 <li><b>LvlReq:</b> 9.0</li>
@@ -57,7 +57,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Grand Scepter</b></summary>
+<details><summary style='color: brown;'><b>Grand Scepter</b></summary>
 <ul>
 <li><b>Ilvl:</b> 13.0</li>
 <li><b>LvlReq:</b> 9.0</li>
@@ -79,10 +79,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hsarus' Defense</b></summary>
+<details><summary style='color: green;'><b>Hsarus' Defense</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Hsarus' Defense Set Bonuses
 
 **2 Partial Set Bonus**
@@ -96,7 +96,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Chain Boots</b></summary>
+<details><summary style='color: brown;'><b>Chain Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 4.0</li>
 <li><b>LvlReq:</b> 3.0</li>
@@ -115,7 +115,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Buckler</b></summary>
+<details><summary style='color: brown;'><b>Buckler</b></summary>
 <ul>
 <li><b>Ilvl:</b> 4.0</li>
 <li><b>LvlReq:</b> 3.0</li>
@@ -134,7 +134,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Belt</b></summary>
+<details><summary style='color: brown;'><b>Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 4.0</li>
 <li><b>LvlReq:</b> 3.0</li>
@@ -156,10 +156,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cleglaw's Brace</b></summary>
+<details><summary style='color: green;'><b>Cleglaw's Brace</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Cleglaw's Brace Set Bonuses
 
 **2 Partial Set Bonus**
@@ -174,7 +174,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Long Sword</b></summary>
+<details><summary style='color: brown;'><b>Long Sword</b></summary>
 <ul>
 <li><b>Ilvl:</b> 6.0</li>
 <li><b>LvlReq:</b> 4.0</li>
@@ -193,7 +193,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Small Shield</b></summary>
+<details><summary style='color: brown;'><b>Small Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 6.0</li>
 <li><b>LvlReq:</b> 4.0</li>
@@ -212,7 +212,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Chain Gloves</b></summary>
+<details><summary style='color: brown;'><b>Chain Gloves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 6.0</li>
 <li><b>LvlReq:</b> 4.0</li>
@@ -234,10 +234,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Iratha's Finery</b></summary>
+<details><summary style='color: green;'><b>Iratha's Finery</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Iratha's Finery Set Bonuses
 
 **2 Partial Set Bonus**
@@ -258,7 +258,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -277,7 +277,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>Light Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -296,7 +296,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Crown</b></summary>
+<details><summary style='color: brown;'><b>Crown</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -315,7 +315,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Belt</b></summary>
+<details><summary style='color: brown;'><b>Heavy Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -337,10 +337,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Isenhart's Armory</b></summary>
+<details><summary style='color: green;'><b>Isenhart's Armory</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Isenhart's Armory Set Bonuses
 
 **2 Partial Set Bonus**
@@ -359,7 +359,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Broad Sword</b></summary>
+<details><summary style='color: brown;'><b>Broad Sword</b></summary>
 <ul>
 <li><b>Ilvl:</b> 11.0</li>
 <li><b>LvlReq:</b> 8.0</li>
@@ -378,7 +378,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Gothic Shield</b></summary>
+<details><summary style='color: brown;'><b>Gothic Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 11.0</li>
 <li><b>LvlReq:</b> 8.0</li>
@@ -397,7 +397,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Breast Plate</b></summary>
+<details><summary style='color: brown;'><b>Breast Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 11.0</li>
 <li><b>LvlReq:</b> 8.0</li>
@@ -416,7 +416,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Full Helm</b></summary>
+<details><summary style='color: brown;'><b>Full Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 11.0</li>
 <li><b>LvlReq:</b> 8.0</li>
@@ -438,10 +438,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Vidala's Rig</b></summary>
+<details><summary style='color: green;'><b>Vidala's Rig</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Vidala's Rig Set Bonuses
 
 **2 Partial Set Bonus**
@@ -460,7 +460,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Long Battle Bow</b></summary>
+<details><summary style='color: brown;'><b>Long Battle Bow</b></summary>
 <ul>
 <li><b>Ilvl:</b> 19.0</li>
 <li><b>LvlReq:</b> 14.0</li>
@@ -479,7 +479,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Plated Boots</b></summary>
+<details><summary style='color: brown;'><b>Light Plated Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 19.0</li>
 <li><b>LvlReq:</b> 14.0</li>
@@ -498,7 +498,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Leather Armor</b></summary>
+<details><summary style='color: brown;'><b>Leather Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 19.0</li>
 <li><b>LvlReq:</b> 14.0</li>
@@ -518,7 +518,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 19.0</li>
 <li><b>LvlReq:</b> 14.0</li>
@@ -540,10 +540,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Milabrega's Regalia</b></summary>
+<details><summary style='color: green;'><b>Milabrega's Regalia</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Milabrega's Regalia Set Bonuses
 
 **2 Partial Set Bonus**
@@ -563,7 +563,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Kite Shield</b></summary>
+<details><summary style='color: brown;'><b>Kite Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 23.0</li>
 <li><b>LvlReq:</b> 17.0</li>
@@ -583,7 +583,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Scepter</b></summary>
+<details><summary style='color: brown;'><b>War Scepter</b></summary>
 <ul>
 <li><b>Ilvl:</b> 23.0</li>
 <li><b>LvlReq:</b> 17.0</li>
@@ -598,7 +598,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Crown</b></summary>
+<details><summary style='color: brown;'><b>Crown</b></summary>
 <ul>
 <li><b>Ilvl:</b> 23.0</li>
 <li><b>LvlReq:</b> 17.0</li>
@@ -617,7 +617,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ancient Armor</b></summary>
+<details><summary style='color: brown;'><b>Ancient Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 23.0</li>
 <li><b>LvlReq:</b> 17.0</li>
@@ -639,10 +639,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cathan's Traps</b></summary>
+<details><summary style='color: green;'><b>Cathan's Traps</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Cathan's Traps Set Bonuses
 
 **2 Partial Set Bonus**
@@ -662,7 +662,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Staff</b></summary>
+<details><summary style='color: brown;'><b>Battle Staff</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 11.0</li>
@@ -682,7 +682,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Chain Mail</b></summary>
+<details><summary style='color: brown;'><b>Chain Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 11.0</li>
@@ -702,7 +702,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mask</b></summary>
+<details><summary style='color: brown;'><b>Mask</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 11.0</li>
@@ -721,7 +721,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 11.0</li>
@@ -741,7 +741,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 11.0</li>
@@ -763,10 +763,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Tancred's Battlegear</b></summary>
+<details><summary style='color: green;'><b>Tancred's Battlegear</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Tancred's Battlegear Set Bonuses
 
 **2 Partial Set Bonus**
@@ -784,7 +784,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Military Pick</b></summary>
+<details><summary style='color: brown;'><b>Military Pick</b></summary>
 <ul>
 <li><b>Ilvl:</b> 27.0</li>
 <li><b>LvlReq:</b> 20.0</li>
@@ -804,7 +804,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Full Plate Mail</b></summary>
+<details><summary style='color: brown;'><b>Full Plate Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 27.0</li>
 <li><b>LvlReq:</b> 20.0</li>
@@ -823,7 +823,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Boots</b></summary>
+<details><summary style='color: brown;'><b>Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 27.0</li>
 <li><b>LvlReq:</b> 20.0</li>
@@ -843,7 +843,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 27.0</li>
 <li><b>LvlReq:</b> 20.0</li>
@@ -863,7 +863,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bone Helm</b></summary>
+<details><summary style='color: brown;'><b>Bone Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 27.0</li>
 <li><b>LvlReq:</b> 20.0</li>
@@ -885,10 +885,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sigon's Complete Steel</b></summary>
+<details><summary style='color: green;'><b>Sigon's Complete Steel</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Sigon's Complete Steel Set Bonuses
 
 **2 Partial Set Bonus**
@@ -907,7 +907,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 9.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -926,7 +926,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Great Helm</b></summary>
+<details><summary style='color: brown;'><b>Great Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 9.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -945,7 +945,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Gothic Plate</b></summary>
+<details><summary style='color: brown;'><b>Gothic Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 9.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -964,7 +964,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Greaves</b></summary>
+<details><summary style='color: brown;'><b>Greaves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 9.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -984,7 +984,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Plated Belt</b></summary>
+<details><summary style='color: brown;'><b>Plated Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 9.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -1003,7 +1003,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Tower Shield</b></summary>
+<details><summary style='color: brown;'><b>Tower Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 9.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -1020,10 +1020,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Infernal Tools</b></summary>
+<details><summary style='color: green;'><b>Infernal Tools</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Infernal Tools Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1043,7 +1043,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cap</b></summary>
+<details><summary style='color: brown;'><b>Cap</b></summary>
 <ul>
 <li><b>Ilvl:</b> 7.0</li>
 <li><b>LvlReq:</b> 5.0</li>
@@ -1062,7 +1062,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Grim Wand</b></summary>
+<details><summary style='color: brown;'><b>Grim Wand</b></summary>
 <ul>
 <li><b>Ilvl:</b> 7.0</li>
 <li><b>LvlReq:</b> 5.0</li>
@@ -1081,7 +1081,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Belt</b></summary>
+<details><summary style='color: brown;'><b>Heavy Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 7.0</li>
 <li><b>LvlReq:</b> 5.0</li>
@@ -1104,10 +1104,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Berserker's Garb</b></summary>
+<details><summary style='color: green;'><b>Berserker's Garb</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Berserker's Garb Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1122,7 +1122,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Helm</b></summary>
+<details><summary style='color: brown;'><b>Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 5.0</li>
 <li><b>LvlReq:</b> 3.0</li>
@@ -1141,7 +1141,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Splint Mail</b></summary>
+<details><summary style='color: brown;'><b>Splint Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 5.0</li>
 <li><b>LvlReq:</b> 3.0</li>
@@ -1160,7 +1160,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Double Axe</b></summary>
+<details><summary style='color: brown;'><b>Double Axe</b></summary>
 <ul>
 <li><b>Ilvl:</b> 5.0</li>
 <li><b>LvlReq:</b> 3.0</li>
@@ -1182,10 +1182,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Death's Disguise</b></summary>
+<details><summary style='color: green;'><b>Death's Disguise</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Death's Disguise Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1199,7 +1199,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Leather Gloves</b></summary>
+<details><summary style='color: brown;'><b>Leather Gloves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 8.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -1218,7 +1218,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sash</b></summary>
+<details><summary style='color: brown;'><b>Sash</b></summary>
 <ul>
 <li><b>Ilvl:</b> 8.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -1237,7 +1237,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Sword</b></summary>
+<details><summary style='color: brown;'><b>War Sword</b></summary>
 <ul>
 <li><b>Ilvl:</b> 8.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -1259,10 +1259,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Angelical Raiment</b></summary>
+<details><summary style='color: green;'><b>Angelical Raiment</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Angelical Raiment Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1280,7 +1280,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sabre</b></summary>
+<details><summary style='color: brown;'><b>Sabre</b></summary>
 <ul>
 <li><b>Ilvl:</b> 17.0</li>
 <li><b>LvlReq:</b> 12.0</li>
@@ -1300,7 +1300,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring Mail</b></summary>
+<details><summary style='color: brown;'><b>Ring Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 17.0</li>
 <li><b>LvlReq:</b> 12.0</li>
@@ -1320,7 +1320,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 17.0</li>
 <li><b>LvlReq:</b> 12.0</li>
@@ -1340,7 +1340,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 17.0</li>
 <li><b>LvlReq:</b> 12.0</li>
@@ -1363,10 +1363,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Arctic Gear</b></summary>
+<details><summary style='color: green;'><b>Arctic Gear</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Arctic Gear Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1382,7 +1382,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Short War Bow</b></summary>
+<details><summary style='color: brown;'><b>Short War Bow</b></summary>
 <ul>
 <li><b>Ilvl:</b> 3.0</li>
 <li><b>LvlReq:</b> 2.0</li>
@@ -1402,7 +1402,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Quilted Armor</b></summary>
+<details><summary style='color: brown;'><b>Quilted Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 3.0</li>
 <li><b>LvlReq:</b> 2.0</li>
@@ -1422,7 +1422,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Belt</b></summary>
+<details><summary style='color: brown;'><b>Light Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 3.0</li>
 <li><b>LvlReq:</b> 2.0</li>
@@ -1442,7 +1442,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>Light Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 3.0</li>
 <li><b>LvlReq:</b> 2.0</li>
@@ -1465,10 +1465,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Arcanna's Tricks</b></summary>
+<details><summary style='color: green;'><b>Arcanna's Tricks</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Arcanna's Tricks Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1487,7 +1487,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -1507,7 +1507,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Staff</b></summary>
+<details><summary style='color: brown;'><b>War Staff</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -1527,7 +1527,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Skull Cap</b></summary>
+<details><summary style='color: brown;'><b>Skull Cap</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -1547,7 +1547,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Plate</b></summary>
+<details><summary style='color: brown;'><b>Light Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -1570,16 +1570,16 @@
 </details>
 </li>
 <li>
-<details><summary><b>nan</b></summary>
+<details><summary style='color: green;'><b>nan</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### nan Set Bonuses
 
 </details>
 </li>
 <li>
-<details><summary><b>nan</b></summary>
+<details><summary style='color: brown;'><b>nan</b></summary>
 <ul>
 <li><b>Ilvl:</b> nan</li>
 <li><b>LvlReq:</b> nan</li>
@@ -1590,10 +1590,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Natalya's Odium</b></summary>
+<details><summary style='color: green;'><b>Natalya's Odium</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Natalya's Odium Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1616,7 +1616,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Grim Helm</b></summary>
+<details><summary style='color: brown;'><b>Grim Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 22.0</li>
 <li><b>LvlReq:</b> 59.0</li>
@@ -1633,7 +1633,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Scissors Suwayyah</b></summary>
+<details><summary style='color: brown;'><b>Scissors Suwayyah</b></summary>
 <ul>
 <li><b>Ilvl:</b> 22.0</li>
 <li><b>LvlReq:</b> 79.0</li>
@@ -1652,7 +1652,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Loricated Mail</b></summary>
+<details><summary style='color: brown;'><b>Loricated Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 22.0</li>
 <li><b>LvlReq:</b> 73.0</li>
@@ -1670,7 +1670,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mesh Boots</b></summary>
+<details><summary style='color: brown;'><b>Mesh Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 22.0</li>
 <li><b>LvlReq:</b> 25.0</li>
@@ -1691,10 +1691,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Aldur's Watchtower</b></summary>
+<details><summary style='color: green;'><b>Aldur's Watchtower</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Aldur's Watchtower Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1717,7 +1717,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hunter's Guise</b></summary>
+<details><summary style='color: brown;'><b>Hunter's Guise</b></summary>
 <ul>
 <li><b>Ilvl:</b> 29.0</li>
 <li><b>LvlReq:</b> 36.0</li>
@@ -1742,7 +1742,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Shadow Plate</b></summary>
+<details><summary style='color: brown;'><b>Shadow Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 29.0</li>
 <li><b>LvlReq:</b> 76.0</li>
@@ -1768,7 +1768,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Jagged Star</b></summary>
+<details><summary style='color: brown;'><b>Jagged Star</b></summary>
 <ul>
 <li><b>Ilvl:</b> 29.0</li>
 <li><b>LvlReq:</b> 42.0</li>
@@ -1794,7 +1794,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Boots</b></summary>
+<details><summary style='color: brown;'><b>Battle Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 29.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -1823,10 +1823,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Immortal King</b></summary>
+<details><summary style='color: green;'><b>Immortal King</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Immortal King Set Bonuses
 
 **2 Partial Set Bonus**
@@ -1855,7 +1855,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Avenger Guard</b></summary>
+<details><summary style='color: brown;'><b>Avenger Guard</b></summary>
 <ul>
 <li><b>Ilvl:</b> 37.0</li>
 <li><b>LvlReq:</b> 47.0</li>
@@ -1873,7 +1873,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sacred Armor</b></summary>
+<details><summary style='color: brown;'><b>Sacred Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 37.0</li>
 <li><b>LvlReq:</b> 76.0</li>
@@ -1898,7 +1898,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Belt</b></summary>
+<details><summary style='color: brown;'><b>War Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 37.0</li>
 <li><b>LvlReq:</b> 29.0</li>
@@ -1922,7 +1922,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>War Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 37.0</li>
 <li><b>LvlReq:</b> 30.0</li>
@@ -1947,7 +1947,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Boots</b></summary>
+<details><summary style='color: brown;'><b>War Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 37.0</li>
 <li><b>LvlReq:</b> 31.0</li>
@@ -1971,7 +1971,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ogre Maul</b></summary>
+<details><summary style='color: brown;'><b>Ogre Maul</b></summary>
 <ul>
 <li><b>Ilvl:</b> 37.0</li>
 <li><b>LvlReq:</b> 76.0</li>
@@ -2002,10 +2002,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Tal Rasha's Wrappings</b></summary>
+<details><summary style='color: green;'><b>Tal Rasha's Wrappings</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Tal Rasha's Wrappings Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2027,7 +2027,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mesh Belt</b></summary>
+<details><summary style='color: brown;'><b>Mesh Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 26.0</li>
 <li><b>LvlReq:</b> 53.0</li>
@@ -2050,7 +2050,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 26.0</li>
 <li><b>LvlReq:</b> 67.0</li>
@@ -2072,7 +2072,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Swirling Crystal</b></summary>
+<details><summary style='color: brown;'><b>Swirling Crystal</b></summary>
 <ul>
 <li><b>Ilvl:</b> 26.0</li>
 <li><b>LvlReq:</b> 65.0</li>
@@ -2099,7 +2099,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Lacquered Plate</b></summary>
+<details><summary style='color: brown;'><b>Lacquered Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 26.0</li>
 <li><b>LvlReq:</b> 71.0</li>
@@ -2123,7 +2123,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Death Mask</b></summary>
+<details><summary style='color: brown;'><b>Death Mask</b></summary>
 <ul>
 <li><b>Ilvl:</b> 26.0</li>
 <li><b>LvlReq:</b> 66.0</li>
@@ -2144,10 +2144,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Griswold's Legacy</b></summary>
+<details><summary style='color: green;'><b>Griswold's Legacy</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Griswold's Legacy Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2166,7 +2166,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Corona</b></summary>
+<details><summary style='color: brown;'><b>Corona</b></summary>
 <ul>
 <li><b>Ilvl:</b> 44.0</li>
 <li><b>LvlReq:</b> 69.0</li>
@@ -2189,7 +2189,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ornate Plate</b></summary>
+<details><summary style='color: brown;'><b>Ornate Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 44.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -2206,7 +2206,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Caduceus</b></summary>
+<details><summary style='color: brown;'><b>Caduceus</b></summary>
 <ul>
 <li><b>Ilvl:</b> 44.0</li>
 <li><b>LvlReq:</b> 53.0</li>
@@ -2230,7 +2230,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Vortex Shield</b></summary>
+<details><summary style='color: brown;'><b>Vortex Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 44.0</li>
 <li><b>LvlReq:</b> 68.0</li>
@@ -2250,10 +2250,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Trang-Oul's Avatar</b></summary>
+<details><summary style='color: green;'><b>Trang-Oul's Avatar</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Trang-Oul's Avatar Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2274,7 +2274,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bone Visage</b></summary>
+<details><summary style='color: brown;'><b>Bone Visage</b></summary>
 <ul>
 <li><b>Ilvl:</b> 32.0</li>
 <li><b>LvlReq:</b> 65.0</li>
@@ -2291,7 +2291,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Chaos Armor</b></summary>
+<details><summary style='color: brown;'><b>Chaos Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 32.0</li>
 <li><b>LvlReq:</b> 49.0</li>
@@ -2315,7 +2315,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cantor Trophy</b></summary>
+<details><summary style='color: brown;'><b>Cantor Trophy</b></summary>
 <ul>
 <li><b>Ilvl:</b> 32.0</li>
 <li><b>LvlReq:</b> 54.0</li>
@@ -2340,7 +2340,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Bracers</b></summary>
+<details><summary style='color: brown;'><b>Heavy Bracers</b></summary>
 <ul>
 <li><b>Ilvl:</b> 32.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -2361,7 +2361,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Troll Belt</b></summary>
+<details><summary style='color: brown;'><b>Troll Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 32.0</li>
 <li><b>LvlReq:</b> 47.0</li>
@@ -2388,10 +2388,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>M'avina's Battle Hymn</b></summary>
+<details><summary style='color: green;'><b>M'avina's Battle Hymn</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### M'avina's Battle Hymn Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2414,7 +2414,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Diadem</b></summary>
+<details><summary style='color: brown;'><b>Diadem</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 59.0</li>
@@ -2437,7 +2437,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Kraken Shell</b></summary>
+<details><summary style='color: brown;'><b>Kraken Shell</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -2460,7 +2460,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>Battle Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 32.0</li>
@@ -2484,7 +2484,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sharkskin Belt</b></summary>
+<details><summary style='color: brown;'><b>Sharkskin Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -2505,7 +2505,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Grand Matron Bow</b></summary>
+<details><summary style='color: brown;'><b>Grand Matron Bow</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -2531,10 +2531,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>The Disciple</b></summary>
+<details><summary style='color: green;'><b>The Disciple</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### The Disciple Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2559,7 +2559,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 39.0</li>
 <li><b>LvlReq:</b> 30.0</li>
@@ -2575,7 +2575,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bramble Mitts</b></summary>
+<details><summary style='color: brown;'><b>Bramble Mitts</b></summary>
 <ul>
 <li><b>Ilvl:</b> 39.0</li>
 <li><b>LvlReq:</b> 63.0</li>
@@ -2591,7 +2591,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Demonhide Boots</b></summary>
+<details><summary style='color: brown;'><b>Demonhide Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 39.0</li>
 <li><b>LvlReq:</b> 29.0</li>
@@ -2607,7 +2607,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Dusk Shroud</b></summary>
+<details><summary style='color: brown;'><b>Dusk Shroud</b></summary>
 <ul>
 <li><b>Ilvl:</b> 39.0</li>
 <li><b>LvlReq:</b> 43.0</li>
@@ -2623,7 +2623,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mithril Coil</b></summary>
+<details><summary style='color: brown;'><b>Mithril Coil</b></summary>
 <ul>
 <li><b>Ilvl:</b> 39.0</li>
 <li><b>LvlReq:</b> 65.0</li>
@@ -2639,7 +2639,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Flail</b></summary>
+<details><summary style='color: brown;'><b>Flail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 29.0</li>
 <li><b>LvlReq:</b> 19.0</li>
@@ -2659,10 +2659,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heaven's Brethren</b></summary>
+<details><summary style='color: green;'><b>Heaven's Brethren</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Heaven's Brethren Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2682,7 +2682,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Reinforced Mace</b></summary>
+<details><summary style='color: brown;'><b>Reinforced Mace</b></summary>
 <ul>
 <li><b>Ilvl:</b> 55.0</li>
 <li><b>LvlReq:</b> 68.0</li>
@@ -2698,7 +2698,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ward</b></summary>
+<details><summary style='color: brown;'><b>Ward</b></summary>
 <ul>
 <li><b>Ilvl:</b> 55.0</li>
 <li><b>LvlReq:</b> 81.0</li>
@@ -2717,7 +2717,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cuirass</b></summary>
+<details><summary style='color: brown;'><b>Cuirass</b></summary>
 <ul>
 <li><b>Ilvl:</b> 55.0</li>
 <li><b>LvlReq:</b> 44.0</li>
@@ -2734,7 +2734,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Spired Helm</b></summary>
+<details><summary style='color: brown;'><b>Spired Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 55.0</li>
 <li><b>LvlReq:</b> 69.0</li>
@@ -2755,10 +2755,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Orphan's Call</b></summary>
+<details><summary style='color: green;'><b>Orphan's Call</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Orphan's Call Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2781,7 +2781,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Winged Helm</b></summary>
+<details><summary style='color: brown;'><b>Winged Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 41.0</li>
 <li><b>LvlReq:</b> 34.0</li>
@@ -2798,7 +2798,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Belt</b></summary>
+<details><summary style='color: brown;'><b>Battle Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 41.0</li>
 <li><b>LvlReq:</b> 42.0</li>
@@ -2814,7 +2814,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sharkskin Gloves</b></summary>
+<details><summary style='color: brown;'><b>Sharkskin Gloves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 41.0</li>
 <li><b>LvlReq:</b> 37.0</li>
@@ -2831,7 +2831,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Round Shield</b></summary>
+<details><summary style='color: brown;'><b>Round Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 41.0</li>
 <li><b>LvlReq:</b> 29.0</li>
@@ -2851,10 +2851,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hwanin's Majesty</b></summary>
+<details><summary style='color: green;'><b>Hwanin's Majesty</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Hwanin's Majesty Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2872,7 +2872,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Grand Crown</b></summary>
+<details><summary style='color: brown;'><b>Grand Crown</b></summary>
 <ul>
 <li><b>Ilvl:</b> 28.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -2888,7 +2888,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Tigulated Mail</b></summary>
+<details><summary style='color: brown;'><b>Tigulated Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 28.0</li>
 <li><b>LvlReq:</b> 30.0</li>
@@ -2904,7 +2904,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Belt</b></summary>
+<details><summary style='color: brown;'><b>Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 28.0</li>
 <li><b>LvlReq:</b> 35.0</li>
@@ -2920,7 +2920,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bill</b></summary>
+<details><summary style='color: brown;'><b>Bill</b></summary>
 <ul>
 <li><b>Ilvl:</b> 28.0</li>
 <li><b>LvlReq:</b> 28.0</li>
@@ -2941,10 +2941,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sazabi's Grand Tribute</b></summary>
+<details><summary style='color: green;'><b>Sazabi's Grand Tribute</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Sazabi's Grand Tribute Set Bonuses
 
 **2 Partial Set Bonus**
@@ -2961,7 +2961,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cryptic Sword</b></summary>
+<details><summary style='color: brown;'><b>Cryptic Sword</b></summary>
 <ul>
 <li><b>Ilvl:</b> 34.0</li>
 <li><b>LvlReq:</b> 73.0</li>
@@ -2980,7 +2980,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Balrog Skin</b></summary>
+<details><summary style='color: brown;'><b>Balrog Skin</b></summary>
 <ul>
 <li><b>Ilvl:</b> 34.0</li>
 <li><b>LvlReq:</b> 67.0</li>
@@ -2997,7 +2997,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Basinet</b></summary>
+<details><summary style='color: brown;'><b>Basinet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 34.0</li>
 <li><b>LvlReq:</b> 43.0</li>
@@ -3016,10 +3016,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bul-Kathos' Children</b></summary>
+<details><summary style='color: green;'><b>Bul-Kathos' Children</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Bul-Kathos' Children Set Bonuses
 
 **Full Set Bonus**
@@ -3035,7 +3035,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Colossus Blade</b></summary>
+<details><summary style='color: brown;'><b>Colossus Blade</b></summary>
 <ul>
 <li><b>Ilvl:</b> 50.0</li>
 <li><b>LvlReq:</b> 61.0</li>
@@ -3051,7 +3051,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mythical Sword</b></summary>
+<details><summary style='color: brown;'><b>Mythical Sword</b></summary>
 <ul>
 <li><b>Ilvl:</b> 50.0</li>
 <li><b>LvlReq:</b> 54.0</li>
@@ -3071,10 +3071,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cow King's Leathers</b></summary>
+<details><summary style='color: green;'><b>Cow King's Leathers</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Cow King's Leathers Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3093,7 +3093,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Hat</b></summary>
+<details><summary style='color: brown;'><b>War Hat</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 25.0</li>
@@ -3109,7 +3109,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Studded Leather</b></summary>
+<details><summary style='color: brown;'><b>Studded Leather</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 18.0</li>
@@ -3125,7 +3125,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Boots</b></summary>
+<details><summary style='color: brown;'><b>Heavy Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 13.0</li>
@@ -3142,7 +3142,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 39.0</li>
 <li><b>LvlReq:</b> 25.0</li>
@@ -3156,7 +3156,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Chain Gloves</b></summary>
+<details><summary style='color: brown;'><b>Chain Gloves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 43.0</li>
 <li><b>LvlReq:</b> 71.0</li>
@@ -3171,7 +3171,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sash</b></summary>
+<details><summary style='color: brown;'><b>Sash</b></summary>
 <ul>
 <li><b>Ilvl:</b> 36.0</li>
 <li><b>LvlReq:</b> 61.0</li>
@@ -3191,10 +3191,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Naj's Ancient Set</b></summary>
+<details><summary style='color: green;'><b>Naj's Ancient Set</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Naj's Ancient Set Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3214,7 +3214,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Elder Staff</b></summary>
+<details><summary style='color: brown;'><b>Elder Staff</b></summary>
 <ul>
 <li><b>Ilvl:</b> 43.0</li>
 <li><b>LvlReq:</b> 78.0</li>
@@ -3233,7 +3233,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hellforge Plate</b></summary>
+<details><summary style='color: brown;'><b>Hellforge Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 43.0</li>
 <li><b>LvlReq:</b> 71.0</li>
@@ -3251,7 +3251,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Circlet</b></summary>
+<details><summary style='color: brown;'><b>Circlet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 43.0</li>
 <li><b>LvlReq:</b> 28.0</li>
@@ -3271,10 +3271,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>McAuley's Folly</b></summary>
+<details><summary style='color: green;'><b>McAuley's Folly</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### McAuley's Folly Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3292,7 +3292,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cap</b></summary>
+<details><summary style='color: brown;'><b>Cap</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 25.0</li>
@@ -3307,7 +3307,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Boots</b></summary>
+<details><summary style='color: brown;'><b>Heavy Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 20.0</li>
@@ -3323,7 +3323,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Gloves</b></summary>
+<details><summary style='color: brown;'><b>Heavy Gloves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 28.0</li>
@@ -3339,7 +3339,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bone Wand</b></summary>
+<details><summary style='color: brown;'><b>Bone Wand</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 25.0</li>
@@ -3359,10 +3359,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavens Tempest</b></summary>
+<details><summary style='color: green;'><b>Heavens Tempest</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Heavens Tempest Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3386,7 +3386,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Gloves</b></summary>
+<details><summary style='color: brown;'><b>Heavy Gloves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 9.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -3405,7 +3405,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Great Helm</b></summary>
+<details><summary style='color: brown;'><b>Great Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -3429,7 +3429,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Archon Plate</b></summary>
+<details><summary style='color: brown;'><b>Archon Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 63.0</li>
 <li><b>LvlReq:</b> 84.0</li>
@@ -3449,7 +3449,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Boots</b></summary>
+<details><summary style='color: brown;'><b>Heavy Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 0.0</li>
 <li><b>LvlReq:</b> 6.0</li>
@@ -3469,7 +3469,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ceremonial Javelin</b></summary>
+<details><summary style='color: brown;'><b>Ceremonial Javelin</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 26.0</li>
@@ -3489,7 +3489,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Pavise</b></summary>
+<details><summary style='color: brown;'><b>Pavise</b></summary>
 <ul>
 <li><b>Ilvl:</b> 50.0</li>
 <li><b>LvlReq:</b> 25.0</li>
@@ -3507,10 +3507,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Atanea's Flame March</b></summary>
+<details><summary style='color: green;'><b>Atanea's Flame March</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Atanea's Flame March Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3534,7 +3534,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Circlet</b></summary>
+<details><summary style='color: brown;'><b>Circlet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 59.0</li>
@@ -3556,7 +3556,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hellforge Plate</b></summary>
+<details><summary style='color: brown;'><b>Hellforge Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -3579,7 +3579,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bramble Mitts</b></summary>
+<details><summary style='color: brown;'><b>Bramble Mitts</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 32.0</li>
@@ -3602,7 +3602,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Belt</b></summary>
+<details><summary style='color: brown;'><b>War Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -3623,7 +3623,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Matriarchal Bow</b></summary>
+<details><summary style='color: brown;'><b>Matriarchal Bow</b></summary>
 <ul>
 <li><b>Ilvl:</b> 21.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -3648,10 +3648,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Divine Judgment</b></summary>
+<details><summary style='color: green;'><b>Divine Judgment</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Divine Judgment Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3673,7 +3673,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Quilted Armor</b></summary>
+<details><summary style='color: brown;'><b>Quilted Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 1.0</li>
 <li><b>LvlReq:</b> 0.0</li>
@@ -3687,7 +3687,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>Light Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 0.0</li>
@@ -3702,7 +3702,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Belt</b></summary>
+<details><summary style='color: brown;'><b>Light Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 3.0</li>
 <li><b>LvlReq:</b> 2.0</li>
@@ -3717,7 +3717,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Plated Boots</b></summary>
+<details><summary style='color: brown;'><b>Light Plated Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 19.0</li>
 <li><b>LvlReq:</b> 14.0</li>
@@ -3731,7 +3731,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Rune Scepter</b></summary>
+<details><summary style='color: brown;'><b>Rune Scepter</b></summary>
 <ul>
 <li><b>Ilvl:</b> 31.0</li>
 <li><b>LvlReq:</b> 19.0</li>
@@ -3746,7 +3746,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sacred Rondache</b></summary>
+<details><summary style='color: brown;'><b>Sacred Rondache</b></summary>
 <ul>
 <li><b>Ilvl:</b> 70.0</li>
 <li><b>LvlReq:</b> 52.0</li>
@@ -3764,10 +3764,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Dusk Whisper</b></summary>
+<details><summary style='color: green;'><b>Dusk Whisper</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Dusk Whisper Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3785,7 +3785,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hatchet hands</b></summary>
+<details><summary style='color: brown;'><b>Hatchet hands</b></summary>
 <ul>
 <li><b>Ilvl:</b> 10.0</li>
 <li><b>LvlReq:</b> 12.0</li>
@@ -3804,7 +3804,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Chain Gloves</b></summary>
+<details><summary style='color: brown;'><b>Chain Gloves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 10.0</li>
 <li><b>LvlReq:</b> 10.0</li>
@@ -3824,7 +3824,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cap</b></summary>
+<details><summary style='color: brown;'><b>Cap</b></summary>
 <ul>
 <li><b>Ilvl:</b> 10.0</li>
 <li><b>LvlReq:</b> 5.0</li>
@@ -3844,7 +3844,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Studded Leather Armor</b></summary>
+<details><summary style='color: brown;'><b>Studded Leather Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 10.0</li>
 <li><b>LvlReq:</b> 9.0</li>
@@ -3867,10 +3867,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Elemental Harmony</b></summary>
+<details><summary style='color: green;'><b>Elemental Harmony</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Elemental Harmony Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3888,7 +3888,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 12.0</li>
 <li><b>LvlReq:</b> 12.0</li>
@@ -3902,7 +3902,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Maul</b></summary>
+<details><summary style='color: brown;'><b>Maul</b></summary>
 <ul>
 <li><b>Ilvl:</b> 12.0</li>
 <li><b>LvlReq:</b> 18.0</li>
@@ -3921,7 +3921,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hard Leather Armor</b></summary>
+<details><summary style='color: brown;'><b>Hard Leather Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 12.0</li>
 <li><b>LvlReq:</b> 7.0</li>
@@ -3941,7 +3941,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Antlers</b></summary>
+<details><summary style='color: brown;'><b>Antlers</b></summary>
 <ul>
 <li><b>Ilvl:</b> 12.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -3963,10 +3963,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cryptwalker</b></summary>
+<details><summary style='color: green;'><b>Cryptwalker</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Cryptwalker Set Bonuses
 
 **2 Partial Set Bonus**
@@ -3984,7 +3984,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Zombie Head</b></summary>
+<details><summary style='color: brown;'><b>Zombie Head</b></summary>
 <ul>
 <li><b>Ilvl:</b> 11.0</li>
 <li><b>LvlReq:</b> 16.0</li>
@@ -4003,7 +4003,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bone Wand</b></summary>
+<details><summary style='color: brown;'><b>Bone Wand</b></summary>
 <ul>
 <li><b>Ilvl:</b> 11.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -4022,7 +4022,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Quilted Armor</b></summary>
+<details><summary style='color: brown;'><b>Quilted Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 11.0</li>
 <li><b>LvlReq:</b> 11.0</li>
@@ -4042,7 +4042,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Belt</b></summary>
+<details><summary style='color: brown;'><b>Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 11.0</li>
 <li><b>LvlReq:</b> 9.0</li>
@@ -4064,10 +4064,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Elemental Dominion</b></summary>
+<details><summary style='color: green;'><b>Elemental Dominion</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Elemental Dominion Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4086,7 +4086,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sacred Globe</b></summary>
+<details><summary style='color: brown;'><b>Sacred Globe</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -4107,7 +4107,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Plate</b></summary>
+<details><summary style='color: brown;'><b>Light Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 21.0</li>
@@ -4127,7 +4127,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Large Shield</b></summary>
+<details><summary style='color: brown;'><b>Large Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 12.0</li>
 <li><b>LvlReq:</b> 14.0</li>
@@ -4148,7 +4148,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Boots</b></summary>
+<details><summary style='color: brown;'><b>Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 9.0</li>
 <li><b>LvlReq:</b> 9.0</li>
@@ -4171,10 +4171,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Elven Grace</b></summary>
+<details><summary style='color: green;'><b>Elven Grace</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Elven Grace Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4192,7 +4192,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Stag Bow</b></summary>
+<details><summary style='color: brown;'><b>Stag Bow</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -4211,7 +4211,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 12.0</li>
 <li><b>LvlReq:</b> 12.0</li>
@@ -4229,7 +4229,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Scale Mail</b></summary>
+<details><summary style='color: brown;'><b>Scale Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 16.0</li>
 <li><b>LvlReq:</b> 14.0</li>
@@ -4250,7 +4250,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Belt</b></summary>
+<details><summary style='color: brown;'><b>Light Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 8.0</li>
 <li><b>LvlReq:</b> 10.0</li>
@@ -4272,10 +4272,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Greyhawk's Legacy</b></summary>
+<details><summary style='color: green;'><b>Greyhawk's Legacy</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Greyhawk's Legacy Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4293,7 +4293,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Plate Mail</b></summary>
+<details><summary style='color: brown;'><b>Plate Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 17.0</li>
 <li><b>LvlReq:</b> 19.0</li>
@@ -4312,7 +4312,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Scepter</b></summary>
+<details><summary style='color: brown;'><b>Scepter</b></summary>
 <ul>
 <li><b>Ilvl:</b> 17.0</li>
 <li><b>LvlReq:</b> 14.0</li>
@@ -4331,7 +4331,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heraldic Shield</b></summary>
+<details><summary style='color: brown;'><b>Heraldic Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 17.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -4350,7 +4350,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Full Helm</b></summary>
+<details><summary style='color: brown;'><b>Full Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 17.0</li>
 <li><b>LvlReq:</b> 13.0</li>
@@ -4372,10 +4372,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Silent Predators</b></summary>
+<details><summary style='color: green;'><b>Silent Predators</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Silent Predators Set Bonuses
 
 **4 Partial Set Bonus**
@@ -4391,7 +4391,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bone Shield</b></summary>
+<details><summary style='color: brown;'><b>Bone Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 14.0</li>
 <li><b>LvlReq:</b> 18.0</li>
@@ -4410,7 +4410,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Gloves</b></summary>
+<details><summary style='color: brown;'><b>Heavy Gloves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 12.0</li>
 <li><b>LvlReq:</b> 14.0</li>
@@ -4429,7 +4429,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Full Plate Mail</b></summary>
+<details><summary style='color: brown;'><b>Full Plate Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 22.0</li>
 <li><b>LvlReq:</b> 23.0</li>
@@ -4448,7 +4448,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Belt</b></summary>
+<details><summary style='color: brown;'><b>Heavy Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 14.0</li>
 <li><b>LvlReq:</b> 14.0</li>
@@ -4467,7 +4467,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bone Helm</b></summary>
+<details><summary style='color: brown;'><b>Bone Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -4484,10 +4484,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Winter's Embrace</b></summary>
+<details><summary style='color: green;'><b>Winter's Embrace</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Winter's Embrace Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4505,7 +4505,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Circlet</b></summary>
+<details><summary style='color: brown;'><b>Circlet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 22.0</li>
 <li><b>LvlReq:</b> 22.0</li>
@@ -4525,7 +4525,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Plated Belt</b></summary>
+<details><summary style='color: brown;'><b>Plated Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 22.0</li>
 <li><b>LvlReq:</b> 22.0</li>
@@ -4544,7 +4544,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 22.0</li>
 <li><b>LvlReq:</b> 22.0</li>
@@ -4564,7 +4564,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 22.0</li>
 <li><b>LvlReq:</b> 22.0</li>
@@ -4586,10 +4586,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cycle of Seasons</b></summary>
+<details><summary style='color: green;'><b>Cycle of Seasons</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Cycle of Seasons Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4607,7 +4607,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ancient Armor</b></summary>
+<details><summary style='color: brown;'><b>Ancient Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 25.0</li>
@@ -4628,7 +4628,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Great Helm</b></summary>
+<details><summary style='color: brown;'><b>Great Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 22.0</li>
@@ -4648,7 +4648,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Greaves</b></summary>
+<details><summary style='color: brown;'><b>Greaves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 21.0</li>
@@ -4668,7 +4668,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>Light Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 19.0</li>
@@ -4692,10 +4692,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Relics of the Forgotten</b></summary>
+<details><summary style='color: green;'><b>Relics of the Forgotten</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Relics of the Forgotten Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4721,7 +4721,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Breast Plate</b></summary>
+<details><summary style='color: brown;'><b>Breast Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -4741,7 +4741,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mask</b></summary>
+<details><summary style='color: brown;'><b>Mask</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -4761,7 +4761,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Belt</b></summary>
+<details><summary style='color: brown;'><b>Heavy Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 10.0</li>
 <li><b>LvlReq:</b> 10.0</li>
@@ -4781,7 +4781,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Gloves</b></summary>
+<details><summary style='color: brown;'><b>Heavy Gloves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 10.0</li>
 <li><b>LvlReq:</b> 10.0</li>
@@ -4801,7 +4801,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Light Plate Greaves</b></summary>
+<details><summary style='color: brown;'><b>Light Plate Greaves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 15.0</li>
@@ -4821,7 +4821,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Spike Shield</b></summary>
+<details><summary style='color: brown;'><b>Spike Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 10.0</li>
 <li><b>LvlReq:</b> 10.0</li>
@@ -4844,10 +4844,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Insight of the Zealous</b></summary>
+<details><summary style='color: green;'><b>Insight of the Zealous</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Insight of the Zealous Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4870,7 +4870,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>Battle Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 33.0</li>
@@ -4891,7 +4891,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Protector Shield</b></summary>
+<details><summary style='color: brown;'><b>Protector Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 38.0</li>
@@ -4907,7 +4907,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 40.0</li>
@@ -4928,7 +4928,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Rune Scepter</b></summary>
+<details><summary style='color: brown;'><b>Rune Scepter</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 29.0</li>
@@ -4949,7 +4949,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sharktooth Armor</b></summary>
+<details><summary style='color: brown;'><b>Sharktooth Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 36.0</li>
@@ -4973,10 +4973,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hades' Dominion</b></summary>
+<details><summary style='color: green;'><b>Hades' Dominion</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Hades' Dominion Set Bonuses
 
 **2 Partial Set Bonus**
@@ -4995,7 +4995,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Demonhide Armor</b></summary>
+<details><summary style='color: brown;'><b>Demonhide Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 34.0</li>
@@ -5015,7 +5015,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sexton Trophy</b></summary>
+<details><summary style='color: brown;'><b>Sexton Trophy</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 36.0</li>
@@ -5035,7 +5035,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 39.0</li>
@@ -5051,7 +5051,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Demonhide Boots</b></summary>
+<details><summary style='color: brown;'><b>Demonhide Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 32.0</li>
@@ -5071,7 +5071,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Grand Crown</b></summary>
+<details><summary style='color: brown;'><b>Grand Crown</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 41.0</li>
@@ -5095,10 +5095,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Darque's Mystique</b></summary>
+<details><summary style='color: green;'><b>Darque's Mystique</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Darque's Mystique Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5117,7 +5117,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Savage Helmet</b></summary>
+<details><summary style='color: brown;'><b>Savage Helmet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 40.0</li>
@@ -5138,7 +5138,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Embossed Armor</b></summary>
+<details><summary style='color: brown;'><b>Embossed Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 43.0</li>
@@ -5158,7 +5158,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Executionor Sword</b></summary>
+<details><summary style='color: brown;'><b>Executionor Sword</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 42.0</li>
@@ -5179,7 +5179,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ancient Shield</b></summary>
+<details><summary style='color: brown;'><b>Ancient Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 41.0</li>
@@ -5202,10 +5202,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Havoc's Call</b></summary>
+<details><summary style='color: green;'><b>Havoc's Call</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Havoc's Call Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5225,7 +5225,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Tigulated Mail</b></summary>
+<details><summary style='color: brown;'><b>Tigulated Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 35.0</li>
@@ -5245,7 +5245,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Alpha Helm</b></summary>
+<details><summary style='color: brown;'><b>Alpha Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 33.0</li>
@@ -5266,7 +5266,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Club</b></summary>
+<details><summary style='color: brown;'><b>War Club</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 39.0</li>
@@ -5287,7 +5287,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Demonhide Sash</b></summary>
+<details><summary style='color: brown;'><b>Demonhide Sash</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 32.0</li>
@@ -5311,10 +5311,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hadriel's Enchantment</b></summary>
+<details><summary style='color: green;'><b>Hadriel's Enchantment</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Hadriel's Enchantment Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5339,7 +5339,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sharkskin Boots</b></summary>
+<details><summary style='color: brown;'><b>Sharkskin Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 32.0</li>
@@ -5360,7 +5360,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mesh Armor</b></summary>
+<details><summary style='color: brown;'><b>Mesh Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 35.0</li>
@@ -5382,7 +5382,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Coronet</b></summary>
+<details><summary style='color: brown;'><b>Coronet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 40.0</li>
@@ -5398,7 +5398,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 38.0</li>
@@ -5414,7 +5414,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Bracers</b></summary>
+<details><summary style='color: brown;'><b>Heavy Bracers</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 33.0</li>
@@ -5435,7 +5435,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ceremonial Bow</b></summary>
+<details><summary style='color: brown;'><b>Ceremonial Bow</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 40.0</li>
@@ -5458,10 +5458,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Celestial Refuge</b></summary>
+<details><summary style='color: green;'><b>Celestial Refuge</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Celestial Refuge Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5480,7 +5480,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cloudy Sphere</b></summary>
+<details><summary style='color: brown;'><b>Cloudy Sphere</b></summary>
 <ul>
 <li><b>Ilvl:</b> 32.0</li>
 <li><b>LvlReq:</b> 33.0</li>
@@ -5495,7 +5495,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ghost Armor</b></summary>
+<details><summary style='color: brown;'><b>Ghost Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 32.0</li>
 <li><b>LvlReq:</b> 33.0</li>
@@ -5517,7 +5517,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Hat</b></summary>
+<details><summary style='color: brown;'><b>War Hat</b></summary>
 <ul>
 <li><b>Ilvl:</b> 32.0</li>
 <li><b>LvlReq:</b> 33.0</li>
@@ -5539,7 +5539,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Defender</b></summary>
+<details><summary style='color: brown;'><b>Defender</b></summary>
 <ul>
 <li><b>Ilvl:</b> 32.0</li>
 <li><b>LvlReq:</b> 33.0</li>
@@ -5564,10 +5564,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Celestial Descent</b></summary>
+<details><summary style='color: green;'><b>Celestial Descent</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Celestial Descent Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5586,7 +5586,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 45.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -5602,7 +5602,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 45.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -5618,7 +5618,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 45.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -5634,7 +5634,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mage Plate</b></summary>
+<details><summary style='color: brown;'><b>Mage Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 45.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -5658,10 +5658,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Volf's Phantom Brigade</b></summary>
+<details><summary style='color: green;'><b>Volf's Phantom Brigade</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Volf's Phantom Brigade Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5680,7 +5680,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Grim Shield</b></summary>
+<details><summary style='color: brown;'><b>Grim Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 38.0</li>
@@ -5701,7 +5701,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Sword</b></summary>
+<details><summary style='color: brown;'><b>Battle Sword</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 37.0</li>
@@ -5722,7 +5722,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Grim Helm</b></summary>
+<details><summary style='color: brown;'><b>Grim Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 39.0</li>
@@ -5743,7 +5743,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Templar Plate</b></summary>
+<details><summary style='color: brown;'><b>Templar Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 42.0</li>
@@ -5766,10 +5766,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Salander's Wrath</b></summary>
+<details><summary style='color: green;'><b>Salander's Wrath</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Salander's Wrath Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5785,7 +5785,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Partizan</b></summary>
+<details><summary style='color: brown;'><b>Partizan</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 37.0</li>
@@ -5805,7 +5805,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Linked Mail</b></summary>
+<details><summary style='color: brown;'><b>Linked Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 35.0</li>
@@ -5826,7 +5826,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Casque</b></summary>
+<details><summary style='color: brown;'><b>Casque</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 34.0</li>
@@ -5849,10 +5849,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Jerhyn's Dragonheart</b></summary>
+<details><summary style='color: green;'><b>Jerhyn's Dragonheart</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Jerhyn's Dragonheart Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5867,7 +5867,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Tigulated Mail</b></summary>
+<details><summary style='color: brown;'><b>Tigulated Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 37.0</li>
@@ -5886,7 +5886,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Dragon Shield</b></summary>
+<details><summary style='color: brown;'><b>Dragon Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 37.0</li>
@@ -5906,7 +5906,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Winged Helm</b></summary>
+<details><summary style='color: brown;'><b>Winged Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 40.0</li>
@@ -5930,10 +5930,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Onyx's Cosmic Fury</b></summary>
+<details><summary style='color: green;'><b>Onyx's Cosmic Fury</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Onyx's Cosmic Fury Set Bonuses
 
 **2 Partial Set Bonus**
@@ -5954,7 +5954,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Myrmidon Greaves</b></summary>
+<details><summary style='color: brown;'><b>Myrmidon Greaves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 77.0</li>
@@ -5977,7 +5977,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Champion Sword</b></summary>
+<details><summary style='color: brown;'><b>Champion Sword</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 69.0</li>
@@ -6000,7 +6000,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Balrog Blade</b></summary>
+<details><summary style='color: brown;'><b>Balrog Blade</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 75.0</li>
@@ -6021,7 +6021,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Balrog Skin</b></summary>
+<details><summary style='color: brown;'><b>Balrog Skin</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 80.0</li>
@@ -6042,7 +6042,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Guardian Crown</b></summary>
+<details><summary style='color: brown;'><b>Guardian Crown</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 79.0</li>
@@ -6067,10 +6067,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>The Arcane Spin</b></summary>
+<details><summary style='color: green;'><b>The Arcane Spin</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### The Arcane Spin Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6090,7 +6090,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Tiara</b></summary>
+<details><summary style='color: brown;'><b>Tiara</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 59.0</li>
@@ -6114,7 +6114,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Scarab Husk</b></summary>
+<details><summary style='color: brown;'><b>Scarab Husk</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 68.0</li>
@@ -6137,7 +6137,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Spiderweb Sash</b></summary>
+<details><summary style='color: brown;'><b>Spiderweb Sash</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 63.0</li>
@@ -6160,7 +6160,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Aegis</b></summary>
+<details><summary style='color: brown;'><b>Aegis</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 84.0</li>
@@ -6183,7 +6183,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Eldritch Orb</b></summary>
+<details><summary style='color: brown;'><b>Eldritch Orb</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -6209,10 +6209,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Darkmage's Shadowform</b></summary>
+<details><summary style='color: green;'><b>Darkmage's Shadowform</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Darkmage's Shadowform Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6233,7 +6233,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Boneweave</b></summary>
+<details><summary style='color: brown;'><b>Boneweave</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 73.0</li>
@@ -6255,7 +6255,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Vambraces</b></summary>
+<details><summary style='color: brown;'><b>Vambraces</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -6277,7 +6277,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Boneweave Boots</b></summary>
+<details><summary style='color: brown;'><b>Boneweave Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 74.0</li>
@@ -6300,7 +6300,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Devil Star</b></summary>
+<details><summary style='color: brown;'><b>Devil Star</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 69.0</li>
@@ -6322,7 +6322,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sky Spirit</b></summary>
+<details><summary style='color: brown;'><b>Sky Spirit</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 80.0</li>
@@ -6348,10 +6348,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Chaos Infusion</b></summary>
+<details><summary style='color: green;'><b>Chaos Infusion</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Chaos Infusion Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6373,7 +6373,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 72.0</li>
@@ -6395,7 +6395,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hydroskull</b></summary>
+<details><summary style='color: brown;'><b>Hydroskull</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 69.0</li>
@@ -6417,7 +6417,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bloodlord Skull</b></summary>
+<details><summary style='color: brown;'><b>Bloodlord Skull</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 83.0</li>
@@ -6439,7 +6439,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Scarabshell Boots</b></summary>
+<details><summary style='color: brown;'><b>Scarabshell Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 74.0</li>
@@ -6462,7 +6462,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Great Hauberk</b></summary>
+<details><summary style='color: brown;'><b>Great Hauberk</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 77.0</li>
@@ -6488,10 +6488,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Aiel's Valor</b></summary>
+<details><summary style='color: green;'><b>Aiel's Valor</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Aiel's Valor Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6513,7 +6513,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Matriarchal Javelins</b></summary>
+<details><summary style='color: brown;'><b>Matriarchal Javelins</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 80.0</li>
@@ -6535,7 +6535,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Monarch</b></summary>
+<details><summary style='color: brown;'><b>Monarch</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 73.0</li>
@@ -6557,7 +6557,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Loricated Mail</b></summary>
+<details><summary style='color: brown;'><b>Loricated Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 75.0</li>
@@ -6578,7 +6578,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 71.0</li>
@@ -6599,7 +6599,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Spiderweb Sash</b></summary>
+<details><summary style='color: brown;'><b>Spiderweb Sash</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 74.0</li>
@@ -6623,10 +6623,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Path of Nefarius</b></summary>
+<details><summary style='color: green;'><b>Path of Nefarius</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Path of Nefarius Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6645,7 +6645,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Thresher</b></summary>
+<details><summary style='color: brown;'><b>Thresher</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 80.0</li>
@@ -6666,7 +6666,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hellforged Plate</b></summary>
+<details><summary style='color: brown;'><b>Hellforged Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 75.0</li>
@@ -6682,7 +6682,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mirrored Boots</b></summary>
+<details><summary style='color: brown;'><b>Mirrored Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 76.0</li>
@@ -6703,7 +6703,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Demonhead</b></summary>
+<details><summary style='color: brown;'><b>Demonhead</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -6727,10 +6727,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>The Dark Weave</b></summary>
+<details><summary style='color: green;'><b>The Dark Weave</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### The Dark Weave Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6746,7 +6746,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Lacquered Plate</b></summary>
+<details><summary style='color: brown;'><b>Lacquered Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 76.0</li>
@@ -6765,7 +6765,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Phase Blade</b></summary>
+<details><summary style='color: brown;'><b>Phase Blade</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 77.0</li>
@@ -6784,7 +6784,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Troll Nest</b></summary>
+<details><summary style='color: brown;'><b>Troll Nest</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 78.0</li>
@@ -6807,10 +6807,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Monarch's Dominion</b></summary>
+<details><summary style='color: green;'><b>Monarch's Dominion</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Monarch's Dominion Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6826,7 +6826,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Belt</b></summary>
+<details><summary style='color: brown;'><b>Battle Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 25.0</li>
@@ -6844,7 +6844,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Boots</b></summary>
+<details><summary style='color: brown;'><b>Battle Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 42.0</li>
@@ -6865,7 +6865,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Russet Armor</b></summary>
+<details><summary style='color: brown;'><b>Russet Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 42.0</li>
@@ -6889,7 +6889,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 7.0</li>
 <li><b>LvlReq:</b> 7.0</li>
@@ -6911,7 +6911,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Shako</b></summary>
+<details><summary style='color: brown;'><b>Shako</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 61.0</li>
@@ -6929,7 +6929,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Tulwar</b></summary>
+<details><summary style='color: brown;'><b>Tulwar</b></summary>
 <ul>
 <li><b>Ilvl:</b> 35.0</li>
 <li><b>LvlReq:</b> 35.0</li>
@@ -6955,10 +6955,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Char's Twilight Path</b></summary>
+<details><summary style='color: green;'><b>Char's Twilight Path</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Char's Twilight Path Set Bonuses
 
 **2 Partial Set Bonus**
@@ -6981,7 +6981,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Dusk Shroud</b></summary>
+<details><summary style='color: brown;'><b>Dusk Shroud</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 65.0</li>
@@ -7005,10 +7005,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Zhoulomcrist's Curse</b></summary>
+<details><summary style='color: green;'><b>Zhoulomcrist's Curse</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Zhoulomcrist's Curse Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7026,7 +7026,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Hat</b></summary>
+<details><summary style='color: brown;'><b>War Hat</b></summary>
 <ul>
 <li><b>Ilvl:</b> 25.0</li>
 <li><b>LvlReq:</b> 31.0</li>
@@ -7047,7 +7047,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ettin Axe</b></summary>
+<details><summary style='color: brown;'><b>Ettin Axe</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -7068,7 +7068,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Archon Plate</b></summary>
+<details><summary style='color: brown;'><b>Archon Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 74.0</li>
@@ -7090,7 +7090,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 40.0</li>
 <li><b>LvlReq:</b> 50.0</li>
@@ -7114,10 +7114,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Blood Warlord's Arsenal</b></summary>
+<details><summary style='color: green;'><b>Blood Warlord's Arsenal</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Blood Warlord's Arsenal Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7141,7 +7141,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 28.0</li>
 <li><b>LvlReq:</b> 29.0</li>
@@ -7164,7 +7164,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Greaves</b></summary>
+<details><summary style='color: brown;'><b>Greaves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 28.0</li>
 <li><b>LvlReq:</b> 31.0</li>
@@ -7187,7 +7187,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Belt</b></summary>
+<details><summary style='color: brown;'><b>War Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 45.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -7210,7 +7210,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Winged Helm</b></summary>
+<details><summary style='color: brown;'><b>Winged Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 45.0</li>
 <li><b>LvlReq:</b> 47.0</li>
@@ -7234,7 +7234,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Blade Barrier</b></summary>
+<details><summary style='color: brown;'><b>Blade Barrier</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 68.0</li>
@@ -7253,7 +7253,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Archon Plate</b></summary>
+<details><summary style='color: brown;'><b>Archon Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 77.0</li>
@@ -7279,10 +7279,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Necrotic Mastery</b></summary>
+<details><summary style='color: green;'><b>Necrotic Mastery</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Necrotic Mastery Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7304,7 +7304,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Demonhide Sash</b></summary>
+<details><summary style='color: brown;'><b>Demonhide Sash</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 30.0</li>
@@ -7324,7 +7324,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heater</b></summary>
+<details><summary style='color: brown;'><b>Heater</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 63.0</li>
@@ -7345,7 +7345,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Petrified Wand</b></summary>
+<details><summary style='color: brown;'><b>Petrified Wand</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 29.0</li>
@@ -7361,7 +7361,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mage Plate</b></summary>
+<details><summary style='color: brown;'><b>Mage Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 40.0</li>
 <li><b>LvlReq:</b> 50.0</li>
@@ -7384,7 +7384,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 33.0</li>
 <li><b>LvlReq:</b> 35.0</li>
@@ -7407,10 +7407,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Marhawkman's Guise</b></summary>
+<details><summary style='color: green;'><b>Marhawkman's Guise</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Marhawkman's Guise Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7429,7 +7429,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Vampirebone Gloves</b></summary>
+<details><summary style='color: brown;'><b>Vampirebone Gloves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 69.0</li>
@@ -7447,7 +7447,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Boneweave Boots</b></summary>
+<details><summary style='color: brown;'><b>Boneweave Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 72.0</li>
@@ -7464,7 +7464,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Death Mask</b></summary>
+<details><summary style='color: brown;'><b>Death Mask</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 36.0</li>
@@ -7481,7 +7481,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Scarab Husk</b></summary>
+<details><summary style='color: brown;'><b>Scarab Husk</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 60.0</li>
@@ -7507,10 +7507,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ethereal Guardians</b></summary>
+<details><summary style='color: green;'><b>Ethereal Guardians</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Ethereal Guardians Set Bonuses
 
 **3 Partial Set Bonus**
@@ -7526,7 +7526,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ghost Armor</b></summary>
+<details><summary style='color: brown;'><b>Ghost Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 33.0</li>
@@ -7542,7 +7542,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Naga</b></summary>
+<details><summary style='color: brown;'><b>Naga</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 40.0</li>
@@ -7563,7 +7563,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Luna</b></summary>
+<details><summary style='color: brown;'><b>Luna</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 62.0</li>
@@ -7580,7 +7580,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Boots</b></summary>
+<details><summary style='color: brown;'><b>War Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 43.0</li>
@@ -7604,10 +7604,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Serpent's Wisdom</b></summary>
+<details><summary style='color: green;'><b>Serpent's Wisdom</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Serpent's Wisdom Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7624,7 +7624,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Serpentskin</b></summary>
+<details><summary style='color: brown;'><b>Serpentskin</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 34.0</li>
@@ -7640,7 +7640,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Flanged Mace</b></summary>
+<details><summary style='color: brown;'><b>Flanged Mace</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 31.0</li>
@@ -7660,7 +7660,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hyporian</b></summary>
+<details><summary style='color: brown;'><b>Hyporian</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 64.0</li>
@@ -7680,10 +7680,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mallet of Legends</b></summary>
+<details><summary style='color: green;'><b>Mallet of Legends</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Mallet of Legends Set Bonuses
 
 **Full Set Bonus**
@@ -7695,7 +7695,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Demonhide Armor</b></summary>
+<details><summary style='color: brown;'><b>Demonhide Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 36.0</li>
@@ -7716,7 +7716,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Legendary Mallet</b></summary>
+<details><summary style='color: brown;'><b>Legendary Mallet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 75.0</li>
@@ -7737,7 +7737,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Scutum</b></summary>
+<details><summary style='color: brown;'><b>Scutum</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 43.0</li>
@@ -7756,10 +7756,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Dimensional Journey</b></summary>
+<details><summary style='color: green;'><b>Dimensional Journey</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Dimensional Journey Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7783,7 +7783,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Trellised Armor</b></summary>
+<details><summary style='color: brown;'><b>Trellised Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 41.0</li>
@@ -7804,7 +7804,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Demensional Blade</b></summary>
+<details><summary style='color: brown;'><b>Demensional Blade</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 44.0</li>
@@ -7822,7 +7822,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 67.0</li>
@@ -7843,7 +7843,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 67.0</li>
@@ -7863,7 +7863,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heater</b></summary>
+<details><summary style='color: brown;'><b>Heater</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 67.0</li>
@@ -7880,7 +7880,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Boots</b></summary>
+<details><summary style='color: brown;'><b>Heavy Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 10.0</li>
 <li><b>LvlReq:</b> 21.0</li>
@@ -7906,10 +7906,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Dragon's Essence</b></summary>
+<details><summary style='color: green;'><b>Dragon's Essence</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Dragon's Essence Set Bonuses
 
 **2 Partial Set Bonus**
@@ -7932,7 +7932,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Tigulated Mail</b></summary>
+<details><summary style='color: brown;'><b>Tigulated Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 40.0</li>
@@ -7948,7 +7948,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ataghan</b></summary>
+<details><summary style='color: brown;'><b>Ataghan</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 69.0</li>
@@ -7965,7 +7965,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Dragon Shield</b></summary>
+<details><summary style='color: brown;'><b>Dragon Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 46.0</li>
@@ -7987,7 +7987,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mithril Coil</b></summary>
+<details><summary style='color: brown;'><b>Mithril Coil</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -8008,7 +8008,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 50.0</li>
 <li><b>LvlReq:</b> 50.0</li>
@@ -8027,10 +8027,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Grim Conquest</b></summary>
+<details><summary style='color: green;'><b>Grim Conquest</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Grim Conquest Set Bonuses
 
 **2 Partial Set Bonus**
@@ -8050,7 +8050,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mesh Armor</b></summary>
+<details><summary style='color: brown;'><b>Mesh Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 44.0</li>
@@ -8072,7 +8072,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Rune Sword</b></summary>
+<details><summary style='color: brown;'><b>Rune Sword</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 42.0</li>
@@ -8093,7 +8093,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Grim Shield</b></summary>
+<details><summary style='color: brown;'><b>Grim Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 47.0</li>
@@ -8114,7 +8114,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Giant Conch</b></summary>
+<details><summary style='color: brown;'><b>Giant Conch</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 65.0</li>
@@ -8132,7 +8132,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Crusader Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>Crusader Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 72.0</li>
@@ -8151,10 +8151,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Siege of the Wyrm</b></summary>
+<details><summary style='color: green;'><b>Siege of the Wyrm</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Siege of the Wyrm Set Bonuses
 
 **3 Partial Set Bonus**
@@ -8169,7 +8169,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Russet Armor</b></summary>
+<details><summary style='color: brown;'><b>Russet Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 47.0</li>
@@ -8185,7 +8185,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Long Siege Bow</b></summary>
+<details><summary style='color: brown;'><b>Long Siege Bow</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 44.0</li>
@@ -8206,7 +8206,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Wyrmhide Boots</b></summary>
+<details><summary style='color: brown;'><b>Wyrmhide Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 60.0</li>
@@ -8230,10 +8230,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bonecraft Mystique</b></summary>
+<details><summary style='color: green;'><b>Bonecraft Mystique</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Bonecraft Mystique Set Bonuses
 
 **2 Partial Set Bonus**
@@ -8250,7 +8250,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Templar Coat</b></summary>
+<details><summary style='color: brown;'><b>Templar Coat</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 46.0</li>
@@ -8266,7 +8266,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bone Knife</b></summary>
+<details><summary style='color: brown;'><b>Bone Knife</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 63.0</li>
@@ -8284,7 +8284,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bone Shield</b></summary>
+<details><summary style='color: brown;'><b>Bone Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 12.0</li>
 <li><b>LvlReq:</b> 16.0</li>
@@ -8304,7 +8304,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sharkskin Belt</b></summary>
+<details><summary style='color: brown;'><b>Sharkskin Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 32.0</li>
@@ -8323,10 +8323,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Winged Warrior</b></summary>
+<details><summary style='color: green;'><b>Winged Warrior</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Winged Warrior Set Bonuses
 
 **2 Partial Set Bonus**
@@ -8343,7 +8343,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sharktooth Armor</b></summary>
+<details><summary style='color: brown;'><b>Sharktooth Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 48.0</li>
@@ -8360,7 +8360,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Winged Knife</b></summary>
+<details><summary style='color: brown;'><b>Winged Knife</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 62.0</li>
@@ -8382,7 +8382,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Basinet</b></summary>
+<details><summary style='color: brown;'><b>Basinet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 38.0</li>
@@ -8403,7 +8403,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Boots</b></summary>
+<details><summary style='color: brown;'><b>Battle Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -8427,10 +8427,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Inferno's Reach</b></summary>
+<details><summary style='color: green;'><b>Inferno's Reach</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Inferno's Reach Set Bonuses
 
 **2 Partial Set Bonus**
@@ -8449,7 +8449,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Embossed Armor</b></summary>
+<details><summary style='color: brown;'><b>Embossed Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 50.0</li>
@@ -8470,7 +8470,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Balrog Spear</b></summary>
+<details><summary style='color: brown;'><b>Balrog Spear</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 64.0</li>
@@ -8490,7 +8490,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Scarabshell Boots</b></summary>
+<details><summary style='color: brown;'><b>Scarabshell Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 67.0</li>
@@ -8506,7 +8506,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Vambraces</b></summary>
+<details><summary style='color: brown;'><b>Vambraces</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 71.0</li>
@@ -8526,7 +8526,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Belt</b></summary>
+<details><summary style='color: brown;'><b>Battle Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 39.0</li>
@@ -8550,10 +8550,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Chaos of the Stygian</b></summary>
+<details><summary style='color: green;'><b>Chaos of the Stygian</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Chaos of the Stygian Set Bonuses
 
 **Full Set Bonus**
@@ -8565,7 +8565,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Chaos Armor</b></summary>
+<details><summary style='color: brown;'><b>Chaos Armor</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 51.0</li>
@@ -8582,7 +8582,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Stygian Pike</b></summary>
+<details><summary style='color: brown;'><b>Stygian Pike</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -8598,7 +8598,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mesh Belt</b></summary>
+<details><summary style='color: brown;'><b>Mesh Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 43.0</li>
@@ -8622,10 +8622,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ogre's Might</b></summary>
+<details><summary style='color: green;'><b>Ogre's Might</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Ogre's Might Set Bonuses
 
 **2 Partial Set Bonus**
@@ -8647,7 +8647,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ornate Plate</b></summary>
+<details><summary style='color: brown;'><b>Ornate Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 63.0</li>
@@ -8661,7 +8661,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ogre Axe</b></summary>
+<details><summary style='color: brown;'><b>Ogre Axe</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -8677,7 +8677,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Spired Helm</b></summary>
+<details><summary style='color: brown;'><b>Spired Helm</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 74.0</li>
@@ -8691,7 +8691,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>War Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 55.0</li>
@@ -8705,7 +8705,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>war Belt</b></summary>
+<details><summary style='color: brown;'><b>war Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 58.0</li>
@@ -8722,10 +8722,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mage's War Gear</b></summary>
+<details><summary style='color: green;'><b>Mage's War Gear</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Mage's War Gear Set Bonuses
 
 **2 Partial Set Bonus**
@@ -8747,7 +8747,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mage Plate</b></summary>
+<details><summary style='color: brown;'><b>Mage Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 59.0</li>
@@ -8762,7 +8762,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Jo Staff</b></summary>
+<details><summary style='color: brown;'><b>Jo Staff</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 36.0</li>
@@ -8782,7 +8782,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>War Hat</b></summary>
+<details><summary style='color: brown;'><b>War Hat</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 38.0</li>
@@ -8804,7 +8804,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bramble Mitts</b></summary>
+<details><summary style='color: brown;'><b>Bramble Mitts</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 71.0</li>
@@ -8818,7 +8818,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Spiderweb Sash</b></summary>
+<details><summary style='color: brown;'><b>Spiderweb Sash</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 66.0</li>
@@ -8835,10 +8835,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Night's Cleaver</b></summary>
+<details><summary style='color: green;'><b>Night's Cleaver</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Night's Cleaver Set Bonuses
 
 **2 Partial Set Bonus**
@@ -8862,7 +8862,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Dusk Shroud</b></summary>
+<details><summary style='color: brown;'><b>Dusk Shroud</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -8877,7 +8877,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Cleaver</b></summary>
+<details><summary style='color: brown;'><b>Cleaver</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 47.0</li>
@@ -8899,7 +8899,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Luna</b></summary>
+<details><summary style='color: brown;'><b>Luna</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 65.0</li>
@@ -8917,7 +8917,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 33.0</li>
@@ -8934,7 +8934,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Greaves</b></summary>
+<details><summary style='color: brown;'><b>Greaves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 15.0</li>
 <li><b>LvlReq:</b> 22.0</li>
@@ -8957,7 +8957,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Demonhide Sash</b></summary>
+<details><summary style='color: brown;'><b>Demonhide Sash</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 30.0</li>
@@ -8981,10 +8981,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Wyrm's Fury</b></summary>
+<details><summary style='color: green;'><b>Wyrm's Fury</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Wyrm's Fury Set Bonuses
 
 **2 Partial Set Bonus**
@@ -9006,7 +9006,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Wyrmhide</b></summary>
+<details><summary style='color: brown;'><b>Wyrmhide</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 60.0</li>
@@ -9023,7 +9023,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Silver-Edged Axe</b></summary>
+<details><summary style='color: brown;'><b>Silver-Edged Axe</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 72.0</li>
@@ -9045,7 +9045,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Casque</b></summary>
+<details><summary style='color: brown;'><b>Casque</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 40.0</li>
@@ -9067,7 +9067,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Colossus Girdle</b></summary>
+<details><summary style='color: brown;'><b>Colossus Girdle</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 75.0</li>
@@ -9083,7 +9083,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>Battle Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 48.0</li>
@@ -9107,10 +9107,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Crystal Vanguard</b></summary>
+<details><summary style='color: green;'><b>Crystal Vanguard</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Crystal Vanguard Set Bonuses
 
 **2 Partial Set Bonus**
@@ -9128,7 +9128,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Diamond Mail</b></summary>
+<details><summary style='color: brown;'><b>Diamond Mail</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 73.0</li>
@@ -9144,7 +9144,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Demon Crossbow</b></summary>
+<details><summary style='color: brown;'><b>Demon Crossbow</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 79.0</li>
@@ -9168,7 +9168,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Bone Visage</b></summary>
+<details><summary style='color: brown;'><b>Bone Visage</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 81.0</li>
@@ -9184,7 +9184,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Heavy Bracers</b></summary>
+<details><summary style='color: brown;'><b>Heavy Bracers</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 44.0</li>
@@ -9205,7 +9205,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mesh Boots</b></summary>
+<details><summary style='color: brown;'><b>Mesh Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 56.0</li>
@@ -9229,10 +9229,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Spineguard Bastion</b></summary>
+<details><summary style='color: green;'><b>Spineguard Bastion</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Spineguard Bastion Set Bonuses
 
 **2 Partial Set Bonus**
@@ -9249,7 +9249,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Boneweave</b></summary>
+<details><summary style='color: brown;'><b>Boneweave</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 77.0</li>
@@ -9265,7 +9265,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Truncheon</b></summary>
+<details><summary style='color: brown;'><b>Truncheon</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 68.0</li>
@@ -9281,7 +9281,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Pavice</b></summary>
+<details><summary style='color: brown;'><b>Pavice</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 51.0</li>
@@ -9298,7 +9298,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hydraskull</b></summary>
+<details><summary style='color: brown;'><b>Hydraskull</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 60.0</li>
@@ -9315,7 +9315,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Plated Belt</b></summary>
+<details><summary style='color: brown;'><b>Plated Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 20.0</li>
 <li><b>LvlReq:</b> 30.0</li>
@@ -9339,10 +9339,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ancient's Guard</b></summary>
+<details><summary style='color: green;'><b>Ancient's Guard</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Ancient's Guard Set Bonuses
 
 **2 Partial Set Bonus**
@@ -9362,7 +9362,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Great Haberk</b></summary>
+<details><summary style='color: brown;'><b>Great Haberk</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 76.0</li>
@@ -9379,7 +9379,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ancient Shield</b></summary>
+<details><summary style='color: brown;'><b>Ancient Shield</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 49.0</li>
@@ -9397,7 +9397,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Corona</b></summary>
+<details><summary style='color: brown;'><b>Corona</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 80.0</li>
@@ -9413,7 +9413,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Tomb Wand</b></summary>
+<details><summary style='color: brown;'><b>Tomb Wand</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 40.0</li>
@@ -9438,10 +9438,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Infernal Might</b></summary>
+<details><summary style='color: green;'><b>Infernal Might</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Infernal Might Set Bonuses
 
 **2 Partial Set Bonus**
@@ -9460,7 +9460,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Balrog Skin</b></summary>
+<details><summary style='color: brown;'><b>Balrog Skin</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 74.0</li>
@@ -9477,7 +9477,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Phase Blade</b></summary>
+<details><summary style='color: brown;'><b>Phase Blade</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 83.0</li>
@@ -9499,7 +9499,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Troll Belt</b></summary>
+<details><summary style='color: brown;'><b>Troll Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 77.0</li>
@@ -9516,7 +9516,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Battle Boots</b></summary>
+<details><summary style='color: brown;'><b>Battle Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 58.0</li>
@@ -9538,7 +9538,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Pavice</b></summary>
+<details><summary style='color: brown;'><b>Pavice</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 63.0</li>
@@ -9561,10 +9561,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Netherbane Ward</b></summary>
+<details><summary style='color: green;'><b>Netherbane Ward</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Netherbane Ward Set Bonuses
 
 **2 Partial Set Bonus**
@@ -9586,7 +9586,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Hellforge Plate</b></summary>
+<details><summary style='color: brown;'><b>Hellforge Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 73.0</li>
@@ -9602,7 +9602,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sallet</b></summary>
+<details><summary style='color: brown;'><b>Sallet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 40.0</li>
@@ -9618,7 +9618,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Colossus Girdle</b></summary>
+<details><summary style='color: brown;'><b>Colossus Girdle</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 75.0</li>
@@ -9634,7 +9634,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Myrmidon Greaves</b></summary>
+<details><summary style='color: brown;'><b>Myrmidon Greaves</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 77.0</li>
@@ -9650,7 +9650,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ogre Gauntlets</b></summary>
+<details><summary style='color: brown;'><b>Ogre Gauntlets</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 76.0</li>
@@ -9671,7 +9671,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Devine Scepter</b></summary>
+<details><summary style='color: brown;'><b>Devine Scepter</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 50.0</li>
@@ -9696,10 +9696,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Leviathan's Clasp</b></summary>
+<details><summary style='color: green;'><b>Leviathan's Clasp</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Leviathan's Clasp Set Bonuses
 
 **2 Partial Set Bonus**
@@ -9717,7 +9717,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Kraken Shell</b></summary>
+<details><summary style='color: brown;'><b>Kraken Shell</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 74.0</li>
@@ -9734,7 +9734,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Great Thresher</b></summary>
+<details><summary style='color: brown;'><b>Great Thresher</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 77.0</li>
@@ -9757,7 +9757,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sharkskin Belt</b></summary>
+<details><summary style='color: brown;'><b>Sharkskin Belt</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 39.0</li>
@@ -9773,7 +9773,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Sharkskin Boots</b></summary>
+<details><summary style='color: brown;'><b>Sharkskin Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 44.0</li>
@@ -9792,10 +9792,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Lacquered Legacy</b></summary>
+<details><summary style='color: green;'><b>Lacquered Legacy</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Lacquered Legacy Set Bonuses
 
 **2 Partial Set Bonus**
@@ -9818,7 +9818,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Lacquered Plate</b></summary>
+<details><summary style='color: brown;'><b>Lacquered Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 81.0</li>
@@ -9836,7 +9836,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Gothic Sword</b></summary>
+<details><summary style='color: brown;'><b>Gothic Sword</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -9862,7 +9862,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Demonhide Sash</b></summary>
+<details><summary style='color: brown;'><b>Demonhide Sash</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 36.0</li>
@@ -9885,7 +9885,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Mirrored Boots</b></summary>
+<details><summary style='color: brown;'><b>Mirrored Boots</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 70.0</li>
@@ -9907,7 +9907,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Armet</b></summary>
+<details><summary style='color: brown;'><b>Armet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 61.0</li>
@@ -9924,7 +9924,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 49.0</li>
 <li><b>LvlReq:</b> 49.0</li>
@@ -9944,10 +9944,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Shadow's Enigma</b></summary>
+<details><summary style='color: green;'><b>Shadow's Enigma</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Shadow's Enigma Set Bonuses
 
 **2 Partial Set Bonus**
@@ -9964,7 +9964,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Shadow Plate</b></summary>
+<details><summary style='color: brown;'><b>Shadow Plate</b></summary>
 <ul>
 <li><b>Ilvl:</b> 60.0</li>
 <li><b>LvlReq:</b> 80.0</li>
@@ -9978,7 +9978,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 77.0</li>
 <li><b>LvlReq:</b> 77.0</li>
@@ -10000,7 +10000,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 74.0</li>
 <li><b>LvlReq:</b> 74.0</li>
@@ -10016,7 +10016,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Harpoon</b></summary>
+<details><summary style='color: brown;'><b>Harpoon</b></summary>
 <ul>
 <li><b>Ilvl:</b> 30.0</li>
 <li><b>LvlReq:</b> 51.0</li>
@@ -10041,10 +10041,10 @@
 </details>
 </li>
 <li>
-<details><summary><b>Elemental Circle</b></summary>
+<details><summary style='color: green;'><b>Elemental Circle</b></summary>
 <ul>
 <li>
-<details><summary><b>Set Bonuses</b></summary>
+<details><summary style='color: purple;'><b>Set Bonuses</b></summary>
 ### Elemental Circle Set Bonuses
 
 **2 Partial Set Bonus**
@@ -10060,7 +10060,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 45.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -10082,7 +10082,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Ring</b></summary>
+<details><summary style='color: brown;'><b>Ring</b></summary>
 <ul>
 <li><b>Ilvl:</b> 45.0</li>
 <li><b>LvlReq:</b> 45.0</li>
@@ -10104,7 +10104,7 @@
 </details>
 </li>
 <li>
-<details><summary><b>Amulet</b></summary>
+<details><summary style='color: brown;'><b>Amulet</b></summary>
 <ul>
 <li><b>Ilvl:</b> 45.0</li>
 <li><b>LvlReq:</b> 45.0</li>
