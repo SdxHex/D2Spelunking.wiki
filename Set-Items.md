@@ -1092,22 +1092,6 @@
 </details>
 </td>
 <td>
-<details><summary><strong>nan</strong></summary>
-<details><summary><strong>Set Bonuses</strong></summary>
-<ul>
-</ul>
-</details>
-<details><summary><strong>Set Items</strong></summary>
-<ul>
-<li><strong>nan</strong><ul>
-<li><i>Ilvl: nan</i></li>
-<li><i>LvlReq: nan</i></li>
-</ul></li>
-</ul>
-</details>
-</details>
-</td>
-<td>
 <details><summary><strong>Natalya's Odium</strong></summary>
 <details><summary><strong>Set Bonuses</strong></summary>
 <ul>
