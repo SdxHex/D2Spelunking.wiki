@@ -2,7 +2,7 @@
 ![image](https://github.com/SdxHex/D2Spelunking/assets/39488762/33eccf4d-93d7-484c-8c30-0a6a8e50b573)
 | Act                          | Location                                      | Normal | Nightmare | Hell |
 |------------------------------|-----------------------------------------------|--------|-----------|------|
-| **Act 1: The Sightless Eye**  |                                               |        |           |      |
+| **Act 1: The Sightless Eye**    |
 |                              | **Wilderness**                                |        |           |      |
 |                              | Blood Moor                                    | 4      | 67        | 85   |
 |                              | Cold Plains                                   | 5      | 68        | 85   |
