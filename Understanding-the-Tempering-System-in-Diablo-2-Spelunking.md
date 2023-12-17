@@ -28,10 +28,6 @@ The system features stat tiers from 1 to 18. The tier an item lands on after tem
 ## Conclusion
 The Tempering System in *Diablo 2 Spelunking* offers a nuanced balance between randomness and strategy, catering to various playstyles and strategies. Whether you’re experimenting casually or aiming for the best possible outcome, the system provides a unique and engaging experience with every attempt.
 
-![Probability Comparison](https://github.com/SdxHex/D2Spelunking/assets/39488762/c9d1db67-da9c-4660-b81c-2a2e3062c6e8)
-
-The image above illustrates the probability of rolling a 12 or higher using both low-tier and high-tier runes. It also shows the relative rarity of finding these runes. 
-
 An interesting aspect of the tempering mechanics is the marginal difference in rolling an 18 between rune tiers. For example, using a Zod rune yields only about a 0.03% higher chance of rolling an 18 compared to an El rune, subtly emphasizing the balanced nature of the system.
 
 ### Simulation Results
